@@ -16,7 +16,7 @@
 
 - **Turnings rebalanced for the counts players reach.** At five to eight Great Sages a game, "+1 per feeder and +3% empire-wide" was an ordinary Great Improvement with an invisible percentage, and the cycle itself was almost inert. Each Turning is now +3 of its stat on its tile, and each *fed* Turning grants one stacking, policy-sized effect of its phase: Wood +15% growth, Fire +15% Production on buildings, Earth −20% culture cost of border growth, Metal +10% Strength for military units, Water +15% Great Person generation.
 - **Feeding is one-to-one**, counted as `min(beneficiaries, feeders)`: one Water no longer feeds every Wood, so piling one element behind a single feeder earns nothing, and progress beyond the first wheel is incremental — each extra Turning placed behind an extra of its feeder adds one effect.
-- **The Great Wheel changes the rule rather than adding a percentage: each Turning feeds two.** Folded into the same counts as <code>(1 + &#91;&#91;The Great Wheel&#93; Buildings&#93;)</code>, so no second set of uniques is needed; its value scales with the Great Sage investment it rewards. It keeps +5% of every yield per complete wheel as a baseline for one-wheel civilisations.
+- **The Great Wheel changes the rule rather than adding a percentage: each Turning feeds two.** Folded into the same counts as `(1 + [⁠[The Great Wheel] Buildings])`, so no second set of uniques is needed; its value scales with the Great Sage investment it rewards. It keeps +5% of every yield per complete wheel as a baseline for one-wheel civilisations.
 
 ## v3.47 — Water Turnings on the Coast
 
