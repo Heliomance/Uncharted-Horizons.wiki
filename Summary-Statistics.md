@@ -3,8 +3,8 @@
 | Metric | Count |
 |---|---|
 | Focus Areas | 35 (5 starting + 31 unlockable) |
-| Total Breakthroughs | ~545 |
-| CORE Breakthroughs | ~142 |
+| Total Breakthroughs | ~544 |
+| CORE Breakthroughs | ~141 |
 | STANDARD Breakthroughs | ~254 |
 | UNCOMMON Breakthroughs | ~56 |
 | RARE Breakthroughs | ~39 |
@@ -29,16 +29,16 @@
 
 <sub>Generated from the breakthrough tables when this wiki was built; the figures above are the document's own.</sub>
 
-35 foci, 545 breakthroughs.
+35 foci, 544 breakthroughs.
 
 | Era | CORE | STANDARD | UNCOMMON | RARE | UNIQUE | Total |
 |---|---|---|---|---|---|---|
 | Primitive | 23 | 7 | 6 | 1 | 12 | 49 |
 | Ancient | 23 | 15 | 5 | 4 | 27 | 74 |
-| Classical | 9 | 13 | 6 | 5 | 10 | 43 |
+| Classical | 8 | 13 | 6 | 5 | 10 | 42 |
 | Medieval | 15 | 15 | 3 | 3 | 5 | 41 |
 | Early Modern | 19 | 26 | 1 | 3 | 0 | 49 |
 | Modern | 26 | 46 | 8 | 1 | 0 | 81 |
 | Atomic | 24 | 36 | 16 | 10 | 0 | 86 |
 | Space | 3 | 96 | 11 | 12 | 0 | 122 |
-| **Total** | **142** | **254** | **56** | **39** | **54** | **545** |
+| **Total** | **141** | **254** | **56** | **39** | **54** | **544** |

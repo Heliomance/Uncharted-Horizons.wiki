@@ -2,7 +2,7 @@
 
 ## CORE
 
-142 breakthroughs.
+141 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -54,7 +54,6 @@
 | [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") | Glassmaking | [Optics](Optics) | Ancient |
 | [G07](Foraging#g07--botanical-classification "Botanical Classification · CORE · Classical") | Botanical Classification | [Foraging](Foraging) | Classical |
 | [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") | Natural Philosophy | [Observation](Observation) | Classical |
-| [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") | Comparative Anatomy | [Observation](Observation) | Classical |
 | [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") | Steel Production | [Metallurgy](Metallurgy) | Classical |
 | [MA03](Mathematics#ma03--basic-algebra "Basic Algebra · CORE · Classical") | Basic Algebra | [Mathematics](Mathematics) | Classical |
 | [PH01](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") | Formal Logic | [Philosophy and the Arts](Philosophy-and-the-Arts) | Classical |

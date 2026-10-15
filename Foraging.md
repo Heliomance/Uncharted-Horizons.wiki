@@ -6,7 +6,7 @@
 
 **Builds on:** [Fire](Fire) (1) · [Social Organization](Social-Organization) (1)
 
-**Leads into:** [Fire](Fire) (1) · [Observation](Observation) (1) · [Farming](Farming) (5) · [Construction](Construction) (1) · [Seafaring](Seafaring) (1) · [Medicine](Medicine) (4) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (3)
+**Leads into:** [Fire](Fire) (1) · [Farming](Farming) (5) · [Construction](Construction) (1) · [Seafaring](Seafaring) (1) · [Medicine](Medicine) (5) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (3)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -90,7 +90,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Primitive
 - **Prerequisites:** [G01](#g01--plant-identification "Plant Identification · CORE · Primitive")
 - **Unlocks:** **Herbalist**ⁿ [10/0; ⟨[Military] Units adjacent to this city heal [+5] HP per turn when healing⟩].
-- **Leads to:** [O07 Comparative Anatomy](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical"), [MD01 Surgical Techniques](Medicine#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient"), [MD10 Traditional Medicine Integration](Medicine#md10--traditional-medicine-integration "Traditional Medicine Integration · UNIQUE · Classical"), [MD14 Hot Spring Healing Tradition](Medicine#md14--hot-spring-healing-tradition "Hot Spring Healing Tradition · UNIQUE · Ancient"), [MD17 Humoral Medicine](Medicine#md17--humoral-medicine "Humoral Medicine · STANDARD · Modern")
+- **Leads to:** [MD01 Surgical Techniques](Medicine#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient"), [MD03 Anatomy Study](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical"), [MD10 Traditional Medicine Integration](Medicine#md10--traditional-medicine-integration "Traditional Medicine Integration · UNIQUE · Classical"), [MD14 Hot Spring Healing Tradition](Medicine#md14--hot-spring-healing-tradition "Hot Spring Healing Tradition · UNIQUE · Ancient"), [MD17 Humoral Medicine](Medicine#md17--humoral-medicine "Humoral Medicine · STANDARD · Modern")
 
 ### G04 · Fermentation
 

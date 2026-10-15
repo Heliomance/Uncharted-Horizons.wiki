@@ -133,7 +133,6 @@
 | [Cold Fusion](Nuclear-Physics#np10--cold-fusion "Cold Fusion · RARE · Atomic") | NP10 | [Nuclear Physics](Nuclear-Physics) | RARE | Atomic |
 | [Compact Fusion](Nuclear-Physics#np09--compact-fusion "Compact Fusion · RARE · Space") | NP09 | [Nuclear Physics](Nuclear-Physics) | RARE | Space |
 | [Compact Re-Tempering Reactor (Compact Cycle Reactor)](Quintessic-Physics#qm-e21--compact-re-tempering-reactor-compact-cycle-reactor "Compact Re-Tempering Reactor (Compact Cycle Reactor) · RARE · Space") | QM-E21 | [Quintessic Physics](Quintessic-Physics) | RARE | Space |
-| [Comparative Anatomy](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") | O07 | [Observation](Observation) | CORE | Classical |
 | [Compass](Seafaring#sf08--compass "Compass · CORE · Medieval") | SF08 | [Seafaring](Seafaring) | CORE | Medieval |
 | [Complete Catalogue (Complete Phase Codex)](Quintessic-Physics#qm-e17--complete-catalogue-complete-phase-codex "Complete Catalogue (Complete Phase Codex) · STANDARD · Atomic") | QM-E17 | [Quintessic Physics](Quintessic-Physics) | STANDARD | Atomic |
 | [Composite Bow](Warfare#wa04--composite-bow "Composite Bow · STANDARD · Ancient") | WA04 | [Warfare](Warfare) | STANDARD | Ancient |

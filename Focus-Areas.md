@@ -7,7 +7,7 @@ Research is directed at focus areas rather than at technologies; each breakthrou
 | 🔥 [Fire](Fire) | Game Start | 12 | 5 | 2 | 2 | 1 | 2 | Primitive – Medieval |
 | 🌿 [Foraging](Foraging) | Game Start | 13 | 4 | 1 | 3 | 1 | 4 | Primitive – Classical |
 | ⛏️ [Stonework](Stonework) | Game Start | 10 | 3 | 1 | 3 | 1 | 2 | Primitive – Ancient |
-| 🔭 [Observation](Observation) | Game Start | 15 | 6 | 6 | 1 | 1 | 1 | Primitive – Modern |
+| 🔭 [Observation](Observation) | Game Start | 14 | 5 | 6 | 1 | 1 | 1 | Primitive – Modern |
 | 👥 [Social Organization](Social-Organization) | Game Start | 13 | 7 | 3 | 1 |  | 2 | Primitive – Early Modern |
 | 🌾 [Farming](Farming) | [G02](Foraging#g02--seed-saving "Seed Saving · CORE · Primitive") (Seed Saving) | 12 | 1 | 4 | 3 |  | 4 | Primitive – Space |
 | 🐎 [Animal Husbandry](Animal-Husbandry) | [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") (Animal Behavior Study) | 12 | 2 | 3 | 3 |  | 4 | Primitive – Medieval |
@@ -18,7 +18,7 @@ Research is directed at focus areas rather than at technologies; each breakthrou
 | ⚔️ [Warfare](Warfare) | [SO03](Social-Organization#so03--tribal-law "Tribal Law · CORE · Primitive") (Tribal Law) + [S01](Stonework#s01--tool-knapping "Tool Knapping · CORE · Primitive") (Tool Knapping), or any military conflict event | 26 | 6 | 10 | 2 | 4 | 4 | Primitive – Atomic |
 | 📐 [Mathematics](Mathematics) | [O05](Observation#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") (Celestial Mathematics) or [SO01](Social-Organization#so01--basic-counting "Basic Counting · CORE · Primitive") (Counting) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) | 20 | 6 | 11 | 2 |  | 1 | Ancient – Space |
 | 🎭 [Philosophy and the Arts](Philosophy-and-the-Arts) | [SO02](Social-Organization#so02--storytelling "Storytelling · CORE · Primitive") (Storytelling) + [SO03](Social-Organization#so03--tribal-law "Tribal Law · CORE · Primitive") (Tribal Law) | 19 | 5 | 7 | 2 |  | 5 | Primitive – Atomic |
-| 💊 [Medicine](Medicine) | [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") (Comparative Anatomy) or [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) | 22 | 3 | 12 | 3 | 2 | 2 | Ancient – Space |
+| 💊 [Medicine](Medicine) | [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) | 22 | 3 | 12 | 3 | 2 | 2 | Ancient – Space |
 | 💰 [Trade](Trade) | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) or [SO09](Social-Organization#so09--quipunon-written-recording "Quipu/Non-Written Recording · UNIQUE · Ancient") (Quipu) | 14 | 1 | 6 | 2 | 1 | 4 | Primitive – Space |
 | 🧵 [Textiles & Materials](Textiles-and-Materials) | [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animals — wool/leather) or [G01](Foraging#g01--plant-identification "Plant Identification · CORE · Primitive") (Plant fibers) | 8 | 3 | 2 |  |  | 3 | Primitive – Atomic |
 | 💧 [Water Management](Water-Management) | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") (Irrigation) | 11 | 3 | 3 | 1 |  | 4 | Ancient – Atomic |
@@ -91,9 +91,8 @@ flowchart LR
   f_Observation -.->|O05| f_Mathematics
   f_Social_Organization -.->|SO01, SO04| f_Mathematics
   f_Social_Organization -->|SO02, SO03| f_Philosophy_and_the_Arts
-  f_Observation -.->|O07| f_Medicine
-  f_Foraging -.->|G03| f_Medicine
-  f_Social_Organization -.->|SO04| f_Medicine
+  f_Foraging -->|G03| f_Medicine
+  f_Social_Organization -->|SO04| f_Medicine
   f_Social_Organization -.->|SO04, SO09| f_Trade
   f_Animal_Husbandry -.->|AH02| f_Textiles_and_Materials
   f_Foraging -.->|G01| f_Textiles_and_Materials

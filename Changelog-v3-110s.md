@@ -2,6 +2,15 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.116 — The University Before the Press; Comparative Anatomy Merged
+
+- **The University no longer requires the Printing Press.** Bologna (1088), Paris and Oxford came three centuries before Gutenberg, so the requirement ran history backwards. The University now needs Writing and Formal Logic, the grammar and logic its arts course was built on. It can therefore be had from the Classical era, one era early at the era premium, alongside the first schools of higher learning (Nalanda; Constantinople, 425; al-Qarawiyyin, 859; al-Azhar, 970). Its era stays Medieval.
+- **Scientific Method requires the University and the Printing Press**, the two institutions it waited on: the universities, where natural philosophy was taught from about 1200 and most of the seventeenth century's founders trained, and the press, which made observations fixed, shared and checkable. On Formal Logic alone it was available from the Classical era, two eras early; it is now available from the Medieval era, and the Experimental Laboratory's University is certain to come first.
+- **What depends on them.** The University is now on every route to 310 rows (3 before) and the Printing Press to 309 (5 before): Scientific Method and everything after it, and for the University also the Renaissance. All are Early Modern or later, while both rows are Medieval and CORE, so they arrive first and no timing moves. [§1.4](Discovery-States)'s example of a CORE row revealing itself now has the University waiting on Writing and Formal Logic.
+- **Comparative Anatomy (O07) is merged into Anatomy Study ([MD03](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical")).** Since its Anatomy Theatre was cut (v3.88), its only benefit was opening the [Medicine](Medicine) focus, which Herbal Medicine and Writing also open, normally first. Its only dependent was Anatomy Study, which covers the same Classical tradition. Anatomy Study now requires Animal Behavior Study, Herbal Medicine and Natural Philosophy (which brings Writing), so it is still available from the Classical era and nothing downstream moves. The [Medicine](Medicine) focus opens with Herbal Medicine and Writing.
+- **Measured** (familiar world, three benchmark players, 900 games, against v3.115 with the same seeds): victory medians within one turn; 3 unfinished games against 10, all STANDARD build-list ideas that never occurred.
+- ~544 breakthroughs (CORE ~141).
+
 ## v3.115 — Sixteen Missing Enablers
 
 - **Sixteen rows gain the prerequisite history waited for.** A review of the 38 rows whose prerequisites can all be held two or more eras before their own era found nineteen whose missing enabler is already a row; these sixteen are adopted. Each row now arrives in its own era, or one era early with the rest of the gap left to demand:

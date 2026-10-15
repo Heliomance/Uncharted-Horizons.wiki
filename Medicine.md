@@ -1,10 +1,10 @@
 <sub>[Focus Areas](Focus-Areas) · Design document §3</sub>
 
-**Available from:** [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") (Comparative Anatomy) or [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing)
+**Available from:** [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing)
 
 **22 breakthroughs** — CORE 3 · STANDARD 12 · UNCOMMON 3 · RARE 2 · UNIQUE 2 — Ancient – Space
 
-**Builds on:** [Foraging](Foraging) (4) · [Observation](Observation) (1) · [Social Organization](Social-Organization) (3) · [Animal Husbandry](Animal-Husbandry) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (3) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (4) · [Optics](Optics) (2) · [Electronics](Electronics) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (3)
+**Builds on:** [Foraging](Foraging) (5) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (2) · [Animal Husbandry](Animal-Husbandry) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (3) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (4) · [Optics](Optics) (2) · [Electronics](Electronics) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (3)
 
 **Leads into:** [Animal Husbandry](Animal-Husbandry) (1) · [Computing](Computing) (1) · [Genetics](Genetics) (4) · [Space Engineering](Space-Engineering) (1)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | [MD01](#md01--surgical-techniques) | Surgical Techniques | STANDARD | Ancient | [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) |
 | [MD02](#md02--quarantine-protocols) | Quarantine Protocols | STANDARD | Classical | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [SO08](Social-Organization#so08--census "Census · STANDARD · Classical") (Census) |
-| [MD03](#md03--anatomy-study) | Anatomy Study | CORE | Classical | [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) |
+| [MD03](#md03--anatomy-study) | Anatomy Study | CORE | Classical | [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") (Animal Behavior Study) + [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy — Alcmaeon's and Aristotle's dissections) |
 | [MD04](#md04--vaccination) | Vaccination | STANDARD | Early Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animal Domestication — the milkmaid observation) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — Jenner's trial) |
 | [MD05](#md05--germ-theory) | Germ Theory | CORE | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method) + [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") (Telescope — the microscope) |
 | [MD06](#md06--antibiotics) | Antibiotics | STANDARD | Atomic | [MD05](#md05--germ-theory "Germ Theory · CORE · Modern") (Germ Theory validated) + [CH07](Chemistry#ch07--organic-chemistry "Organic Chemistry · CORE · Modern") (Organic Chemistry) |
@@ -114,8 +114,8 @@ flowchart LR
 ### MD03 · Anatomy Study
 
 - **Tier:** CORE · **Era:** Classical
-- **Prerequisites:** [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing)
-- **Unlocks:** **Medical School**ⁿ [50/1; requires a **Library** in this city; Scientist ×1; ⟨[Military] Units adjacent to this city heal [+5] HP per turn when healing⟩]. Foundation of advanced medicine.
+- **Prerequisites:** [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") (Animal Behavior Study) + [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy — Alcmaeon's and Aristotle's dissections)
+- **Unlocks:** **Medical School**ⁿ [50/1; requires a **Library** in this city; Scientist ×1; ⟨[Military] Units adjacent to this city heal [+5] HP per turn when healing⟩]. Foundation of advanced medicine. The body learned by dissection, animal first: Aristotle compared animals, Herophilus dissected human bodies at Alexandria, and Galen's anatomy was largely of apes and pigs (Comparative Anatomy, merged here in v3.116).
 - **Leads to:** [MD04 Vaccination](#md04--vaccination "Vaccination · STANDARD · Early Modern"), [MD05 Germ Theory](#md05--germ-theory "Germ Theory · CORE · Modern"), [MD08 Prosthetics](#md08--prosthetics "Prosthetics · UNCOMMON · Modern"), [MD10 Traditional Medicine Integration](#md10--traditional-medicine-integration "Traditional Medicine Integration · UNIQUE · Classical"), [MD15 Contagion Experiments](#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [CP11 Neural Interface](Computing#cp11--neural-interface "Neural Interface · RARE · Atomic"), [GN04 Cloning](Genetics#gn04--cloning "Cloning · UNCOMMON · Atomic"), [GN12 Vital Essence Isolation](Genetics#gn12--vital-essence-isolation "Vital Essence Isolation · STANDARD · Modern")
 
 ### MD04 · Vaccination

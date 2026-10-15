@@ -139,7 +139,7 @@
 
 ## Classical
 
-43 breakthroughs.
+42 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -147,7 +147,6 @@
 | [F11](Fire#f11--volcanic-forge-tradition "Volcanic Forge Tradition · UNIQUE · Classical") | Volcanic Forge Tradition | [Fire](Fire) | UNIQUE |
 | [G07](Foraging#g07--botanical-classification "Botanical Classification · CORE · Classical") | Botanical Classification | [Foraging](Foraging) | CORE |
 | [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") | Natural Philosophy | [Observation](Observation) | CORE |
-| [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") | Comparative Anatomy | [Observation](Observation) | CORE |
 | [O10](Observation#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") | Antikythera-Style Mechanism | [Observation](Observation) | RARE |
 | [O13](Observation#o13--mechanical-ephemeris "Mechanical Ephemeris · STANDARD · Classical") | Mechanical Ephemeris | [Observation](Observation) | STANDARD |
 | [SO08](Social-Organization#so08--census "Census · STANDARD · Classical") | Census | [Social Organization](Social-Organization) | STANDARD |

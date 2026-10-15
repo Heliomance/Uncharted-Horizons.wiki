@@ -26,7 +26,7 @@ Revelation only ever reaches one step past the civilisation's frontier: a breakt
 
 ## CORE breakthroughs reveal themselves
 
-A CORE breakthrough becomes Revealed automatically the moment all its prerequisite breakthroughs are Discovered and its environmental prerequisites are met — the furthest reach the One-Step Horizon permits, and the one exception to the rule that revelation is rare before the Scientific Method. It gives the player back the agency to aim: a civilisation that knows Writing, Formal Logic and the Printing Press sees the University waiting in Philosophy and the Arts, and can choose to fund it. It costs little surprise, since the discovery roll still decides *when* it fires, and serendipity lives in the STANDARD, UNCOMMON and RARE tiers. Because CORE now means *visible and aimable*, the tier is reserved for what a civilisation genuinely cannot do without (see the tier review, v3.59).
+A CORE breakthrough becomes Revealed automatically the moment all its prerequisite breakthroughs are Discovered and its environmental prerequisites are met — the furthest reach the One-Step Horizon permits, and the one exception to the rule that revelation is rare before the Scientific Method. It gives the player back the agency to aim: a civilisation that knows Writing and Formal Logic sees the University waiting in Philosophy and the Arts, and can choose to fund it. It costs little surprise, since the discovery roll still decides *when* it fires, and serendipity lives in the STANDARD, UNCOMMON and RARE tiers. Because CORE now means *visible and aimable*, the tier is reserved for what a civilisation genuinely cannot do without (see the tier review, v3.59).
 
 ## Serendipitous accidents
 

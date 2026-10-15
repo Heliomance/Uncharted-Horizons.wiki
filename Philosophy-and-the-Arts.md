@@ -25,9 +25,9 @@
 | [PH01](#ph01--formal-logic) | Formal Logic | CORE | Classical | [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") |
 | [PH12](#ph12--harmonious-inquiry) | Harmonious Inquiry | UNIQUE | Classical | [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy) + Diverse biome (3+ terrain types) |
 | [CU05](#cu05--theater) | Theater | STANDARD | Classical | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [CU03](#cu03--artistic-tradition "Artistic Tradition · STANDARD · Ancient") |
-| [CU06](#cu06--university) | University | CORE | Medieval | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") (Printing Press) |
+| [CU06](#cu06--university) | University | CORE | Medieval | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) |
 | [CU11](#cu11--courtly-love-tradition) | Courtly Love Tradition | UNIQUE | Medieval | [CU03](#cu03--artistic-tradition "Artistic Tradition · STANDARD · Ancient") (Artistic Tradition) + [CU05](#cu05--theater "Theater · STANDARD · Classical") (Theater) + [SO06](Social-Organization#so06--codified-law "Codified Law · STANDARD · Ancient") (Codified Law) |
-| [PH04](#ph04--scientific-method) | Scientific Method | CORE | Early Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") |
+| [PH04](#ph04--scientific-method) | Scientific Method | CORE | Early Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [CU06](#cu06--university "University · CORE · Medieval") (University — the schools where natural philosophy was taught) + [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") (Printing Press — observations fixed, shared and checked) |
 | [CU07](#cu07--renaissance) | Renaissance | STANDARD | Early Modern | [CU06](#cu06--university "University · CORE · Medieval") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [TR05](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") |
 | [PH09](#ph09--existentialism) | Existentialism | UNCOMMON | Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [PH14](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern") (The Enlightenment — the rational order it answered) |
 | [PH10](#ph10--information-theory) | Information Theory | CORE | Atomic | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) + [EN01](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern") (Vacuum Tube — the telephone and radio circuits it measured) |
@@ -52,11 +52,11 @@ flowchart LR
   n_CU14["CU14 Historiography"]:::STANDARD
   n_PH01["PH01 Formal Logic"]:::CORE
   n_CU06["CU06 University"]:::CORE
-  n_CU07["CU07 Renaissance"]:::STANDARD
-  n_PH14["PH14 The Enlightenment"]:::STANDARD
-  n_PH09["PH09 Existentialism"]:::UNCOMMON
   n_PH04["PH04 Scientific Method"]:::CORE
   n_PH11["PH11 Systems Thinking"]:::UNCOMMON
+  n_PH14["PH14 The Enlightenment"]:::STANDARD
+  n_PH09["PH09 Existentialism"]:::UNCOMMON
+  n_CU07["CU07 Renaissance"]:::STANDARD
   n_PH10["PH10 Information Theory"]:::CORE
   n_PH12["PH12 Harmonious Inquiry"]:::UNIQUE
   n_CU04 --> n_CU12
@@ -66,6 +66,7 @@ flowchart LR
   n_CU03 --> n_CU11
   n_CU05 --> n_CU11
   n_PH01 --> n_PH04
+  n_CU06 --> n_PH04
   n_CU06 --> n_CU07
   n_PH01 --> n_CU07
   n_PH01 --> n_PH09
@@ -84,7 +85,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 15 of these 19 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 16 of these 19 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -154,9 +155,10 @@ flowchart LR
 ### CU06 · University
 
 - **Tier:** CORE · **Era:** Medieval
-- **Prerequisites:** [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") (Printing Press)
+- **Prerequisites:** [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology)
 - **Unlocks:** **University** (and the Siamese **Wat**); **Angkor Wat** (world wonder); **Oxford University** (national wonder — a great seat of learning, built on recovered knowledge: the Translation Movement, merged here in v3.100). (The theology wonders are Scholastic Theology's, [CU15](#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval").)
-- **Leads to:** [CU07 Renaissance](#cu07--renaissance "Renaissance · STANDARD · Early Modern")
+- **Notes:** Bologna (1088), Paris and Oxford (12th c.), three centuries before the press.
+- **Leads to:** [PH04 Scientific Method](#ph04--scientific-method "Scientific Method · CORE · Early Modern"), [CU07 Renaissance](#cu07--renaissance "Renaissance · STANDARD · Early Modern")
 
 ### CU11 · Courtly Love Tradition
 
@@ -168,7 +170,7 @@ flowchart LR
 ### PH04 · Scientific Method
 
 - **Tier:** CORE · **Era:** Early Modern
-- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical")
+- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [CU06](#cu06--university "University · CORE · Medieval") (University — the schools where natural philosophy was taught) + [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") (Printing Press — observations fixed, shared and checked)
 - **Unlocks:** ⟨[+25]% [Science] [in all cities]⟩ — Insight *is* science, so the design's game-changing bonus is this one legal unique. **Experimental Laboratory**ⁿ [190/2; requires a **University** in this city; +2 Science; Scientist ×1] — the experiment as institution (Empiricism, merged here in v3.100: Bacon's empiricism was the method).
 - **Notes:** Game-changing.
 - **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [WA28 Drill and Discipline](Warfare#wa28--drill-and-discipline "Drill and Discipline · STANDARD · Early Modern"), [MA05 Calculus](Mathematics#ma05--calculus "Calculus · CORE · Early Modern"), [PH11 Systems Thinking](#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic"), [PH14 The Enlightenment](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern"), [MD04 Vaccination](Medicine#md04--vaccination "Vaccination · STANDARD · Early Modern"), [MD05 Germ Theory](Medicine#md05--germ-theory "Germ Theory · CORE · Modern"), [MD15 Contagion Experiments](Medicine#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [CH05 Oxygen Theory](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern"), [CH19 Systematic Element Analysis](Chemistry#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"), [CH21 Philosopher's Stone](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern")

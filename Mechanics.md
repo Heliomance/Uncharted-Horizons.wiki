@@ -121,7 +121,7 @@ flowchart LR
 - **Prerequisites:** [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [TX10](Textiles-and-Materials#tx10--paper-making "Paper Making · CORE · Ancient") (Paper Making) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing)
 - **Unlocks:** ⟨[+10]% [Science] [in all cities]⟩ (Insight is science); **Leaning Tower of Pisa** (world wonder). Switches Knowledge Diffusion to its post-press phase ([Section 1.2](Knowledge-Diffusion)). The most important breakthrough in the game.
 - **Notes:** Most important breakthrough in the game.
-- **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [CU06 University](Philosophy-and-the-Arts#cu06--university "University · CORE · Medieval")
+- **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [PH04 Scientific Method](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern")
 
 ### MC07 · Hero's Aeolipile (Early Steam)
 

@@ -2,11 +2,11 @@
 
 **Available from:** Game Start
 
-**15 breakthroughs** — CORE 6 · STANDARD 6 · UNCOMMON 1 · RARE 1 · UNIQUE 1 — Primitive – Modern
+**14 breakthroughs** — CORE 5 · STANDARD 6 · UNCOMMON 1 · RARE 1 · UNIQUE 1 — Primitive – Modern
 
-**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1)
+**Builds on:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1)
 
-**Leads into:** [Fire](Fire) (2) · [Stonework](Stonework) (1) · [Animal Husbandry](Animal-Husbandry) (11) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (3) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Medicine](Medicine) (1) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (2) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1) · [Genetics](Genetics) (1) · [Aeronautics](Aeronautics) (1) · [Space Engineering](Space-Engineering) (1) · [Energy Systems](Energy-Systems) (1)
+**Leads into:** [Fire](Fire) (2) · [Stonework](Stonework) (1) · [Animal Husbandry](Animal-Husbandry) (11) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (3) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Medicine](Medicine) (2) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (2) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1) · [Genetics](Genetics) (1) · [Aeronautics](Aeronautics) (1) · [Space Engineering](Space-Engineering) (1) · [Energy Systems](Energy-Systems) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -20,7 +20,6 @@
 | [O04](#o04--tidal-patterns) | Tidal Patterns | STANDARD | Primitive | [O01](#o01--star-tracking "Star Tracking · CORE · Primitive") + Coastal location |
 | [O05](#o05--celestial-mathematics) | Celestial Mathematics | CORE | Ancient | [O01](#o01--star-tracking "Star Tracking · CORE · Primitive") + [SO01](Social-Organization#so01--basic-counting "Basic Counting · CORE · Primitive") (Basic Counting) |
 | [O06](#o06--natural-philosophy) | Natural Philosophy | CORE | Classical | [O01](#o01--star-tracking "Star Tracking · CORE · Primitive") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) |
-| [O07](#o07--comparative-anatomy) | Comparative Anatomy | CORE | Classical | [O03](#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) |
 | [O08](#o08--geological-observation) | Geological Observation | CORE | Ancient | [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") (Ore Identification) |
 | [O09](#o09--migratory-pattern-mapping) | Migratory Pattern Mapping | UNCOMMON | Primitive | [O03](#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") |
 | [O10](#o10--antikythera-style-mechanism) | Antikythera-Style Mechanism | RARE | Classical | [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
@@ -46,14 +45,12 @@ flowchart LR
   n_O06["O06 Natural Philosophy"]:::CORE
   n_O16["O16 Sacred Astronomy Tradition"]:::UNIQUE
   n_O03["O03 Animal Behavior Study"]:::CORE
-  n_O07["O07 Comparative Anatomy"]:::CORE
   n_O09["O09 Migratory Pattern Mapping"]:::UNCOMMON
   n_O08["O08 Geological Observation"]:::CORE
   n_O01 --> n_O02
   n_O01 --> n_O04
   n_O01 --> n_O05
   n_O01 --> n_O06
-  n_O03 --> n_O07
   n_O03 --> n_O09
   n_O05 --> n_O10
   n_O02 --> n_O12
@@ -71,7 +68,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 8 of these 15 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 7 of these 14 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -94,7 +91,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Primitive
 - **Prerequisites:** None
 - **Unlocks:** *Unlocks* **[Animal Husbandry](Animal-Husbandry)** focus; **Camp** (improvement — hunting grounds; moved here from [O09](#o09--migratory-pattern-mapping "Migratory Pattern Mapping · UNCOMMON · Primitive")).
-- **Leads to:** [O07 Comparative Anatomy](#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical"), [O09 Migratory Pattern Mapping](#o09--migratory-pattern-mapping "Migratory Pattern Mapping · UNCOMMON · Primitive"), [AH01 Dog Domestication](Animal-Husbandry#ah01--dog-domestication "Dog Domestication · STANDARD · Primitive"), [AH02 Herd Animal Domestication](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive"), [AH03 Horse Domestication](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient"), [AH05 Camel Domestication](Animal-Husbandry#ah05--camel-domestication "Camel Domestication · UNCOMMON · Ancient"), [AH06 Elephant Domestication](Animal-Husbandry#ah06--elephant-domestication "Elephant Domestication · UNCOMMON · Ancient"), [AH07 Falconry](Animal-Husbandry#ah07--falconry "Falconry · UNCOMMON · Classical"), [AH10 Llama/Alpaca Domestication](Animal-Husbandry#ah10--llamaalpaca-domestication "Llama/Alpaca Domestication · UNIQUE · Primitive"), [AH12 Reindeer Herding](Animal-Husbandry#ah12--reindeer-herding "Reindeer Herding · UNIQUE · Primitive"), [AH13 Steppe Rider Tradition](Animal-Husbandry#ah13--steppe-rider-tradition "Steppe Rider Tradition · UNIQUE · Ancient"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
+- **Leads to:** [O09 Migratory Pattern Mapping](#o09--migratory-pattern-mapping "Migratory Pattern Mapping · UNCOMMON · Primitive"), [AH01 Dog Domestication](Animal-Husbandry#ah01--dog-domestication "Dog Domestication · STANDARD · Primitive"), [AH02 Herd Animal Domestication](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive"), [AH03 Horse Domestication](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient"), [AH05 Camel Domestication](Animal-Husbandry#ah05--camel-domestication "Camel Domestication · UNCOMMON · Ancient"), [AH06 Elephant Domestication](Animal-Husbandry#ah06--elephant-domestication "Elephant Domestication · UNCOMMON · Ancient"), [AH07 Falconry](Animal-Husbandry#ah07--falconry "Falconry · UNCOMMON · Classical"), [AH10 Llama/Alpaca Domestication](Animal-Husbandry#ah10--llamaalpaca-domestication "Llama/Alpaca Domestication · UNIQUE · Primitive"), [AH12 Reindeer Herding](Animal-Husbandry#ah12--reindeer-herding "Reindeer Herding · UNIQUE · Primitive"), [AH13 Steppe Rider Tradition](Animal-Husbandry#ah13--steppe-rider-tradition "Steppe Rider Tradition · UNIQUE · Ancient"), [MD03 Anatomy Study](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
 
 ### O04 · Tidal Patterns
 
@@ -115,14 +112,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Classical
 - **Prerequisites:** [O01](#o01--star-tracking "Star Tracking · CORE · Primitive") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing)
 - **Unlocks:** **The Oracle** (world wonder); **National College** (national wonder — the Academy); +5% Insight to all foci.
-- **Leads to:** [ME17 Assaying](Metallurgy#me17--assaying "Assaying · STANDARD · Classical"), [MA05 Calculus](Mathematics#ma05--calculus "Calculus · CORE · Early Modern"), [PH01 Formal Logic](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical"), [PH12 Harmonious Inquiry](Philosophy-and-the-Arts#ph12--harmonious-inquiry "Harmonious Inquiry · UNIQUE · Classical"), [TH09 Caloric Theory](Thermodynamics#th09--caloric-theory "Caloric Theory · STANDARD · Early Modern"), [TH13 The Weight of the Air](Thermodynamics#th13--the-weight-of-the-air "The Weight of the Air · STANDARD · Classical"), [CH01 Alchemy](Chemistry#ch01--alchemy "Alchemy · CORE · Classical"), [EL02 Voltaic Pile (Battery)](Electricity#el02--voltaic-pile-battery "Voltaic Pile (Battery) · CORE · Early Modern")
-
-### O07 · Comparative Anatomy
-
-- **Tier:** CORE · **Era:** Classical
-- **Prerequisites:** [O03](#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine)
-- **Unlocks:** *Unlocks* **[Medicine](Medicine)** focus.
-- **Leads to:** [MD03 Anatomy Study](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical")
+- **Leads to:** [ME17 Assaying](Metallurgy#me17--assaying "Assaying · STANDARD · Classical"), [MA05 Calculus](Mathematics#ma05--calculus "Calculus · CORE · Early Modern"), [PH01 Formal Logic](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical"), [PH12 Harmonious Inquiry](Philosophy-and-the-Arts#ph12--harmonious-inquiry "Harmonious Inquiry · UNIQUE · Classical"), [MD03 Anatomy Study](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical"), [TH09 Caloric Theory](Thermodynamics#th09--caloric-theory "Caloric Theory · STANDARD · Early Modern"), [TH13 The Weight of the Air](Thermodynamics#th13--the-weight-of-the-air "The Weight of the Air · STANDARD · Classical"), [CH01 Alchemy](Chemistry#ch01--alchemy "Alchemy · CORE · Classical"), [EL02 Voltaic Pile (Battery)](Electricity#el02--voltaic-pile-battery "Voltaic Pile (Battery) · CORE · Early Modern")
 
 ### O08 · Geological Observation
 
