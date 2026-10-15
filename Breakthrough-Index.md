@@ -240,7 +240,7 @@
 
 | Breakthrough | ID | Focus | Tier | Era |
 |---|---|---|---|---|
-| [Gearing](Mechanics#mc03--gearing "Gearing · CORE · Ancient") | MC03 | [Mechanics](Mechanics) | CORE | Ancient |
+| [Gearing](Mechanics#mc03--gearing "Gearing · CORE · Classical") | MC03 | [Mechanics](Mechanics) | CORE | Classical |
 | [Gene Therapy](Medicine#md11--gene-therapy "Gene Therapy · STANDARD · Atomic") | MD11 | [Medicine](Medicine) | STANDARD | Atomic |
 | [General Relativity](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") | RC02 | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE | Modern |
 | [Generation Ship](Space-Engineering#se11--generation-ship "Generation Ship · STANDARD · Space") | SE11 | [Space Engineering](Space-Engineering) | STANDARD | Space |

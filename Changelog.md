@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.118 – v3.110
+## v3.119 – v3.110
 
+- [v3.119 — Gearing Is Classical](Changelog-v3-110s#v3119--gearing-is-classical)
 - [v3.118 — Glass Without a Shore](Changelog-v3-110s#v3118--glass-without-a-shore)
 - [v3.117 — The Windmill, the Dry Country's Mill](Changelog-v3-110s#v3117--the-windmill-the-dry-countrys-mill)
 - [v3.116 — The University Before the Press; Comparative Anatomy Merged](Changelog-v3-110s#v3116--the-university-before-the-press-comparative-anatomy-merged)

@@ -1,6 +1,6 @@
 <sub>[Focus Areas](Focus-Areas) · Design document §3</sub>
 
-**Available from:** [WM01](Water-Management#wm01--canal-building "Canal Building · CORE · Ancient") (Canal) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing), or [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") (Laws of Thermodynamics) + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") (Electromagnetism)
+**Available from:** [WM01](Water-Management#wm01--canal-building "Canal Building · CORE · Ancient") (Canal) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing), or [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") (Laws of Thermodynamics) + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") (Electromagnetism)
 
 *Also reachable in this focus (dual-path; home focus in parentheses): Water Mill ([WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical"), from [Water Management](Water-Management)); Windmill ([MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval"), from [Mechanics](Mechanics)); Stirling Engine Mastery ([TH08](Thermodynamics#th08--stirling-engine-mastery "Stirling Engine Mastery · STANDARD · Early Modern"), from [Thermodynamics](Thermodynamics)). The Water Mill is the first mechanical power source beyond muscle.*
 

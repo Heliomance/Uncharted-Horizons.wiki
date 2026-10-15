@@ -34,8 +34,8 @@
 | Era | CORE | STANDARD | UNCOMMON | RARE | UNIQUE | Total |
 |---|---|---|---|---|---|---|
 | Primitive | 23 | 7 | 6 | 1 | 12 | 49 |
-| Ancient | 23 | 15 | 5 | 4 | 27 | 74 |
-| Classical | 8 | 13 | 6 | 5 | 10 | 42 |
+| Ancient | 22 | 15 | 5 | 4 | 27 | 73 |
+| Classical | 9 | 13 | 6 | 5 | 10 | 43 |
 | Medieval | 16 | 14 | 3 | 3 | 5 | 41 |
 | Early Modern | 19 | 26 | 1 | 3 | 0 | 49 |
 | Modern | 26 | 46 | 8 | 1 | 0 | 81 |

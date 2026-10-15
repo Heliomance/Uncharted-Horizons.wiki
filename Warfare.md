@@ -23,14 +23,14 @@
 | [WA06](#wa06--fortification-design) | Fortification Design | CORE | Ancient | [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch) + [WA01](#wa01--formation-fighting "Formation Fighting · CORE · Ancient") |
 | [WA07](#wa07--cavalry-tactics) | Cavalry Tactics | STANDARD | Ancient | [WA01](#wa01--formation-fighting "Formation Fighting · CORE · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") (Horse) |
 | [WA08](#wa08--chariot-warfare) | Chariot Warfare | STANDARD | Ancient | [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") (Horse) + [MC01](Mechanics#mc01--wheel "Wheel · CORE · Primitive") (Wheel) |
-| [WA09](#wa09--crossbow) | Crossbow | STANDARD | Medieval | [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [WA09](#wa09--crossbow) | Crossbow | STANDARD | Medieval | [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [WA10](#wa10--gunpowder) | Gunpowder | CORE | Medieval | [F07](Fire#f07--advanced-pyrotechnics "Advanced Pyrotechnics · CORE · Medieval") (Pyrotechnics) + [MI08](Mining#mi08--saltpeter-mining "Saltpeter Mining · CORE · Medieval") (Saltpeter) + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur) |
 | [WA11](#wa11--trebuchet) | Trebuchet | STANDARD | Medieval | [WA05](#wa05--siege-warfare "Siege Warfare · STANDARD · Classical") + [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient") (Geometry) |
 | [WA12](#wa12--greek-fire-naval-warfare) | Greek Fire Naval Warfare | UNCOMMON | Classical | [F06](Fire#f06--greek-fire "Greek Fire · UNCOMMON · Classical") (Greek Fire) + [SF05](Seafaring#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") (Trireme) |
 | [WA13](#wa13--guerrilla-tactics) | Guerrilla Tactics | UNCOMMON | Classical | [WA01](#wa01--formation-fighting "Formation Fighting · CORE · Ancient") + Forest/jungle/mountain terrain |
 | [WA14](#wa14--mongol-combined-arms) | Mongol Combined Arms | UNIQUE | Medieval | [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") + [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") + [WA27](#wa27--stirrup "Stirrup · STANDARD · Medieval") (Stirrup) + Steppe/grassland biome |
 | [WA16](#wa16--rifling) | Rifling | CORE | Early Modern | [WA10](#wa10--gunpowder "Gunpowder · CORE · Medieval") + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
-| [WA17](#wa17--repeating-crossbow-chu-ko-nu) | Repeating Crossbow (Chu-Ko-Nu) | RARE | Medieval | [WA09](#wa09--crossbow "Crossbow · STANDARD · Medieval") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [WA17](#wa17--repeating-crossbow-chu-ko-nu) | Repeating Crossbow (Chu-Ko-Nu) | RARE | Medieval | [WA09](#wa09--crossbow "Crossbow · STANDARD · Medieval") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [WA18](#wa18--pneumatic-weaponry) | Pneumatic Weaponry | RARE | Early Modern | [MC10](Mechanics#mc10--precision-machining "Precision Machining · CORE · Early Modern") (Precision Machining) + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
 | [WA19](#wa19--railgun-concept) | Railgun Concept | RARE | Modern | [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") (Electromagnetism) + [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") (Bessemer) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") (Calculus) |
 | [WA20](#wa20--drone-warfare) | Drone Warfare | CORE | Atomic | [AE03](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") (Flight) + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Computer) + [EN03](Electronics#en03--integrated-circuit "Integrated Circuit · CORE · Atomic") (Integrated Circuit) |
@@ -155,7 +155,7 @@ flowchart LR
 ### WA09 · Crossbow
 
 - **Tier:** STANDARD · **Era:** Medieval
-- **Prerequisites:** [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Crossbowman** (unit).
 - **Leads to:** [WA17 Repeating Crossbow (Chu-Ko-Nu)](#wa17--repeating-crossbow-chu-ko-nu "Repeating Crossbow (Chu-Ko-Nu) · RARE · Medieval")
 
@@ -201,7 +201,7 @@ flowchart LR
 ### WA17 · Repeating Crossbow (Chu-Ko-Nu)
 
 - **Tier:** RARE · **Era:** Medieval
-- **Prerequisites:** [WA09](#wa09--crossbow "Crossbow · STANDARD · Medieval") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [WA09](#wa09--crossbow "Crossbow · STANDARD · Medieval") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Repeating Crossbowman**ⁿ [unit, Archery type; cost 130; mv 2; str 13; ranged str 16; range 2; ⟨[1] additional attacks per turn⟩]. Dominant ranged unit of a [GUNPOWDER_ABSENT](Worked-Example-Worlds#the-no-gunpowder-world) world. (China's Chu-Ko-Nu remains Chinese.)
 - **Notes:** Chinese-inspired. An exciting discovery when it appears.
 

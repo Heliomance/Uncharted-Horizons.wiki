@@ -17,7 +17,7 @@
 | [WM01](#wm01--canal-building) | Canal Building | CORE | Ancient | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") + [S03](Stonework#s03--quarrying "Quarrying · CORE · Ancient") (Quarrying) |
 | [WM02](#wm02--aqueduct) | Aqueduct | CORE | Ancient | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch) |
 | [WM03](#wm03--qanat-system) | Qanat System | UNIQUE | Ancient | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") + Desert/arid biome |
-| [WM05](#wm05--water-mill) | Water Mill | CORE | Classical | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [WM05](#wm05--water-mill) | Water Mill | CORE | Classical | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [WM06](#wm06--dam-construction) | Dam Construction | STANDARD | Modern | [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") (Aqueduct — flood control) + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator) |
 | [WM07](#wm07--desalination) | Desalination | STANDARD | Atomic | [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") |
 | [WM08](#wm08--stepwell-architecture) | Stepwell Architecture | UNIQUE | Ancient | [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") + Arid/semi-arid biome |
@@ -85,7 +85,7 @@ flowchart LR
 ### WM05 · Water Mill
 
 - **Tier:** CORE · **Era:** Classical
-- **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Water Mill**. *Also discoverable through [Energy Systems](Energy-Systems).*
 - **Notes:** Absorbs the former ES01 (Water Wheel), which duplicated it. Its alternative on the industrial chain, for a civilisation without a river or water source, is the Windmill ([MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval"), v3.117).
 - **Leads to:** [ME08 Blast Furnace](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval"), [ME18 Plate Armour](Metallurgy#me18--plate-armour "Plate Armour · CORE · Medieval"), [WM12 Tidal Mill](#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [MC19 Crank and Connecting Rod](Mechanics#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")

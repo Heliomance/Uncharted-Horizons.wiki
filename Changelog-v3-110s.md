@@ -2,6 +2,14 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.119 — Gearing Is Classical
+
+- **Gearing ([MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical")) moves from the Ancient to the Classical era.** Toothed gears are Hellenistic and Han: Philo's geared water wheel (3rd century BC), the Antikythera mechanism (2nd century BC), Vitruvius's water mill and hodometer, and Han China's bronze gears. The row's own text already called its machines Hellenistic and Han-era; only the lever and pulley merged into it are older. It remains available from the Ancient era (the Wheel and Geometry), one era early at the era premium.
+- **Nothing breaks:** no Ancient row requires Gearing, and the battery's results are unchanged. Eight rows that could be had from the Ancient era now wait for the Classical: the Water Mill, Hero's Aeolipile and the Antikythera-Style Mechanism (now available in their own era), the Windmill, the Printing Press and the Crossbow (one era early instead of two), and the Cotton Gin and the Ornithopter (two instead of three). Rows available two or more eras early fall from 20 to 17.
+- **Measured** (familiar world, three benchmark players, 900 games, against v3.118 with the same seeds): victory medians unchanged; 8 unfinished games against 7, all STANDARD build-list ideas that never occurred.
+- **Not simulated:** Gearing's bonuses (faster Mines and Farms, +10% Production on wonders) arrive later in a typical game; Gearing now counts toward entering the Classical era; and Energy Systems' early route, Canal Building with Gearing, opens later.
+- ~544 breakthroughs.
+
 ## v3.118 — Glass Without a Shore
 
 - **Glassmaking no longer needs a desert or coast tile.** It requires Kiln Construction and either Charcoal Production or a desert or coast tile: the two traditions of glass. Soda glass took its flux from natron and the ash of salt-loving plants of desert and shore (Egypt, Rome, Venice). Potash glass took it from wood ash: the forest glass of inland Europe (Theophilus, c. 1120: two parts beechwood ash to one of sand washed from a river), later Bohemian crystal. The silica was never the difficulty: river sand, crushed quartz pebbles and sandstone are found almost everywhere, and inland China made glass with lead and barium.

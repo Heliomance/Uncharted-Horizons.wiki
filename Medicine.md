@@ -21,7 +21,7 @@
 | [MD05](#md05--germ-theory) | Germ Theory | CORE | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method) + [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") (Telescope — the microscope) |
 | [MD06](#md06--antibiotics) | Antibiotics | STANDARD | Atomic | [MD05](#md05--germ-theory "Germ Theory · CORE · Modern") (Germ Theory validated) + [CH07](Chemistry#ch07--organic-chemistry "Organic Chemistry · CORE · Modern") (Organic Chemistry) |
 | [MD07](#md07--anaesthesia) | Anaesthesia | STANDARD | Modern | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") (Distillation) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory — the pneumatic chemists' gases) |
-| [MD08](#md08--prosthetics) | Prosthetics | UNCOMMON | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [MD08](#md08--prosthetics) | Prosthetics | UNCOMMON | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [MD09](#md09--trepanation-tradition) | Trepanation Tradition | RARE | Ancient | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") |
 | [MD10](#md10--traditional-medicine-integration) | Traditional Medicine Integration | UNIQUE | Classical | [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") + [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + Diverse biome (3+ terrain types) |
 | [MD11](#md11--gene-therapy) | Gene Therapy | STANDARD | Atomic | [GN03](Genetics#gn03--genetic-engineering "Genetic Engineering · STANDARD · Atomic") (Genetic Engineering) + [MASS_MEDICINE](Foundational-Questions#understanding-tokens) token ([MD06](#md06--antibiotics "Antibiotics · STANDARD · Atomic") germ, [MD18](#md18--humoral-pharmacology "Humoral Pharmacology · STANDARD · Modern") humoral, or [MD16](#md16--miasma-engineering "Miasma Engineering · STANDARD · Modern") miasma) |
@@ -149,7 +149,7 @@ flowchart LR
 ### MD08 · Prosthetics
 
 - **Tier:** UNCOMMON · **Era:** Modern
-- **Prerequisites:** [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** ⟨All newly-trained [Land] units [in all cities] receive the [Medic] promotion⟩ — the wounded return to the line. Prerequisite for Cybernetic Enhancement ([MD12](#md12--cybernetic-enhancement "Cybernetic Enhancement · RARE · Atomic")).
 - **Leads to:** [MD12 Cybernetic Enhancement](#md12--cybernetic-enhancement "Cybernetic Enhancement · RARE · Atomic")
 

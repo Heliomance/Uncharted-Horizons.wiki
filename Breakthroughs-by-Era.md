@@ -58,7 +58,7 @@
 
 ## Ancient
 
-74 breakthroughs.
+73 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -134,12 +134,11 @@
 | [WM08](Water-Management#wm08--stepwell-architecture "Stepwell Architecture · UNIQUE · Ancient") | Stepwell Architecture | [Water Management](Water-Management) | UNIQUE |
 | [WM09](Water-Management#wm09--rice-paddy-mastery "Rice Paddy Mastery · UNIQUE · Ancient") | Rice Paddy Mastery | [Water Management](Water-Management) | UNIQUE |
 | [WM10](Water-Management#wm10--ice-architecture "Ice Architecture · UNIQUE · Ancient") | Ice Architecture | [Water Management](Water-Management) | UNIQUE |
-| [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") | Gearing | [Mechanics](Mechanics) | CORE |
 | [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") | Glassmaking | [Optics](Optics) | CORE |
 
 ## Classical
 
-42 breakthroughs.
+43 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -179,6 +178,7 @@
 | [TR14](Trade#tr14--bazaar-economy "Bazaar Economy · UNIQUE · Classical") | Bazaar Economy | [Trade](Trade) | UNIQUE |
 | [TR17](Trade#tr17--long-distance-trade "Long-Distance Trade · STANDARD · Classical") | Long-Distance Trade | [Trade](Trade) | STANDARD |
 | [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") | Water Mill | [Water Management](Water-Management) | CORE |
+| [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") | Gearing | [Mechanics](Mechanics) | CORE |
 | [MC07](Mechanics#mc07--heros-aeolipile-early-steam "Hero's Aeolipile (Early Steam) · RARE · Classical") | Hero's Aeolipile (Early Steam) | [Mechanics](Mechanics) | RARE |
 | [MC13](Mechanics#mc13--perpetual-motion-understanding "Perpetual Motion Understanding · RARE · Classical") | Perpetual Motion Understanding | [Mechanics](Mechanics) | RARE |
 | [TH13](Thermodynamics#th13--the-weight-of-the-air "The Weight of the Air · STANDARD · Classical") | The Weight of the Air | [Thermodynamics](Thermodynamics) | STANDARD |

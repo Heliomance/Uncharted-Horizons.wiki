@@ -50,7 +50,6 @@
 | [TX10](Textiles-and-Materials#tx10--paper-making "Paper Making · CORE · Ancient") | Paper Making | [Textiles & Materials](Textiles-and-Materials) | Ancient |
 | [WM01](Water-Management#wm01--canal-building "Canal Building · CORE · Ancient") | Canal Building | [Water Management](Water-Management) | Ancient |
 | [WM02](Water-Management#wm02--aqueduct "Aqueduct · CORE · Ancient") | Aqueduct | [Water Management](Water-Management) | Ancient |
-| [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") | Gearing | [Mechanics](Mechanics) | Ancient |
 | [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") | Glassmaking | [Optics](Optics) | Ancient |
 | [G07](Foraging#g07--botanical-classification "Botanical Classification · CORE · Classical") | Botanical Classification | [Foraging](Foraging) | Classical |
 | [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") | Natural Philosophy | [Observation](Observation) | Classical |
@@ -59,6 +58,7 @@
 | [PH01](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") | Formal Logic | [Philosophy and the Arts](Philosophy-and-the-Arts) | Classical |
 | [MD03](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical") | Anatomy Study | [Medicine](Medicine) | Classical |
 | [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") | Water Mill | [Water Management](Water-Management) | Classical |
+| [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") | Gearing | [Mechanics](Mechanics) | Classical |
 | [CH01](Chemistry#ch01--alchemy "Alchemy · CORE · Classical") | Alchemy | [Chemistry](Chemistry) | Classical |
 | [F07](Fire#f07--advanced-pyrotechnics "Advanced Pyrotechnics · CORE · Medieval") | Advanced Pyrotechnics | [Fire](Fire) | Medieval |
 | [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") | Banking | [Social Organization](Social-Organization) | Medieval |

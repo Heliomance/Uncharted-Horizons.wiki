@@ -17,7 +17,7 @@
 | [TX01](#tx01--weaving) | Weaving | CORE | Primitive | [G01](Foraging#g01--plant-identification "Plant Identification · CORE · Primitive") or [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") |
 | [TX02](#tx02--dyeing) | Dyeing | STANDARD | Ancient | [TX01](#tx01--weaving "Weaving · CORE · Primitive") + [G01](Foraging#g01--plant-identification "Plant Identification · CORE · Primitive") |
 | [TX03](#tx03--silk-production) | Silk Production | UNIQUE | Ancient | [G05](Foraging#g05--insect-cultivation "Insect Cultivation · UNCOMMON · Primitive") (Insect Cultivation) + [TX01](#tx01--weaving "Weaving · CORE · Primitive") + Temperate/subtropical biome |
-| [TX05](#tx05--cotton-gin) | Cotton Gin | STANDARD | Early Modern | [TX01](#tx01--weaving "Weaving · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [TX05](#tx05--cotton-gin) | Cotton Gin | STANDARD | Early Modern | [TX01](#tx01--weaving "Weaving · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [TX08](#tx08--carbon-fiber) | Carbon Fiber | CORE | Atomic | [CH07](Chemistry#ch07--organic-chemistry "Organic Chemistry · CORE · Modern") + [CH11](Chemistry#ch11--polymer-science "Polymer Science · CORE · Modern") (Polymer Science) |
 | [TX10](#tx10--paper-making) | Paper Making | CORE | Ancient | [TX01](#tx01--weaving "Weaving · CORE · Primitive") + ([WM01](Water-Management#wm01--canal-building "Canal Building · CORE · Ancient") (Canal — water processing) or [F02](Fire#f02--kiln-construction "Kiln Construction · CORE · Primitive") (Kiln Construction — bark processing)) |
 | [TX11](#tx11--tapa-cloth-tradition) | Tapa Cloth Tradition | UNIQUE | Primitive | [TX01](#tx01--weaving "Weaving · CORE · Primitive") + Tropical biome + Coastal biome |
@@ -76,7 +76,7 @@ flowchart LR
 ### TX05 · Cotton Gin
 
 - **Tier:** STANDARD · **Era:** Early Modern
-- **Prerequisites:** [TX01](#tx01--weaving "Weaving · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [TX01](#tx01--weaving "Weaving · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Textile Mill**ⁿ [220/2; requires a **Weaver** in this city; +2 Gold; Engineer ×1; ⟨[+1 Gold] from [Cotton] tiles [in this city]⟩].
 
 ### TX08 · Carbon Fiber

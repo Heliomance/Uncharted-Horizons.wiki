@@ -28,7 +28,7 @@
 | [SF10](#sf10--drydock) | Drydock | STANDARD | Medieval | [SF05](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch) |
 | [SF11](#sf11--ship-of-the-line) | Ship of the Line | STANDARD | Early Modern | [SF09](#sf09--caraveldeep-ocean-ship "Caravel/Deep Ocean Ship · STANDARD · Medieval") + [WA22](Warfare#wa22--cannons "Cannons · STANDARD · Medieval") (Cannons) |
 | [SF12](#sf12--ironclad) | Ironclad | STANDARD | Modern | [SF11](#sf11--ship-of-the-line "Ship of the Line · STANDARD · Early Modern") + [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") |
-| [SF13](#sf13--submarine) | Submarine | STANDARD | Modern | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [SF13](#sf13--submarine) | Submarine | STANDARD | Modern | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [SF14](#sf14--nuclear-submarine) | Nuclear Submarine | STANDARD | Atomic | [SF13](#sf13--submarine "Submarine · STANDARD · Modern") + ([NP03](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") Nuclear Fission, or [QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic") Bound-Energy Release) |
 | [SF15](#sf15--ekranoplan) | Ekranoplan | RARE | Atomic | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [AE03](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") (Flight) |
 | [SF16](#sf16--dhow-monsoon-trading) | Dhow Monsoon Trading | UNIQUE | Classical | [SF05](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") + [TR01](Trade#tr01--barter-system "Barter System · STANDARD · Primitive") + Desert/arid coastal biome |
@@ -172,7 +172,7 @@ flowchart LR
 ### SF13 · Submarine
 
 - **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Submarine** (unit — base-game `Invisible to others`).
 - **Leads to:** [SF14 Nuclear Submarine](#sf14--nuclear-submarine "Nuclear Submarine · STANDARD · Atomic")
 

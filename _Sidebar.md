@@ -15,7 +15,8 @@
 
 - *From the start:* [Fire](Fire) · [Foraging](Foraging) · [Stonework](Stonework) · [Observation](Observation) · [Social Organization](Social-Organization) · [Seafaring](Seafaring)
 - *Opening in the Primitive era:* [Farming](Farming) · [Animal Husbandry](Animal-Husbandry) · [Mining](Mining) · [Metallurgy](Metallurgy) · [Warfare](Warfare) · [Philosophy and the Arts](Philosophy-and-the-Arts) · [Textiles & Materials](Textiles-and-Materials) · [Water Management](Water-Management)
-- *Opening in the Ancient era:* [Construction](Construction) · [Mathematics](Mathematics) · [Medicine](Medicine) · [Trade](Trade) · [Mechanics](Mechanics) · [Chemistry](Chemistry) · [Optics](Optics) · [Energy Systems](Energy-Systems)
+- *Opening in the Ancient era:* [Construction](Construction) · [Mathematics](Mathematics) · [Medicine](Medicine) · [Trade](Trade) · [Mechanics](Mechanics) · [Chemistry](Chemistry) · [Optics](Optics)
+- *Opening in the Classical era:* [Energy Systems](Energy-Systems)
 - *Opening in the Medieval era:* [Electricity](Electricity)
 - *Opening in the Early Modern era:* [Thermodynamics](Thermodynamics) · [Quintessic Physics](Quintessic-Physics) · [Relativity & Cosmology](Relativity-and-Cosmology)
 - *Opening in the Modern era:* [Electronics](Electronics) · [Nuclear Physics](Nuclear-Physics) · [Quantum Physics](Quantum-Physics) · [Rocketry](Rocketry) · [Materials Science](Materials-Science) · [Genetics](Genetics) · [Aeronautics](Aeronautics)

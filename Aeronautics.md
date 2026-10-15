@@ -20,10 +20,10 @@
 | [AE02](#ae02--dirigibleairship) | Dirigible/Airship | STANDARD | Modern | [AE01](#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern") + ([MC09](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern") or [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator — the motor)) |
 | [AE03](#ae03--heavier-than-air-flight) | Heavier-Than-Air Flight | CORE | Modern | [MC09](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern") + [MA03](Mathematics#ma03--basic-algebra "Basic Algebra · CORE · Classical") (Basic Algebra — trigonometry) |
 | [AE04](#ae04--jet-engine) | Jet Engine | STANDARD | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [TH03](Thermodynamics#th03--turbine-design "Turbine Design · CORE · Modern") (Turbine) + ([ME14](Metallurgy#me14--titanium-working "Titanium Working · UNCOMMON · Atomic") or [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern")) |
-| [AE05](#ae05--helicopter) | Helicopter | STANDARD | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [AE05](#ae05--helicopter) | Helicopter | STANDARD | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [AE07](#ae07--stealth-technology) | Stealth Technology | UNCOMMON | Atomic | [AE04](#ae04--jet-engine "Jet Engine · STANDARD · Modern") + [EN04](Electronics#en04--radar "Radar · STANDARD · Modern") (Radar) + ([MS03](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic") or [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient")) |
 | [AE08](#ae08--scramjet) | Scramjet | UNCOMMON | Atomic | [AE04](#ae04--jet-engine "Jet Engine · STANDARD · Modern") (Jet Engine — supersonic) + [MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") (Composite Materials) + [TH05](Thermodynamics#th05--carnot-efficiency "Carnot Efficiency · STANDARD · Early Modern") |
-| [AE09](#ae09--ornithopter) | Ornithopter | RARE | Early Modern | [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") |
+| [AE09](#ae09--ornithopter) | Ornithopter | RARE | Early Modern | [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") |
 | [AE10](#ae10--flying-boat) | Flying Boat | STANDARD | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [SF10](Seafaring#sf10--drydock "Drydock · STANDARD · Medieval") (Drydock) |
 | [AE11](#ae11--electric-aviation) | Electric Aviation | UNCOMMON | Atomic | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + ([EL12](Electricity#el12--room-temperature-superconductor "Room Temperature Superconductor · RARE · Atomic") (Room Temp Superconductor) or ([EL02](Electricity#el02--voltaic-pile-battery "Voltaic Pile (Battery) · CORE · Early Modern") (Voltaic Pile — batteries) + [EN10](Electronics#en10--miniaturization "Miniaturization · STANDARD · Atomic") (Miniaturization))) |
 | [AE13](#ae13--rigid-airship) | Rigid Airship | STANDARD | Modern | [AE02](#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern") (Dirigible/Airship) + [ME13](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern") (Aluminium Extraction — duralumin frames) |
@@ -124,7 +124,7 @@ flowchart LR
 ### AE05 · Helicopter
 
 - **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Helicopter Gunship**, **Marine** (units).
 
 ### AE07 · Stealth Technology
@@ -142,7 +142,7 @@ flowchart LR
 ### AE09 · Ornithopter
 
 - **Tier:** RARE · **Era:** Early Modern
-- **Prerequisites:** [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive")
+- **Prerequisites:** [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive")
 - **Unlocks:** **Ornithopter**ⁿ [unit, Scout; cost 80; mv 4; str 5; ⟨[+2] Sight⟩; ⟨Ignores terrain cost⟩] — flight before the combustion engine. RARE.
 - **Notes:** Speculative.
 

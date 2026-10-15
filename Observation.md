@@ -22,7 +22,7 @@
 | [O06](#o06--natural-philosophy) | Natural Philosophy | CORE | Classical | [O01](#o01--star-tracking "Star Tracking · CORE · Primitive") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) |
 | [O08](#o08--geological-observation) | Geological Observation | CORE | Ancient | [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") (Ore Identification) |
 | [O09](#o09--migratory-pattern-mapping) | Migratory Pattern Mapping | UNCOMMON | Primitive | [O03](#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") |
-| [O10](#o10--antikythera-style-mechanism) | Antikythera-Style Mechanism | RARE | Classical | [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
+| [O10](#o10--antikythera-style-mechanism) | Antikythera-Style Mechanism | RARE | Classical | [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [O12](#o12--atmospheric-science) | Atmospheric Science | STANDARD | Modern | [O02](#o02--weather-prediction "Weather Prediction · STANDARD · Primitive") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") (Calculus) |
 | [O13](#o13--mechanical-ephemeris) | Mechanical Ephemeris | STANDARD | Classical | [O10](#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") + ([SF04](Seafaring#sf04--celestial-navigation "Celestial Navigation · CORE · Ancient") (Celestial Navigation) or [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient")) |
 | [O14](#o14--tide-computing-engine) | Tide Computing Engine | STANDARD | Medieval | [O10](#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") + [O04](#o04--tidal-patterns "Tidal Patterns · STANDARD · Primitive") (Tidal Patterns) |
@@ -131,7 +131,7 @@ flowchart LR
 ### O10 · Antikythera-Style Mechanism
 
 - **Tier:** RARE · **Era:** Classical
-- **Prerequisites:** [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
+- **Prerequisites:** [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
 - **Unlocks:** **Antikythera Engine**ⁿ [national wonder; 120/0; +3 Science, +2 Culture; ⟨[+15]% [Science] [in this city]⟩]; +15% Insight to [Mathematics](Mathematics) and Observation. **Seed of the Antikythera chain** ([O13](#o13--mechanical-ephemeris "Mechanical Ephemeris · STANDARD · Classical")/[O14](#o14--tide-computing-engine "Tide Computing Engine · STANDARD · Medieval")/[O15](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")).
 - **Notes:** What if the Antikythera tradition continued?
 - **Leads to:** [O13 Mechanical Ephemeris](#o13--mechanical-ephemeris "Mechanical Ephemeris · STANDARD · Classical"), [O14 Tide Computing Engine](#o14--tide-computing-engine "Tide Computing Engine · STANDARD · Medieval"), [O15 Mechanical Weather Predictor](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")
