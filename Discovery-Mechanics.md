@@ -22,7 +22,7 @@ Insight a focus cannot use this turn, because it has nothing under study or has 
 
 *Specialisation of Labour.* Before [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") the split is a gentle **50/50**: the civilisation can always lean somewhere, but cannot yet concentrate sharply. Discovering **[SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") (Specialisation of Labor)** moves it to **80/20**, roughly doubling the concentrating power of the active focus. This gives the mechanic a thematic milestone (a society that has not yet specialised its labour cannot direct its inquiry sharply) without ever creating a dead-agency window: even at 50/50 the player is always steering. [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") is gated on a population-5 city, which on standard speed lands around **turn 25–40**, just as the tree begins to branch, which is when sharper concentration starts to matter. The gate scales with game speed automatically (Unciv applies the game-speed modifier to city growth). *(A "hard" variant, with no spread before [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient"), was considered and rejected: with the prioritisation unlock itself un-prioritisable, a slow food start could leave the opening inert. It remains available as a tuning knob.)*
 
-*An even pace.* [§2](Eras)'s era spans are drawn so that discoveries come at about 0.8 a turn in every era (v3.108). CORE ideas occur at once, so the opening's cadence is set by Insight and prices alone.
+*Pace.* [§2](Eras)'s era spans are drawn so that discoveries come at about 0.8 a turn up to the Early Modern era (v3.108); from the Modern era, prices are set so that a civilisation's own discoveries still come at about 0.8 a turn or fewer, and about one counting knowledge from rivals (v3.122). CORE ideas occur at once, so the opening's cadence is set by Insight and prices alone.
 
 A **focus queue** supports all of the above: the player may pre-set an order of Focus Areas that auto-advances when the active focus has nothing left under study, so sequencing through the foundations never requires per-turn clicking.
 
@@ -63,9 +63,9 @@ Windows and chances by era, at a good economy's era lengths ([§2](Eras); from t
 | Classical (31.8) | 15.9, 11.3% | 1.59% | 0.33% | 0.21% |
 | Medieval (37.4) | 18.7, 9.6% | 1.36% | 0.28% | 0.18% |
 | Early Modern (51.6) | 25.8, 7.1% | 0.99% | 0.20% | 0.13% |
-| Modern (60.5) | 30.2, 6.1% | 0.84% | 0.17% | 0.11% |
-| Atomic (48.6) | 24.3, 7.5% | 1.05% | 0.22% | 0.14% |
-| Space (29.0) | 14.5, 12.3% | 1.75% | 0.36% | 0.23% |
+| Modern (47.0) | 23.5, 7.8% | 1.08% | 0.22% | 0.14% |
+| Atomic (36.0) | 18.0, 10.0% | 1.41% | 0.29% | 0.19% |
+| Space (56.0) | 28.0, 6.6% | 0.91% | 0.19% | 0.12% |
 
 Windows are counted in turns, so a slower economy gets the same turns and less Insight in them. (UNIQUE's figures are the simulator's flat 6.5%, which stands in for the stacking penalty below.)
 

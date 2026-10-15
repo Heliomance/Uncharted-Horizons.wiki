@@ -18,7 +18,7 @@ A civilisation enters an era when it holds the number of breakthroughs above fro
 
 ## Era boundaries
 
-Each era is a span of the Insight curve: a civilisation's development is in an era while its cumulative Insight lies inside the span, and an era's discovery price is its span ÷ its expected discoveries ([§1.2](Discovery-Mechanics#insight-development-and-price)), so each discovery costs the same share of the era. The spans are set so that discoveries come at an even pace — about 0.8 a turn in every era, about 260 in a game — and so that a science victory takes as long as in base Civ V at every skill level: about 262 turns for a strong player, 320 for a good one and 396 for a casual one, against base Civ V's 260, 320 and 400 ([§7](Base-Game-Object-Assignments#era-lengths), Era lengths). Base Civ V's own eras, its tech-column costs, are shown for comparison; the fork's no longer coincide with them.
+Each era is a span of the Insight curve: a civilisation's development is in an era while its cumulative Insight lies inside the span. Up to the Early Modern era, an era's discovery price is its span ÷ its expected discoveries ([§1.2](Discovery-Mechanics#insight-development-and-price)), so each discovery costs the same share of the era, and the spans are set so that discoveries come at an even pace, about 0.8 a turn (v3.108). The last three eras follow base Civ V's own timing instead (v3.122, provisional): a good player's development enters the Atomic era around turn 228 and the Space era around turn 264, as base Civ V's does and about when civilisations enter them by the count above, and leaves the Space era around turn 320. Their prices are set so that a science victory takes as long as in base Civ V at every skill level, the length cultural and diplomatic victories are balanced against (about 320 turns for a good player and 400 for a casual one; [§7](Base-Game-Object-Assignments#era-lengths), Era lengths), and so that a civilisation's own discoveries come at about 0.8 a turn or fewer: the Modern and Atomic eras at 1.25× their v3.108 prices, the Space era at 2×. Base Civ V's own eras, its tech-column costs, are shown for comparison; the fork's no longer coincide with them.
 
 | Era | Insight span | Ends at | Turns (good player) | Price per discovery | Base Civ V's span |
 |---|---|---|---|---|---|
@@ -27,10 +27,12 @@ Each era is a span of the Insight curve: a civilisation's development is in an e
 | **Classical** | 1,538 | 2,259 | 32 | 65 | 1,275 |
 | **Medieval** | 4,269 | 6,528 | 37 | 144 | 3,900 |
 | **Early Modern** | 17,041 | 23,569 | 52 | 439 | 19,250 |
-| **Modern** | 51,592 | 75,161 | 60 | 951 | 41,300 |
-| **Atomic** | 68,607 | 143,768 | 49 | 1,369 | 46,000 |
-| **Space** | 51,842 | 195,610 | 29 (provisional) | 1,119 (×0.8, v3.112) | 90,200 |
+| **Modern** | 42,662 | 66,231 | 47 | 1,189 (×1.25) | 41,300 |
+| **Atomic** | 47,398 | 113,629 | 36 | 1,712 (×1.25) | 46,000 |
+| **Space** | 96,047 | 209,676 | 56 | 2,798 (×2) | 90,200 |
 
-The Space era's span is provisional. The FTL endgame ([§4](FTL-Endgame)) widened the era with the signature fields' pools and, at the span's price, stretched it from the provisional 29 turns to 45–50; v3.112 therefore sets its price per discovery 20% below the span's (1,399 → 1,119), which scales every Space-era row alike — tests, builds, instruments' breakthroughs and pools. Measured on the full design, a good economy then wins near turn 295 and an average one near 380 (see the v3.112 changelog). Era *entry* (above) is separate from these spans and was measured before they were redrawn.
+## The late eras (v3.122, provisional; to be confirmed in play)
+
+Until v3.122 development entered the Space era around turn 285 on a good economy, 24–29 turns after civilisations entered it by count, so the FTL race was bought at the ahead-of-time premium and finished before development reached the Space era. A Space-era discovery cost only half a turn of a good economy's Insight: §2 divided the era's span by all its expected content, most of it rows no single game reaches, and v3.112 had cut the price by a further 20%. Now the Space era's span covers the race, from about when civilisations reach the unified theory to about when a good player wins, and a Space-era discovery costs about 1.25 turns of Insight, against about one in the middle eras. Measured on the full design (2,700 games, rivals at the same prices, none unfinished; the v3.122 changelog), a good economy wins near turn 323 (the expert) to 328 (the novice) and an average one near 407; civilisations enter every era by count within about ten turns of their development reaching it.
 
 **Breakthroughs by era:** [Primitive (49)](Breakthroughs-by-Era#primitive) · [Ancient (73)](Breakthroughs-by-Era#ancient) · [Classical (43)](Breakthroughs-by-Era#classical) · [Medieval (41)](Breakthroughs-by-Era#medieval) · [Early Modern (49)](Breakthroughs-by-Era#early-modern) · [Modern (81)](Breakthroughs-by-Era#modern) · [Atomic (86)](Breakthroughs-by-Era#atomic) · [Space (122)](Breakthroughs-by-Era#space)

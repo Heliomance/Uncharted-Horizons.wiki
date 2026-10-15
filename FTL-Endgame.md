@@ -109,7 +109,7 @@ A STANDARD idea whose moment passed comes back when something waits on it: a bre
 
 Every science victory needs **a working prototype drive** (W2): a Grand Endeavour on the FTL screen, committable once its hypothesis is Revealed and its build prerequisites are discovered, whether or not the method has been verified. Committing before verification is the Hail Mary, a risk a player chooses — typically one who expects to lose the race otherwise.
 
-- **It costs 5× the Space era's price** (about 5 turns on a good economy, 6 on an average one) — the same for every method — and **runs its full length**, then reports whether it works. A failed prototype proves its method invalid.
+- **It costs 5× the Space era's price** (about 8 turns on a good economy, 10 on an average one) — the same for every method — and **runs its full length**, then reports whether it works. A failed prototype proves its method invalid.
 - **It costs more than any experiment that could disprove its method**, so a prototype is never the cheaper way to test a hypothesis — only a bet on finishing sooner.
 - **The ship's FTL Drive requires a successful prototype**: one condition, the viable method's prototype researched. No failed prototype can satisfy it.
 - **Six prototype Endeavours exist**, one per method (Tunnelling's and Plenum's in their own worlds only), and live on the FTL screen, not in the research tree.
