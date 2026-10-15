@@ -32,19 +32,18 @@ Truths combine: ~2% chance of Enhanced Springs + No Fossil Fuels ("clockpunk"), 
 9. Vehicles/motorisation always achievable: the Internal Combustion Engine ([MC09](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern")) is CORE and opens with either fuel — petroleum, or distilled alcohol — so it exists in every world. Where there are no wells, its Distillery Fuel Depots make Oil from worked Farms, and trade can supply the rest ([§1.2](Discovery-Mechanics#strategic-resource-access)).
 10. Polymer/materials science path always reachable ([CH09-W](Chemistry#ch09-w--bio-organic-synthesis "Bio-Organic Synthesis · STANDARD · Modern") bio-organic synthesis, a STANDARD Competing Solution; in [FOSSIL_FUELS_ABSENT](Worked-Example-Worlds#the-no-fossil-fuels-world) worlds its primary is absent, so it has no detour margin and can never be locked out). Its prerequisites are CORE and STANDARD only: Mycological Knowledge speeds it but is not required.
 11. **World Truth sampling is constraint-checked**: after axes are sampled ([Section 5](World-Truths)), the generator verifies rules 1–10 hold; violating combinations are re-sampled. The FTL master axis derives dependent truths so contradictory worlds cannot exist.
-12. **Victory is never dice-locked**: every breakthrough required for the viable FTL method is CORE or STANDARD, all of which can be Revealed through theory or proximity, and any Revealed breakthrough with Discovered prerequisites can be completed deterministically as a Grand Endeavour ([Section 1.5](Grand-Endeavours)). A player who pursues victory methodically cannot be stopped by roll variance — only slowed by the Endeavour cost premium.
+12. **Victory is never dice-locked**: every breakthrough required for the viable FTL method is CORE or STANDARD, all of which can be Revealed through theory or proximity, and any Revealed breakthrough with Discovered prerequisites whose idea has not occurred can be completed deterministically as a Grand Endeavour ([Section 1.5](Grand-Endeavours)). A STANDARD idea the victory waits on comes back by itself if its moment passes (rediscovery on demand, [§1.2](Discovery-Mechanics#ideas-and-their-moment), v3.120). A player who pursues victory methodically cannot be stopped by chance — only slowed by it.
 
 ## Knowledge Diffusion
 
 See [Section 1.2](Discovery-Mechanics) for full details. Summary:
-- Pre-Printing Press: widespread breakthroughs grant large bonus to discovery rolls
-- Post-Printing Press: CORE/STANDARD auto-acquired after 10 turns if 50%+ of contacted civs have them; UNCOMMON/RARE gain large roll bonuses
-- Post-Internet: auto-acquisition drops to 5 turns; UNCOMMON included in auto-acquisition
+- After the Printing Press: CORE and STANDARD breakthroughs held by half a civilisation's contacts arrive free 10 turns later
+- After the Internet: 5 turns, UNCOMMON included; RARE never diffuse, and what the old roll bonuses become is proposed, not decided ([§1.2](Discovery-Mechanics#in-brief))
 - UNIQUE breakthroughs are always exempt from diffusion
 
 ## The "Almost Discovered" Mechanic
 
-At >80% Insight threshold: "*Your scholars report promising developments in [Focus Area]...*"
+When a breakthrough under study passes four-fifths of its meter: "*Your scholars report promising developments in [Focus Area]...*" (the focus, never the breakthrough: meters stay hidden).
 
 ## Technology Trading & Espionage
 
@@ -83,7 +82,7 @@ When a Removal Truth removes the primary, a foundational axis forecloses it, or 
 
 ## Dual-Path Discovery
 
-Some breakthroughs can be discovered through multiple Focus Areas (noted on each breakthrough). These are discovered only once — whichever Focus reaches the threshold first claims it. This means a civilization investing in Farming might accidentally discover Catalysis ([CH12](Chemistry#ch12--catalysis "Catalysis · STANDARD · Modern")) before a rival's [Chemistry](Chemistry) focus does.
+Some breakthroughs can be discovered through multiple Focus Areas (noted on each breakthrough). These are discovered only once — whichever focus completes the study first claims it. This means a civilization investing in Farming might accidentally discover Catalysis ([CH12](Chemistry#ch12--catalysis "Catalysis · STANDARD · Modern")) before a rival's [Chemistry](Chemistry) focus does.
 
 Every dual path, as recorded on the focus pages:
 

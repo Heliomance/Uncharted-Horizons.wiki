@@ -4,9 +4,9 @@ Real technological progress has two modes. Before mature theory, discovery is se
 
 Every breakthrough, per civilisation, is in one of three states:
 
-**UNKNOWN** — The default. Invisible: not on any screen, not hinted at. The civilisation does not know this thing is possible. Discovery from Unknown works through the hidden roll system ([Section 1.2](Discovery-Mechanics#insight-and-discovery)) — a surprise event when it fires.
+**UNKNOWN** — The default. Invisible: not on any screen, not hinted at. The civilisation does not know this thing is possible. Discovery from Unknown works through ideas occurring and being studied ([Section 1.2](Discovery-Mechanics#ideas-and-their-moment)) — a surprise when it completes.
 
-**REVEALED** — The civilisation knows this is *possible* but has not achieved it. The breakthrough appears on the research screen as a named goal with a speculative description ("our physicists believe the atom's energy could be harnessed"). Revelation is itself an event with fanfare. A Revealed breakthrough still rolls normally — but it also becomes eligible for a **Grand Endeavour** ([Section 1.5](Grand-Endeavours)).
+**REVEALED** — The civilisation knows this is *possible* but has not achieved it. The breakthrough appears on the research screen as a named goal with a speculative description ("our physicists believe the atom's energy could be harnessed"). Revelation is itself an event with fanfare. A Revealed breakthrough is still found the ordinary way once its idea occurs; until then it can be pursued as a **Grand Endeavour** ([Section 1.5](Grand-Endeavours)).
 
 **DISCOVERED** — Achieved. Grants its effects.
 
@@ -14,7 +14,7 @@ Every breakthrough, per civilisation, is in one of three states:
 
 1. **Theoretical revelation.** Theory-heavy breakthroughs carry a *Reveals* list: their direct applications. Discovering Atomic Model ([NP02](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern")) reveals Nuclear Fission and Nuclear Weapons as concepts. Oxygen Theory ([CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern")) reveals the Steam Engine. Electromagnetism ([EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern")) reveals the Telegraph and the Generator (with its motor). Before Scientific Method ([PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern")), theoretical revelation is rare; after [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern"), theoretical CORE/STANDARD breakthroughs reveal their applications as the norm. The game's texture therefore shifts across eras from mostly-surprise to mostly-directed — which is what happened in real history. RARE and UNIQUE breakthroughs are almost never revealed by theory: the surprises remain surprises.
 
-2. **Proximity revelation.** When a breakthrough is threshold-eligible and rolling, each failed roll carries a chance to reveal the *concept* instead — your scholars glimpse what they are circling. This formalises the "promising developments" notification into a state change.
+2. **Proximity revelation.** Each turn a discoverable idea fails to occur, there is a chance it is glimpsed instead: the *concept* is Revealed without the idea itself — your scholars glimpse what they are circling (10% a turn for STANDARD ideas and 3% for UNCOMMON, both provisional; never RARE or UNIQUE; [Section 1.2](Discovery-Mechanics)). This formalises the "promising developments" notification into a state change.
 
 3. **Observational revelation.** Seeing another civilisation's breakthrough in effect — their steamships in your harbour, their cannon at your walls — reveals it to you. Not granted; revealed. Knowing a thing is possible is half the problem (the Soviet bomb, Meiji industrialisation). This is the first stage of Knowledge Diffusion.
 
@@ -26,11 +26,11 @@ Revelation only ever reaches one step past the civilisation's frontier: a breakt
 
 ## CORE breakthroughs reveal themselves
 
-A CORE breakthrough becomes Revealed automatically the moment all its prerequisite breakthroughs are Discovered and its environmental prerequisites are met — the furthest reach the One-Step Horizon permits, and the one exception to the rule that revelation is rare before the Scientific Method. It gives the player back the agency to aim: a civilisation that knows Writing and Formal Logic sees the University waiting in Philosophy and the Arts, and can choose to fund it. It costs little surprise, since the discovery roll still decides *when* it fires, and serendipity lives in the STANDARD, UNCOMMON and RARE tiers. Because CORE now means *visible and aimable*, the tier is reserved for what a civilisation genuinely cannot do without (see the tier review, v3.59).
+A CORE breakthrough becomes Revealed automatically the moment all its prerequisite breakthroughs are Discovered and its environmental prerequisites are met — the furthest reach the One-Step Horizon permits, and the one exception to the rule that revelation is rare before the Scientific Method. It gives the player back the agency to aim: a civilisation that knows Writing and Formal Logic sees the University waiting in Philosophy and the Arts, and can choose to fund it. It costs little surprise, since funding and the era premium still decide *when* it arrives, and serendipity lives in the STANDARD, UNCOMMON and RARE tiers. Because CORE now means *visible and aimable*, the tier is reserved for what a civilisation genuinely cannot do without (see the tier review, v3.59).
 
 ## Serendipitous accidents
 
-Each turn there is a small chance — scaled by the Insight a focus receives from the spread — of a discovery roll in a *non-focused* Focus Area the civilisation qualifies for. Penicillin was not the funded programme; it was the mess on the bench.
+Ideas occur in every focus, funded or not, and the spread studies them ([Section 1.2](Discovery-Mechanics#the-active-focus-and-the-spread)), so discoveries keep arriving in fields the civilisation is not directing. Penicillin was not the funded programme; it was the mess on the bench.
 
 ## The Paths Not Taken
 

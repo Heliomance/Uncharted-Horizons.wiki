@@ -1,6 +1,6 @@
 <sub>Design document §4</sub>
 
-*Rewritten in v3.112 from the FTL endgame redesign (the direction document's W1–W19). Two agreed rules that belong to the discovery model — Grand Endeavours priced at 2× as insurance, and proximity revelation (a 10% chance each turn that an eligible idea which fails to occur is glimpsed) — are written into [§1.2](Discovery-Mechanics) and [§1.5](Grand-Endeavours) with that model, a deferred task; this section relies on them.*
+*Rewritten in v3.112 from the FTL endgame redesign (the direction document's W1–W19). Two agreed rules that belong to the discovery model — Grand Endeavours priced at 2× as insurance, and proximity revelation (a 10% chance each turn that an eligible idea which fails to occur is glimpsed) — are written into [§1.2](Discovery-Mechanics#insight-development-and-price) and [§1.5](Grand-Endeavours) with that model, a deferred task; this section relies on them.*
 
 ## The FTL Problem
 
@@ -72,7 +72,7 @@ For tests that are theoretical or merged into a build, the answer comes with the
 
 ### Prices
 
-The deciding rows cost 1× their era's price, so theory is the cheaper phase; so do the build rows that host a condition ([CP21](Computing#cp21--macroscopic-quantum-control "Macroscopic Quantum Control · STANDARD · Space"), [MS08](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space"), [AE20](Aeronautics#ae20--current-rigging "Current Rigging · STANDARD · Space")). Engineering rows in the signature fields cost 2.5× and their capstones 4× (the multipliers are marked on each row, [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-thresholds)); the Space era's base price is set in [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-thresholds).
+The deciding rows cost 1× their era's price, so theory is the cheaper phase; so do the build rows that host a condition ([CP21](Computing#cp21--macroscopic-quantum-control "Macroscopic Quantum Control · STANDARD · Space"), [MS08](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space"), [AE20](Aeronautics#ae20--current-rigging "Current Rigging · STANDARD · Space")). Engineering rows in the signature fields cost 2.5× and their capstones 4× (the multipliers are marked on each row, [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices)); the Space era's base price is set in [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices).
 
 ## Building and Proving
 
@@ -101,9 +101,9 @@ Each method's engineering lies in one field's Space-era pool: Warp in [Energy Sy
 
 (1) no single result settles a method; (2) every method has at least one condition outside its build list, so a Hail Mary is always possible; (3) conditions are shared wherever the physics allows, so choosing a test is a real decision; (4) shapes vary, and match each method's lane (W13: the Engineering, Renaissance, Theorist's, Information Age, Big Science and Elemental paths); (5) total time to victory is balanced across methods and ontologies, through the build and prove lists — to the standard that no method gives an advantage or disadvantage larger than ordinary game-to-game randomness, so a world whose method is Warp does not make it markedly harder to beat a diplomatic or cultural player; the prototype's cost is flat, and power is flavour; (6) confirming is the normal path — waiting to confirm is the better bet when no rival is close, while a right gamble skips enough confirmation to win a close race; (7) the theory phase is judged by how it plays — how soon the first answer comes, whether the narrowing is steady, how long the silences are — not by a length target.
 
-### Bad luck never blocks a science victory (W16)
+### Bad luck never blocks a science victory
 
-A Space-era row's occurrence window stays open for a civilisation funding its focus: whoever commits to a field gets there, without the rows being CORE. Incidental research keeps the usual windows, so civilisations not pursuing a science victory don't drift into advanced physics. UNCOMMON, RARE and UNIQUE alternatives keep their odds. Grand Endeavours (2×) are insurance, not a shortcut — the way back to a glimpsed idea that will not come by itself. Knowledge diffusion is no safety net in the race, though it recovers old rows long before it begins. An isolated civilisation may be unable to find every piece alone; that is accepted.
+A STANDARD idea whose moment passed comes back when something waits on it: a breakthrough it alone blocks, an FTL prototype, or an open question on the FTL screen (rediscovery on demand, [§1.2](Discovery-Mechanics#ideas-and-their-moment)). Whoever needs a row gets it, without the row being CORE. An idea nothing waits on stays lost, and UNCOMMON, RARE and UNIQUE alternatives keep their odds. Grand Endeavours (2×) are the deliberate route to a revealed goal that has not occurred. Knowledge diffusion recovers old rows long before the race begins. With rediscovery every measured game finishes, isolated civilisations included. *(W16, which held a Space-era row's window open while its focus was funded, was dropped in v3.120: with rediscovery it added only speed, about 8 turns for the expert, and its written form did nothing measurable for the simulated players.)*
 
 ## The Prototype and the Hail Mary
 
@@ -113,7 +113,7 @@ Every science victory needs **a working prototype drive** (W2): a Grand Endeavou
 - **It costs more than any experiment that could disprove its method**, so a prototype is never the cheaper way to test a hypothesis — only a bet on finishing sooner.
 - **The ship's FTL Drive requires a successful prototype**: one condition, the viable method's prototype researched. No failed prototype can satisfy it.
 - **Six prototype Endeavours exist**, one per method (Tunnelling's and Plenum's in their own worlds only), and live on the FTL screen, not in the research tree.
-- **The active/spread split holds.** A prototype takes the active focus's share (80% once [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") Specialization of Labor is discovered, 50% before), and the spread still rolls every other focus, so evidence keeps arriving during a build — possibly the experiment that disproves its method. Committing early gives up directed testing, not all testing.
+- **The active/spread split holds.** A prototype takes the active focus's share (80% once [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") Specialization of Labor is discovered, 50% before), and the spread still funds every other focus with work under study, so evidence keeps arriving during a build — possibly the experiment that disproves its method. Committing early gives up directed testing, not all testing.
 - **A failed prototype returns nothing** but its proof: a refund would erode the rule that failure costs more than the disproving experiment.
 - **A prototype halts if an experiment disproves its method mid-build**, and its progress is lost — being overtaken by evidence is part of the gamble's risk. **A disproved hypothesis cannot be committed.**
 - **Completing the prototype, and later the SS FTL Drive, is announced to every civilisation**, as base Civ V announces spaceship parts; committing to a prototype stays private.

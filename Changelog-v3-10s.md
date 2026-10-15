@@ -48,9 +48,9 @@
 
 ## v3.15 — Insight Scale & Calibration
 
-> **Summary:** Added the **Insight Scale & Calibration** note to [§1.2](Discovery-Mechanics#insight-scale--calibration): Insight maps 1:1 to base-game science (inheriting Unciv's science curve as the threshold anchor), per-focus Insight stored as float to stop the 20% spread underflowing, and Civ V's per-city cost modifier retained by applying it to the breakthrough **threshold** (preserving tall-vs-wide balance). Prose-only; all 507 breakthrough rows unchanged.
+> **Summary:** Added the **Insight Scale & Calibration** note to [§1.2](Discovery-Mechanics#insight-development-and-price): Insight maps 1:1 to base-game science (inheriting Unciv's science curve as the threshold anchor), per-focus Insight stored as float to stop the 20% spread underflowing, and Civ V's per-city cost modifier retained by applying it to the breakthrough **threshold** (preserving tall-vs-wide balance). Prose-only; all 507 breakthrough rows unchanged.
 
-**Added an Insight Scale & Calibration note to [Section 1.2](Discovery-Mechanics#insight-scale--calibration) (prose-only; no breakthrough rows touched).**
+**Added an Insight Scale & Calibration note to [Section 1.2](Discovery-Mechanics#insight-development-and-price) (prose-only; no breakthrough rows touched).**
 - **Insight = base-game science, 1:1.** Per-turn science output is routed to Focus Areas rather than spent on a chosen tech, inheriting Unciv's balanced science scaling and using the vanilla tech-cost curve (20 → … → 9500) as the anchor for how thresholds grow across eras.
 - **Per-focus Insight stored as float**, not Unciv's integer `techsInProgress` — otherwise the 20% spread's fractional per-focus share rounds to zero and never accumulates.
 - **Per-city cost modifier retained, applied to the threshold.** `1 + (cities − 1) × techCostPerCityModifier` (from `TechManager.costOfTech`) is applied to breakthrough thresholds so wide empires don't out-research tall ones — preserving vanilla balance. Vanilla's `getScienceModifier` catch-up is dropped (Knowledge Diffusion replaces it).

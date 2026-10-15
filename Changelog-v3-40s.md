@@ -44,11 +44,11 @@
 
 > **Summary:** Multipliers are situational: the meaningless ×1.5 on the world-exclusive gateways removed; their difficulty is a threshold, not a factor.
 
-- The ×1.5 on Transmutation Practice and Five-Phase Theory is removed: both exist only in their own worlds, so there is no baseline cost for a multiplier to act on — their difficulty belongs in their thresholds, set when thresholds are assigned. [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-thresholds) now states the rule: a multiplier expresses how much harder *the same* breakthrough is in a given world; world-exclusive breakthroughs are priced directly. Miniaturisation's ×2.5 stands — it is the same breakthrough in both worlds.
+- The ×1.5 on Transmutation Practice and Five-Phase Theory is removed: both exist only in their own worlds, so there is no baseline cost for a multiplier to act on — their difficulty belongs in their thresholds, set when thresholds are assigned. [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices) now states the rule: a multiplier expresses how much harder *the same* breakthrough is in a given world; world-exclusive breakthroughs are priced directly. Miniaturisation's ×2.5 stands — it is the same breakthrough in both worlds.
 
 ## v3.43 — Cost Multipliers as a Balance Lever
 
-> **Summary:** World-Truth-conditional cost multipliers formalised ([§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-thresholds)); Miniaturisation possible in Elemental worlds at ×2.5; Miniaturisation possible in Elemental worlds at ×2.5.
+> **Summary:** World-Truth-conditional cost multipliers formalised ([§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices)); Miniaturisation possible in Elemental worlds at ×2.5; Miniaturisation possible in Elemental worlds at ×2.5.
 
 - **New rule in [§1.2](Discovery-Mechanics):** a breakthrough's Insight threshold may carry multipliers keyed to World-Truth values. Impossible physics removes a breakthrough; difficult engineering multiplies its cost. Several existing effects were already this lever informally (the Antikythera/Clockwork halving of Babbage, the +50% Insight toward Quantum Tunnelling from Loop Quantum Gravity and Bio-Quantum Coherence, Phlogiston Theory's Chemistry bonus) and are now named as such.
 - **Miniaturisation restored to Elemental worlds at ×2.5** — Model I says resonance computing is *slower* to miniaturise, not unable — so pocket electronics and Powered Armour arrive late rather than never. Photonics and Quantum Computing remain removed: no photons to count, no discreteness to compute with.

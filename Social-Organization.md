@@ -106,7 +106,7 @@ flowchart LR
 
 - **Tier:** CORE · **Era:** Ancient
 - **Prerequisites:** [SO03](#so03--tribal-law "Tribal Law · CORE · Primitive") + any city with population ≥ 5
-- **Unlocks:** ⟨[+1 Production] from every specialist [in all cities]⟩. Also switches the research routing from 50/50 to 80/20 ([Section 1.2](Discovery-Mechanics#early-game-pacing--insight-routing)) — a society that has specialised its labour can direct its inquiry.
+- **Unlocks:** ⟨[+1 Production] from every specialist [in all cities]⟩. Also switches the research routing from 50/50 to 80/20 ([Section 1.2](Discovery-Mechanics#the-active-focus-and-the-spread)) — a society that has specialised its labour can direct its inquiry.
 - **Leads to:** [SO10 Guilds](#so10--guilds "Guilds · STANDARD · Medieval"), [CO08 Modular Construction](Construction#co08--modular-construction "Modular Construction · RARE · Ancient"), [CU02 Monumental Architecture](Philosophy-and-the-Arts#cu02--monumental-architecture "Monumental Architecture · CORE · Ancient"), [MC11 Assembly Line](Mechanics#mc11--assembly-line "Assembly Line · STANDARD · Modern")
 
 ### SO06 · Codified Law

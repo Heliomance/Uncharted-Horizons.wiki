@@ -18,4 +18,4 @@
 
 ## Necessity Modifiers
 
-When a civilization faces a specific challenge (resource scarcity, military pressure, environmental stress), relevant Focus Areas gain temporary Insight bonuses. A civilization at war gains bonus Insight in Warfare. A civilization suffering famine gains bonus Insight in Farming. Necessity bonuses apply on top of the normal routing — as extra Insight and a roll bonus to the relevant Focus regardless of which focus is active — so frontline innovation happens whether or not the state directs it.
+When a civilization faces a specific challenge (resource scarcity, military pressure, environmental stress), relevant Focus Areas gain temporary Insight bonuses. A civilization at war gains bonus Insight in Warfare. A civilization suffering famine gains bonus Insight in Farming. Necessity bonuses apply on top of the normal routing — as extra Insight to the relevant Focus regardless of which focus is active — so frontline innovation happens whether or not the state directs it.
