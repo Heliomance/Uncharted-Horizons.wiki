@@ -513,7 +513,6 @@
 | [Rice Paddy Mastery](Water-Management#wm09--rice-paddy-mastery "Rice Paddy Mastery · UNIQUE · Ancient") | WM09 | [Water Management](Water-Management) | UNIQUE | Ancient |
 | [Rifling](Warfare#wa16--rifling "Rifling · CORE · Early Modern") | WA16 | [Warfare](Warfare) | CORE | Early Modern |
 | [Rigid Airship](Aeronautics#ae13--rigid-airship "Rigid Airship · STANDARD · Modern") | AE13 | [Aeronautics](Aeronautics) | STANDARD | Modern |
-| [Ring Fortress](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | CO26 | [Construction](Construction) | STANDARD | Modern |
 | [Robotics](Mechanics#mc12--robotics "Robotics · STANDARD · Atomic") | MC12 | [Mechanics](Mechanics) | STANDARD | Atomic |
 | [Rocket Propellant](Chemistry#ch13--rocket-propellant "Rocket Propellant · CORE · Modern") | CH13 | [Chemistry](Chemistry) | CORE | Modern |
 | [Roman Concrete](Construction#co04--roman-concrete "Roman Concrete · STANDARD · Classical") | CO04 | [Construction](Construction) | STANDARD | Classical |

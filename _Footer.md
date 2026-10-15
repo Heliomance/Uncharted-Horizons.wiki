@@ -1,1 +1,1 @@
-<sub>Generated from `design/tech_tree.md` (v3.124) — edit the document, not the wiki. [Home](Home) · [Breakthrough index](Breakthrough-Index) · [Changelog](Changelog)</sub>
+<sub>Generated from `design/tech_tree.md` (v3.125) — edit the document, not the wiki. [Home](Home) · [Breakthrough index](Breakthrough-Index) · [Changelog](Changelog)</sub>

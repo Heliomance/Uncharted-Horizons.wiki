@@ -148,7 +148,7 @@
 
 ## STANDARD
 
-245 breakthroughs.
+244 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -228,7 +228,6 @@
 | [EL04](Electricity#el04--telegraph "Telegraph · STANDARD · Early Modern") | Telegraph | [Electricity](Electricity) | Early Modern |
 | [AE01](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern") | Hot Air Balloon | [Aeronautics](Aeronautics) | Early Modern |
 | [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | Reinforced Concrete | [Construction](Construction) | Modern |
-| [CO26](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | Ring Fortress | [Construction](Construction) | Modern |
 | [SF12](Seafaring#sf12--ironclad "Ironclad · STANDARD · Modern") | Ironclad | [Seafaring](Seafaring) | Modern |
 | [SF13](Seafaring#sf13--submarine "Submarine · STANDARD · Modern") | Submarine | [Seafaring](Seafaring) | Modern |
 | [MA09](Mathematics#ma09--statistics "Statistics · STANDARD · Modern") | Statistics | [Mathematics](Mathematics) | Modern |

@@ -130,7 +130,7 @@ The tables below assign every base-game object (wonders, buildings, tile improve
 | Police Station | Electricity | **[SO16](Social-Organization#so16--public-education "Public Education · CORE · Early Modern")** |
 | Stadium | Refrigeration | **[TH02](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern")** |
 | Broadcast Tower | Radio | **[EN11](Electronics#en11--radio "Radio · STANDARD · Modern")** |
-| Military Base | Replaceable Parts | **[CO26](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern")** |
+| Military Base | Replaceable Parts | **[CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern")** |
 | Research Lab | Plastics | **[CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern")** |
 | Medical Lab | Pharmaceuticals | **[MD06](Medicine#md06--antibiotics "Antibiotics · STANDARD · Atomic")** |
 | Solar Plant | Ecology | **[ES07](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic")** |
@@ -145,7 +145,7 @@ The tables below assign every base-game object (wonders, buildings, tile improve
 
 ### Requirement overrides
 
-The ruleset derivation changes these canonical `requiredBuilding` values. Every requirement must name a safe predecessor: one whose row is certain to come first, or a CORE row of the same or an earlier era that is reachable wherever the dependent is (battery check 13). Vanilla chains its culture and happiness buildings rung by rung, for pacing rather than realism — a museum does not need an opera house. In this tree the middle rungs sit on STANDARD rows, so a rung-by-rung chain could leave a top building unbuildable. Instead a top rung requires its line's *first* rung: cheap, always reachable, and still no way to buy only the best building. The Broadcast Tower needs nothing, because its +33% Culture multiplies whatever the city already has.
+The ruleset derivation changes these canonical `requiredBuilding` values. Every requirement must name a safe predecessor: one whose row is certain to come first, or a CORE row of the same or an earlier era that is reachable wherever the dependent is (battery check 13). Vanilla chains its culture and happiness buildings rung by rung, for pacing rather than realism — a museum does not need an opera house. In this tree the middle rungs sit on STANDARD rows, so a rung-by-rung chain could leave a top building unbuildable. Instead a top rung requires its line's *first* rung: cheap, always reachable, and still no way to buy only the best building. The Broadcast Tower needs nothing, because its +33% Culture multiplies whatever the city already has. The Military Base needs a Castle rather than an Arsenal (v3.125): it comes with Reinforced Concrete, which does not require Star Fort, the Arsenal's row, so the defensive line skips only its STANDARD rung.
 
 | Building | Vanilla requires | Fork requires |
 |---|---|---|
@@ -154,6 +154,7 @@ The ruleset derivation changes these canonical `requiredBuilding` values. Every 
 | Museum | Opera House | Monument |
 | Stadium | Theatre | Colosseum |
 | Broadcast Tower | Museum | — |
+| Military Base | Arsenal | Castle |
 
 ### Cost scaling
 

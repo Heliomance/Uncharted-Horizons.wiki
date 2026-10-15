@@ -19,7 +19,7 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Bio-Refinery | [CH09-W Bio-Organic Synthesis](Chemistry#ch09-w--bio-organic-synthesis "Bio-Organic Synthesis · STANDARD · Modern") | [Chemistry](Chemistry) | STANDARD | Modern |
 | Biogas Plant | [ES13 Biomass/Biogas](Energy-Systems#es13--biomassbiogas "Biomass/Biogas · STANDARD · Modern") | [Energy Systems](Energy-Systems) | STANDARD | Modern |
 | Biomass Plant | [ES03-W Biomass Power Plant](Energy-Systems#es03-w--biomass-power-plant "Biomass Power Plant · STANDARD · Modern") | [Energy Systems](Energy-Systems) | STANDARD | Modern |
-| Bunker | [CO26 Ring Fortress](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | [Construction](Construction) | STANDARD | Modern |
+| Bunker | [CO11 Reinforced Concrete](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | [Construction](Construction) | STANDARD | Modern |
 | Caloric Plant | [ES16 Caloric Engine Plant](Energy-Systems#es16--caloric-engine-plant "Caloric Engine Plant · UNCOMMON · Modern") | [Energy Systems](Energy-Systems) | UNCOMMON | Modern |
 | Caloric Reservoir | [TH11 Caloric Storage](Thermodynamics#th11--caloric-storage "Caloric Storage · STANDARD · Modern") | [Thermodynamics](Thermodynamics) | STANDARD | Modern |
 | Calorimetry Hall | [CH26 Closed-Loop Calorimetry](Chemistry#ch26--closed-loop-calorimetry "Closed-Loop Calorimetry · STANDARD · Early Modern") | [Chemistry](Chemistry) | STANDARD | Early Modern |

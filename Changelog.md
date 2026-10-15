@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.124 – v3.120
+## v3.125 – v3.120
 
+- [v3.125 — Ring Fortress Merged into Reinforced Concrete](Changelog-v3-120s#v3125--ring-fortress-merged-into-reinforced-concrete)
 - [v3.124 — Fewer Late Breakthroughs; Competing Solutions Measured](Changelog-v3-120s#v3124--fewer-late-breakthroughs-competing-solutions-measured)
 - [v3.123 — Parity with Base Civ V's Science Victory; a Smoother Opening](Changelog-v3-120s#v3123--parity-with-base-civ-vs-science-victory-a-smoother-opening)
 - [v3.122 — Base Civ V's Game Lengths: The Late Eras Redrawn and Dearer](Changelog-v3-120s#v3122--base-civ-vs-game-lengths-the-late-eras-redrawn-and-dearer)

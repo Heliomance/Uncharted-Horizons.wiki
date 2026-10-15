@@ -292,7 +292,7 @@
 
 ## Modern
 
-77 breakthroughs.
+76 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -300,7 +300,6 @@
 | [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") | Bessemer Process | [Metallurgy](Metallurgy) | CORE |
 | [ME13](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern") | Aluminium Extraction | [Metallurgy](Metallurgy) | CORE |
 | [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | Reinforced Concrete | [Construction](Construction) | STANDARD |
-| [CO26](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | Ring Fortress | [Construction](Construction) | STANDARD |
 | [SF12](Seafaring#sf12--ironclad "Ironclad · STANDARD · Modern") | Ironclad | [Seafaring](Seafaring) | STANDARD |
 | [SF13](Seafaring#sf13--submarine "Submarine · STANDARD · Modern") | Submarine | [Seafaring](Seafaring) | STANDARD |
 | [WA19](Warfare#wa19--railgun-concept "Railgun Concept · RARE · Modern") | Railgun Concept | [Warfare](Warfare) | RARE |

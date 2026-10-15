@@ -2,7 +2,7 @@
 
 **Available from:** [S03](Stonework#s03--quarrying "Quarrying · CORE · Ancient") (Quarrying)
 
-**23 breakthroughs** — CORE 6 · STANDARD 7 · UNCOMMON 3 · RARE 2 · UNIQUE 5 — Primitive – Space
+**22 breakthroughs** — CORE 6 · STANDARD 6 · UNCOMMON 3 · RARE 2 · UNIQUE 5 — Primitive – Space
 
 **Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (3) · [Social Organization](Social-Organization) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Warfare](Warfare) (4) · [Mathematics](Mathematics) (4) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (1) · [Computing](Computing) (1) · [Materials Science](Materials-Science) (1) · [Space Engineering](Space-Engineering) (1)
 
@@ -36,7 +36,6 @@
 | [CO22](#co22--mound-builder-tradition) | Mound Builder Tradition | UNIQUE | Ancient | [CO01](#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + [SO03](Social-Organization#so03--tribal-law "Tribal Law · CORE · Primitive") (Tribal Law) + River + Grassland biome |
 | [CO24](#co24--concentric-fortification) | Concentric Fortification | CORE | Medieval | [WA06](Warfare#wa06--fortification-design "Fortification Design · CORE · Ancient") (Fortification Design) + [CO03](#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch) |
 | [CO25](#co25--star-fort) | Star Fort | STANDARD | Early Modern | [WA06](Warfare#wa06--fortification-design "Fortification Design · CORE · Ancient") + ([WA22](Warfare#wa22--cannons "Cannons · STANDARD · Medieval") Cannons or [WA11](Warfare#wa11--trebuchet "Trebuchet · STANDARD · Medieval") Trebuchet) |
-| [CO26](#co26--ring-fortress) | Ring Fortress | STANDARD | Modern | [CO25](#co25--star-fort "Star Fort · STANDARD · Early Modern") (Star Fort) + [CO11](#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) |
 
 ## Prerequisite map
 
@@ -55,7 +54,6 @@ flowchart LR
   n_CO11["CO11 Reinforced Concrete"]:::STANDARD
   n_CO13["CO13 Geodesic Structures"]:::UNCOMMON
   n_CO15["CO15 Orbital Construction"]:::STANDARD
-  n_CO26["CO26 Ring Fortress"]:::STANDARD
   n_CO06["CO06 Flying Buttress"]:::STANDARD
   n_CO09["CO09 Suspension Bridge"]:::UNCOMMON
   n_CO10["CO10 Iron-Frame Construction"]:::CORE
@@ -81,8 +79,6 @@ flowchart LR
   n_CO03 --> n_CO21
   n_CO01 --> n_CO22
   n_CO03 --> n_CO24
-  n_CO25 --> n_CO26
-  n_CO11 --> n_CO26
   classDef CORE fill:#dbeafe,stroke:#1d4ed8,color:#0b1b3b
   classDef STANDARD fill:#f1f5f9,stroke:#64748b,color:#0f172a
   classDef UNCOMMON fill:#dcfce7,stroke:#15803d,color:#052e16
@@ -90,7 +86,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 19 of these 23 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 19 of these 22 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -167,8 +163,9 @@ flowchart LR
 
 - **Tier:** STANDARD · **Era:** Modern
 - **Prerequisites:** ([CO04](#co04--roman-concrete "Roman Concrete · STANDARD · Classical") or [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern")) + [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") — Roman Concrete, or the chemistry of Portland cement; and Bessemer steel
-- **Unlocks:** ⟨[+10]% Production when constructing [All] buildings [in all cities]⟩ — steel and concrete build fast and stand hard; ⟨Improves movement speed on roads⟩ — the canonical Machinery unique, for cement roads (Portland Cement, merged here in v3.99: reinforced concrete was Portland cement and steel). Dams ([WM06](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern")) become possible.
-- **Leads to:** [FA11 Vertical Farming](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space"), [CO13 Geodesic Structures](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic"), [CO26 Ring Fortress](#co26--ring-fortress "Ring Fortress · STANDARD · Modern"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [WM06 Dam Construction](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic"), [SE02 Orbital Assembly](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space")
+- **Unlocks:** ⟨[+10]% Production when constructing [All] buildings [in all cities]⟩ — steel and concrete build fast and stand hard; ⟨Improves movement speed on roads⟩ — the canonical Machinery unique, for cement roads (Portland Cement, merged here in v3.99: reinforced concrete was Portland cement and steel). Dams ([WM06](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern")) become possible. **Military Base**; **Bunker**ⁿ [325/2; requires a **Military Base** in this city; cityStrength +8; cityHealth +50] — detached forts in concrete and steel (Ring Fortress, merged here in v3.125).
+- **Notes:** Rifled shells made the bastion obsolete, and after 1885 high explosive did the same to masonry: the forts were rebuilt as a ring of detached works in concrete and steel — Liège, Verdun.
+- **Leads to:** [FA11 Vertical Farming](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space"), [CO13 Geodesic Structures](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [WM06 Dam Construction](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic"), [SE02 Orbital Assembly](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space")
 
 ### CO13 · Geodesic Structures
 
@@ -245,11 +242,3 @@ flowchart LR
 - **Prerequisites:** [WA06](Warfare#wa06--fortification-design "Fortification Design · CORE · Ancient") + ([WA22](Warfare#wa22--cannons "Cannons · STANDARD · Medieval") Cannons or [WA11](Warfare#wa11--trebuchet "Trebuchet · STANDARD · Medieval") Trebuchet)
 - **Unlocks:** **Arsenal**; **Kremlin** (world wonder) — low, angled bastions that turn a bombardment aside.
 - **Notes:** The *trace italienne* (16th c.), the answer to cannon; where gunpowder never works, the trebuchet is the threat it answers.
-- **Leads to:** [CO26 Ring Fortress](#co26--ring-fortress "Ring Fortress · STANDARD · Modern")
-
-### CO26 · Ring Fortress
-
-- **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [CO25](#co25--star-fort "Star Fort · STANDARD · Early Modern") (Star Fort) + [CO11](#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete)
-- **Unlocks:** **Military Base**; **Bunker**ⁿ [325/2; requires a **Military Base** in this city; cityStrength +8; cityHealth +50] — detached forts in concrete and steel.
-- **Notes:** Rifled shells made the bastion obsolete, and after 1885 high explosive did the same to masonry: the forts were rebuilt as a ring of detached works in concrete and steel — Liège, Verdun. Neither prerequisite needs gunpowder: Star Fort also accepts the Trebuchet.

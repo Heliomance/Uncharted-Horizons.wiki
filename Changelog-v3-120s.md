@@ -2,6 +2,13 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.125 — Ring Fortress Merged into Reinforced Concrete
+
+- **Ring Fortress merged into Reinforced Concrete** ([CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern"), Modern, STANDARD; Tamsin, 15 October, the row survey's merge 7). The Military Base and the Bunker move to the row that brings the concrete, with Liège and Verdun in its notes. v3.88 had created Ring Fortress so that the Military Base's Arsenal was certain to come first; Reinforced Concrete does not require Star Fort, the Arsenal's row, so the Military Base now requires a Castle instead ([§7](Base-Game-Object-Assignments)'s requirement overrides; the Castle's row is CORE), and the defensive line skips only its STANDARD rung. Star Fort keeps the Arsenal and the Kremlin.
+- **537 breakthroughs:** CORE 139, STANDARD 244, UNCOMMON 61, RARE 39 and UNIQUE 54.
+- **Decided with it** (Tamsin): the four CORE rows that are CORE only for being on an FTL route (Quantum Entanglement Mastery, the Laser, Composite Materials, Carbon Fiber) stay CORE; an audit of the Competing Solutions is parked (`design/notes/deferred_tasks.md`).
+- **Measured** (three worlds, all 15 victory conditions, three benchmark players, 2,700 games with rivals made under v3.125, none unfinished): victory medians **304** (expert; middle half 298–313), **307** (novice) and **381** (average), against base Civ V's 305, 305 and 380. Civilisations enter every era by count within 9 turns of their development reaching it. From the Modern era on, a good economy makes 1.16 discoveries a turn counting rivals' knowledge, an average one 0.93.
+
 ## v3.124 — Fewer Late Breakthroughs; Competing Solutions Measured
 
 - **Three merges** (from the row survey, `design/notes/row_survey_20261015.md`; Tamsin, 15 October):
