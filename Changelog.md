@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.122 – v3.120
+## v3.123 – v3.120
 
+- [v3.123 — Parity with Base Civ V's Science Victory; a Smoother Opening](Changelog-v3-120s#v3123--parity-with-base-civ-vs-science-victory-a-smoother-opening)
 - [v3.122 — Base Civ V's Game Lengths: The Late Eras Redrawn and Dearer](Changelog-v3-120s#v3122--base-civ-vs-game-lengths-the-late-eras-redrawn-and-dearer)
 - [v3.121 — Endeavours on Ideas Under Study](Changelog-v3-120s#v3121--endeavours-on-ideas-under-study)
 - [v3.120 — The Discovery Model Written In; the Safety Net; W16 Dropped](Changelog-v3-120s#v3120--the-discovery-model-written-in-the-safety-net-w16-dropped)

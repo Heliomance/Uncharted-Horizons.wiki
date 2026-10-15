@@ -22,7 +22,7 @@ Insight a focus cannot use this turn, because it has nothing under study or has 
 
 *Specialisation of Labour.* Before [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") the split is a gentle **50/50**: the civilisation can always lean somewhere, but cannot yet concentrate sharply. Discovering **[SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") (Specialisation of Labor)** moves it to **80/20**, roughly doubling the concentrating power of the active focus. This gives the mechanic a thematic milestone (a society that has not yet specialised its labour cannot direct its inquiry sharply) without ever creating a dead-agency window: even at 50/50 the player is always steering. [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") is gated on a population-5 city, which on standard speed lands around **turn 25–40**, just as the tree begins to branch, which is when sharper concentration starts to matter. The gate scales with game speed automatically (Unciv applies the game-speed modifier to city growth). *(A "hard" variant, with no spread before [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient"), was considered and rejected: with the prioritisation unlock itself un-prioritisable, a slow food start could leave the opening inert. It remains available as a tuning knob.)*
 
-*Pace.* [§2](Eras)'s era spans are drawn so that discoveries come at about 0.8 a turn up to the Early Modern era (v3.108); from the Modern era, prices are set so that a civilisation's own discoveries still come at about 0.8 a turn or fewer, and about one counting knowledge from rivals (v3.122). CORE ideas occur at once, so the opening's cadence is set by Insight and prices alone.
+*Pace.* Up to the Early Modern era, [§2](Eras)'s spans and prices give every benchmark player one turn per discovery or more, counting knowledge from rivals (v3.108; the Ancient era made dearer in v3.123). From the Modern era the prices are pinned by the science victory's length, which must match base Civ V's ([§2](Eras)), and discoveries come faster: about 1.1–1.4 a turn on a good economy counting rivals' knowledge, about one a turn of its own, and about one in all on an average economy. CORE ideas occur at once, so the opening's cadence is set by Insight and prices alone.
 
 A **focus queue** supports all of the above: the player may pre-set an order of Focus Areas that auto-advances when the active focus has nothing left under study, so sequencing through the foundations never requires per-turn clicking.
 
@@ -47,7 +47,7 @@ A discoverable breakthrough receives no Insight at all, however hard its focus i
 
 - **CORE** ideas occur the turn the breakthrough becomes discoverable.
 - **Every other idea** has a constant chance each turn through a **window**, its moment, which opens when the breakthrough becomes discoverable: half its era's length for STANDARD ideas, the whole era's length for UNCOMMON, RARE and UNIQUE ones. The chance is sized so that the odds of the idea occurring within its window are the tier's (the table below).
-- **Catch-up.** Behind history the window shrinks: once the idea's era has ended, the window is divided by 1 + 4 × the eras since it ended, packing the same odds into fewer turns. A Medieval STANDARD idea is 9.6% a turn over 19 turns on time, 26% a turn over 6 turns half an era late, and 40% a turn over 4 turns a full era late, so a landlocked civilisation that reaches the coast late has its Caravel within about six turns.
+- **Catch-up.** Behind history the window shrinks: once the idea's era has ended, the window is divided by 1 + 4 × the eras since it ended, packing the same odds into fewer turns. A Medieval STANDARD idea is 10.0% a turn over 18 turns on time, 27% a turn over 6 turns half an era late, and 41% a turn over 4 turns a full era late, so a landlocked civilisation that reaches the coast late has its Caravel within about six turns.
 - **A missed idea.** If the window passes without the idea occurring, the idea is lost. UNCOMMON, RARE and UNIQUE ideas are also lost once development is more than half an era past the end of their era, window or not. A lost idea can still return in three ways:
   - **Rediscovery on demand** (STANDARD ideas; v3.120). A lost STANDARD idea comes back when something waits on it. Each turn it has a 10% chance of occurring again for each thing waiting on it (19% with two, 27% with three): a breakthrough it alone now blocks, an FTL prototype it stands in the way of, or an open question on the FTL screen it would answer. It then goes under study at its normal price. History's version is multiple discovery (Newton and Leibniz, Darwin and Wallace): ideas that much depends on keep turning up. An idea nothing waits on stays lost, which is the variance between games the tier exists for, and UNCOMMON, RARE and UNIQUE ideas keep their odds. No game is lost to an unlucky STANDARD idea: none of 2,700 went unfinished in the measurement that adopted it (three worlds, v3.120), nor any of 900 isolated games in the discovery workshop's (14 October).
   - **Knowledge diffusion** (below) brings common knowledge from contacted civilisations.
@@ -58,12 +58,12 @@ Windows and chances by era, at a good economy's era lengths ([§2](Eras); from t
 
 | Era (turns) | STANDARD: window, chance a turn | UNCOMMON | RARE | UNIQUE (window: the era) |
 |---|---|---|---|---|
-| Primitive (29.8) | 14.9 turns, 12.0% | 1.70% | 0.35% | 0.23% |
-| Ancient (31.3) | 15.7, 11.4% | 1.62% | 0.34% | 0.21% |
-| Classical (31.8) | 15.9, 11.3% | 1.59% | 0.33% | 0.21% |
-| Medieval (37.4) | 18.7, 9.6% | 1.36% | 0.28% | 0.18% |
-| Early Modern (51.6) | 25.8, 7.1% | 0.99% | 0.20% | 0.13% |
-| Modern (47.0) | 23.5, 7.8% | 1.08% | 0.22% | 0.14% |
+| Primitive (33.0) | 16.5 turns, 10.9% | 1.54% | 0.32% | 0.20% |
+| Ancient (36.0) | 18.0, 10.0% | 1.41% | 0.29% | 0.19% |
+| Classical (28.0) | 14.0, 12.7% | 1.81% | 0.38% | 0.24% |
+| Medieval (36.0) | 18.0, 10.0% | 1.41% | 0.29% | 0.19% |
+| Early Modern (49.0) | 24.5, 7.5% | 1.04% | 0.21% | 0.14% |
+| Modern (46.0) | 23.0, 7.9% | 1.10% | 0.23% | 0.15% |
 | Atomic (36.0) | 18.0, 10.0% | 1.41% | 0.29% | 0.19% |
 | Space (56.0) | 28.0, 6.6% | 0.91% | 0.19% | 0.12% |
 
