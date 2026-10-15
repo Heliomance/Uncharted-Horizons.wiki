@@ -2,6 +2,13 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.121 — Endeavours on Ideas Under Study
+
+- **A Grand Endeavour may again target an idea already under study** (Tamsin, 15 October 2026), to have it now rather than when its focus gets round to it: bomb shelters, the turn word comes that a rival has the bomb. v3.120 had allowed only Revealed ideas that had not occurred, because reordering research at 2× cost the benchmark players 4–9 turns of victory (measured 14 October, before the safety net). Re-measured on v3.120 (familiar world, 900 games a setting), allowing it costs the novice and the average player 5–6 turns and the expert nothing measurable. That stays true when nothing presses, so the simulated players keep the restriction (`ENDUNOCC=1`): the needs that make such an Endeavour worth its price come from the game situation, which the simulator does not model. [§1.5](Grand-Endeavours)'s rule is now *Under study or not*; [§1.4](Discovery-States)'s REVEALED state, [§4](FTL-Endgame)'s *[Bad luck never blocks a science victory](FTL-Endgame#bad-luck-never-blocks-a-science-victory)* and Guarantee Rule 12 say the same. Open: whether the Insight already spent studying the idea counts towards the Endeavour.
+- **Measured** (the expert, familiar world, 300 games; `endeavour_oracle.py`): at moments sampled every ten turns, an Endeavour would have had an idea under study sooner than funding its focus for 12% of such ideas: 2% of those alone in their focus, 8% with one other, 26% with two or three others, 52% with four or more. Counting the Insight already spent would raise the 12% to 15% (in the funded focus, 13.5% to 22.5%).
+- **[§1.2](Discovery-Mechanics)'s study rule corrected.** A breakthrough's progress, which with 0.1 sets its share of its focus, is the Insight it has received measured in its price, not the share of its hidden meter filled. This is what the simulator has always done (the workshop report: "progress as a fraction of the average cost").
+- No row changed.
+
 ## v3.120 — The Discovery Model Written In; the Safety Net; W16 Dropped
 
 - **[§1.2](Discovery-Mechanics) now describes the discovery model in use.** Every measurement since 1 October 2026 has run on it, while [§1.2](Discovery-Mechanics) still described the first design's Insight thresholds, hidden discovery rolls and excess Insight feeding the roll. It now sets out what the simulator does:

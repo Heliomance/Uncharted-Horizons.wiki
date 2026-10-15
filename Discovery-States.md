@@ -6,7 +6,7 @@ Every breakthrough, per civilisation, is in one of three states:
 
 **UNKNOWN** — The default. Invisible: not on any screen, not hinted at. The civilisation does not know this thing is possible. Discovery from Unknown works through ideas occurring and being studied ([Section 1.2](Discovery-Mechanics#ideas-and-their-moment)) — a surprise when it completes.
 
-**REVEALED** — The civilisation knows this is *possible* but has not achieved it. The breakthrough appears on the research screen as a named goal with a speculative description ("our physicists believe the atom's energy could be harnessed"). Revelation is itself an event with fanfare. A Revealed breakthrough is still found the ordinary way once its idea occurs; until then it can be pursued as a **Grand Endeavour** ([Section 1.5](Grand-Endeavours)).
+**REVEALED** — The civilisation knows this is *possible* but has not achieved it. The breakthrough appears on the research screen as a named goal with a speculative description ("our physicists believe the atom's energy could be harnessed"). Revelation is itself an event with fanfare. A Revealed breakthrough is still found the ordinary way once its idea occurs, and it can be pursued as a **Grand Endeavour** ([Section 1.5](Grand-Endeavours)) whether or not its idea has occurred.
 
 **DISCOVERED** — Achieved. Grants its effects.
 
