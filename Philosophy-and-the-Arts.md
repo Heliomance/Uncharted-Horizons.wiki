@@ -171,7 +171,7 @@ flowchart LR
 
 - **Tier:** CORE · **Era:** Early Modern
 - **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical")
-- **Unlocks:** ⟨[+25]% [Science] [in all cities]⟩ — Insight *is* science, so the design's game-changing bonus is this one legal unique; the **Experiment** ability (our system: spend Gold to boost one Revealed breakthrough's roll). Game-changing. **Experimental Laboratory**ⁿ  — the experiment as institution (Empiricism, merged here in v3.100: Bacon's empiricism was the method).
+- **Unlocks:** ⟨[+25]% [Science] [in all cities]⟩ — Insight *is* science, so the design's game-changing bonus is this one legal unique. **Experimental Laboratory**ⁿ [190/2; requires a **University** in this city; +2 Science; Scientist ×1] — the experiment as institution (Empiricism, merged here in v3.100: Bacon's empiricism was the method).
 - **Notes:** Game-changing.
 - **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [WA28 Drill and Discipline](Warfare#wa28--drill-and-discipline "Drill and Discipline · STANDARD · Early Modern"), [PH11 Systems Thinking](#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic"), [PH14 The Enlightenment](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern"), [MD05 Germ Theory](Medicine#md05--germ-theory "Germ Theory · CORE · Modern"), [MD15 Contagion Experiments](Medicine#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [CH05 Oxygen Theory](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern"), [CH19 Systematic Element Analysis](Chemistry#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"), [CH21 Philosopher's Stone](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern")
 
@@ -179,7 +179,7 @@ flowchart LR
 
 - **Tier:** UNCOMMON · **Era:** Early Modern
 - **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical")
-- **Unlocks:** ⟨Resting point for Influence with City-States is increased by [10]⟩ — proposals reconciled; and the **Synthesis** ability (our system: once per era, re-roll one failed breakthrough).
+- **Unlocks:** ⟨Resting point for Influence with City-States is increased by [10]⟩ — proposals reconciled.
 
 ### CU07 · Renaissance
 

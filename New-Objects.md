@@ -58,6 +58,7 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Exotic Matter Forge | [QM-E06 Exotic Matter (Elemental)](Quintessic-Physics#qm-e06--exotic-matter-elemental "Exotic Matter (Elemental) · STANDARD · Space") | [Quintessic Physics](Quintessic-Physics) | STANDARD | Space |
 | Exotic Matter Foundry | [MS08 Exotic Matter Engineering](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space") | [Materials Science](Materials-Science) | STANDARD | Space |
 | Exotic Matter Lab | [QP11 Exotic Matter Synthesis](Quantum-Physics#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space") | [Quantum Physics](Quantum-Physics) | STANDARD | Space |
+| Experimental Laboratory | [PH04 Scientific Method](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE | Early Modern |
 | Fab | [EN06 Semiconductor Mastery](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic") | [Electronics](Electronics) | STANDARD | Atomic |
 | Fireworks Ground | [F07 Advanced Pyrotechnics](Fire#f07--advanced-pyrotechnics "Advanced Pyrotechnics · CORE · Medieval") | [Fire](Fire) | CORE | Medieval |
 | Forager's Hut | [G01 Plant Identification](Foraging#g01--plant-identification "Plant Identification · CORE · Primitive") | [Foraging](Foraging) | CORE | Primitive |
@@ -354,9 +355,3 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Object | Granted by | Focus | Tier | Era |
 |---|---|---|---|---|
 | Great Sage | [CH23 Generative Cycle Engine](Chemistry#ch23--generative-cycle-engine "Generative Cycle Engine · STANDARD · Early Modern") | [Chemistry](Chemistry) | STANDARD | Early Modern |
-
-## Other
-
-| Object | Granted by | Focus | Tier | Era |
-|---|---|---|---|---|
-| Experimental Laboratory | [PH04 Scientific Method](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE | Early Modern |
