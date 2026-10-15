@@ -4,7 +4,7 @@
 
 **22 breakthroughs** — CORE 3 · STANDARD 12 · UNCOMMON 3 · RARE 2 · UNIQUE 2 — Ancient – Space
 
-**Builds on:** [Foraging](Foraging) (4) · [Observation](Observation) (1) · [Social Organization](Social-Organization) (3) · [Animal Husbandry](Animal-Husbandry) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (3) · [Optics](Optics) (2) · [Electronics](Electronics) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (3)
+**Builds on:** [Foraging](Foraging) (4) · [Observation](Observation) (1) · [Social Organization](Social-Organization) (3) · [Animal Husbandry](Animal-Husbandry) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (3) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (4) · [Optics](Optics) (2) · [Electronics](Electronics) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (3)
 
 **Leads into:** [Animal Husbandry](Animal-Husbandry) (1) · [Computing](Computing) (1) · [Genetics](Genetics) (4) · [Space Engineering](Space-Engineering) (1)
 
@@ -17,10 +17,10 @@
 | [MD01](#md01--surgical-techniques) | Surgical Techniques | STANDARD | Ancient | [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") (Herbal Medicine) |
 | [MD02](#md02--quarantine-protocols) | Quarantine Protocols | STANDARD | Classical | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [SO08](Social-Organization#so08--census "Census · STANDARD · Classical") (Census) |
 | [MD03](#md03--anatomy-study) | Anatomy Study | CORE | Classical | [O07](Observation#o07--comparative-anatomy "Comparative Anatomy · CORE · Classical") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) |
-| [MD04](#md04--vaccination) | Vaccination | STANDARD | Early Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animal Domestication — the milkmaid observation) |
+| [MD04](#md04--vaccination) | Vaccination | STANDARD | Early Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animal Domestication — the milkmaid observation) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — Jenner's trial) |
 | [MD05](#md05--germ-theory) | Germ Theory | CORE | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method) + [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") (Telescope — the microscope) |
 | [MD06](#md06--antibiotics) | Antibiotics | STANDARD | Atomic | [MD05](#md05--germ-theory "Germ Theory · CORE · Modern") (Germ Theory validated) + [CH07](Chemistry#ch07--organic-chemistry "Organic Chemistry · CORE · Modern") (Organic Chemistry) |
-| [MD07](#md07--anaesthesia) | Anaesthesia | STANDARD | Modern | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") (Distillation) |
+| [MD07](#md07--anaesthesia) | Anaesthesia | STANDARD | Modern | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") (Distillation) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory — the pneumatic chemists' gases) |
 | [MD08](#md08--prosthetics) | Prosthetics | UNCOMMON | Modern | [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
 | [MD09](#md09--trepanation-tradition) | Trepanation Tradition | RARE | Ancient | [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") |
 | [MD10](#md10--traditional-medicine-integration) | Traditional Medicine Integration | UNIQUE | Classical | [G03](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") + [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + Diverse biome (3+ terrain types) |
@@ -121,7 +121,7 @@ flowchart LR
 ### MD04 · Vaccination
 
 - **Tier:** STANDARD · **Era:** Early Modern
-- **Prerequisites:** [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animal Domestication — the milkmaid observation)
+- **Prerequisites:** [MD03](#md03--anatomy-study "Anatomy Study · CORE · Classical") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") (Herd Animal Domestication — the milkmaid observation) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — Jenner's trial)
 - **Unlocks:** ⟨[+10]% growth [in all cities]⟩ — the plague years end. *Also discoverable through [Animal Husbandry](Animal-Husbandry) (the milkmaid observation).*
 
 ### MD05 · Germ Theory
@@ -143,7 +143,7 @@ flowchart LR
 ### MD07 · Anaesthesia
 
 - **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") (Distillation)
+- **Prerequisites:** [MD01](#md01--surgical-techniques "Surgical Techniques · STANDARD · Ancient") + [CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") (Distillation) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory — the pneumatic chemists' gases)
 - **Unlocks:** ⟨[+5] HP when healing⟩ — surgery in the field.
 
 ### MD08 · Prosthetics

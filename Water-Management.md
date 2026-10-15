@@ -4,9 +4,9 @@
 
 **11 breakthroughs** — CORE 3 · STANDARD 3 · UNCOMMON 1 · UNIQUE 4 — Ancient – Atomic
 
-**Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (1) · [Farming](Farming) (3) · [Construction](Construction) (4) · [Trade](Trade) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1)
+**Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (1) · [Farming](Farming) (3) · [Construction](Construction) (4) · [Trade](Trade) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1)
 
-**Leads into:** [Metallurgy](Metallurgy) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Medicine](Medicine) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (3)
+**Leads into:** [Metallurgy](Metallurgy) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Medicine](Medicine) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (3)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -23,7 +23,7 @@
 | [WM08](#wm08--stepwell-architecture) | Stepwell Architecture | UNIQUE | Ancient | [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") + Arid/semi-arid biome |
 | [WM09](#wm09--rice-paddy-mastery) | Rice Paddy Mastery | UNIQUE | Ancient | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") + [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + River biome + Tropical or Temperate biome |
 | [WM10](#wm10--ice-architecture) | Ice Architecture | UNIQUE | Ancient | [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") + Tundra/Arctic biome |
-| [WM11](#wm11--industrial-canal-network) | Industrial Canal Network | STANDARD | Early Modern | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") (Canal Building) + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch Construction) + [TR03](Trade#tr03--caravansary "Caravansary · STANDARD · Ancient") (Caravansary) + River biome |
+| [WM11](#wm11--industrial-canal-network) | Industrial Canal Network | STANDARD | Early Modern | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") (Canal Building) + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch Construction) + [TR03](Trade#tr03--caravansary "Caravansary · STANDARD · Ancient") (Caravansary) + [TR06](Trade#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern") (Joint Stock Company — the canal companies' capital) + River biome |
 | [WM12](#wm12--tidal-mill) | Tidal Mill | UNCOMMON | Medieval | [WM05](#wm05--water-mill "Water Mill · CORE · Classical") (Water Mill) + [O04](Observation#o04--tidal-patterns "Tidal Patterns · STANDARD · Primitive") (Tidal Patterns) |
 
 ## Prerequisite map
@@ -88,7 +88,7 @@ flowchart LR
 - **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
 - **Unlocks:** **Water Mill**. *Also discoverable through [Energy Systems](Energy-Systems).*
 - **Notes:** Absorbs the former ES01 (Water Wheel), which duplicated it.
-- **Leads to:** [ME18 Plate Armour](Metallurgy#me18--plate-armour "Plate Armour · CORE · Medieval"), [WM12 Tidal Mill](#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [MC19 Crank and Connecting Rod](Mechanics#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")
+- **Leads to:** [ME08 Blast Furnace](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval"), [ME18 Plate Armour](Metallurgy#me18--plate-armour "Plate Armour · CORE · Medieval"), [WM12 Tidal Mill](#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [MC19 Crank and Connecting Rod](Mechanics#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")
 
 ### WM06 · Dam Construction
 
@@ -126,7 +126,7 @@ flowchart LR
 ### WM11 · Industrial Canal Network
 
 - **Tier:** STANDARD · **Era:** Early Modern
-- **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") (Canal Building) + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch Construction) + [TR03](Trade#tr03--caravansary "Caravansary · STANDARD · Ancient") (Caravansary) + River biome
+- **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") (Canal Building) + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch Construction) + [TR03](Trade#tr03--caravansary "Caravansary · STANDARD · Ancient") (Caravansary) + [TR06](Trade#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern") (Joint Stock Company — the canal companies' capital) + River biome
 - **Unlocks:** **Pound Lock**ⁿ [60/0; ⟨[+2 Gold, +2 Production] from each Trade Route⟩; ⟨Must be on [River]⟩] — one horse pulls thirty tons. **Competing Solution** ([§1.2](Competing-Solutions)): the alternative to Railway Network ([CO23](Construction#co23--railway-network "Railway Network · CORE · Early Modern")), detour margin ×1.5 while Railway Network exists in this world; if Railway Network is discovered first this is never developed, and if it arrives later this is *superseded*. Requires River. The Pound Lock carries ⟨Unavailable &lt;after discovering [Railway Network]>⟩.
 - **Notes:** Britain's Canal Mania (1790s–1810s) enabled the early Industrial Revolution. One horse could pull 30 tons on a canal barge versus 1 ton on a road cart.
 

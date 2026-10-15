@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.114 – v3.110
+## v3.115 – v3.110
 
+- [v3.115 — Sixteen Missing Enablers](Changelog-v3-110s#v3115--sixteen-missing-enablers)
 - [v3.114 — Dialectical Thinking Removed](Changelog-v3-110s#v3114--dialectical-thinking-removed)
 - [v3.113 — Experiment and Synthesis Removed](Changelog-v3-110s#v3113--experiment-and-synthesis-removed)
 - [v3.112 — The FTL Endgame Redesign Written In](Changelog-v3-110s#v3112--the-ftl-endgame-redesign-written-in)

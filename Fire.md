@@ -4,7 +4,7 @@
 
 **12 breakthroughs** — CORE 5 · STANDARD 2 · UNCOMMON 2 · RARE 1 · UNIQUE 2 — Primitive – Medieval
 
-**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (1) · [Metallurgy](Metallurgy) (2) · [Warfare](Warfare) (1)
+**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (1) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (2) · [Warfare](Warfare) (1)
 
 **Leads into:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Warfare](Warfare) (2) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1) · [Aeronautics](Aeronautics) (1)
 
@@ -20,7 +20,7 @@
 | [F04](#f04--smelting-discovery) | Smelting Discovery | CORE | Primitive | [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") (Ore Identification) |
 | [F05](#f05--signal-fires) | Signal Fires | STANDARD | Ancient | [F01](#f01--controlled-fire "Controlled Fire · CORE · Primitive") + [SO03](Social-Organization#so03--tribal-law "Tribal Law · CORE · Primitive") (Tribal Law) |
 | [F06](#f06--greek-fire) | Greek Fire | UNCOMMON | Classical | [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") (Charcoal Production — wood tar) + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur) |
-| [F07](#f07--advanced-pyrotechnics) | Advanced Pyrotechnics | CORE | Medieval | [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur) |
+| [F07](#f07--advanced-pyrotechnics) | Advanced Pyrotechnics | CORE | Medieval | [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur) + [MI08](Mining#mi08--saltpeter-mining "Saltpeter Mining · CORE · Medieval") (Saltpeter Mining — the oxidiser) |
 | [F09](#f09--controlled-burn-agriculture) | Controlled Burn Agriculture | UNCOMMON | Primitive | [F01](#f01--controlled-fire "Controlled Fire · CORE · Primitive") + [G02](Foraging#g02--seed-saving "Seed Saving · CORE · Primitive") (Seed Saving) |
 | [F10](#f10--thermal-lance) | Thermal Lance | RARE | Ancient | [F01](#f01--controlled-fire "Controlled Fire · CORE · Primitive") + [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [ME-B](Metallurgy#me-b--bellows "Bellows · CORE · Ancient") (Bellows) |
 | [F11](#f11--volcanic-forge-tradition) | Volcanic Forge Tradition | UNIQUE | Classical | [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [ME-B](Metallurgy#me-b--bellows "Bellows · CORE · Ancient") (Bellows) + Volcanic region |
@@ -115,7 +115,7 @@ flowchart LR
 ### F07 · Advanced Pyrotechnics
 
 - **Tier:** CORE · **Era:** Medieval
-- **Prerequisites:** [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur)
+- **Prerequisites:** [F03](#f03--charcoal-production "Charcoal Production · CORE · Primitive") + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation — sulphur) + [MI08](Mining#mi08--saltpeter-mining "Saltpeter Mining · CORE · Medieval") (Saltpeter Mining — the oxidiser)
 - **Unlocks:** **Fireworks Ground**ⁿ [70/1; +1 Culture, +1 Happiness; requires **Saltpeter**]. Prerequisite for Gunpowder ([WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval")) unless [GUNPOWDER_ABSENT](Worked-Example-Worlds#the-no-gunpowder-world).
 - **Leads to:** [WA10 Gunpowder](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval")
 

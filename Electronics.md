@@ -8,7 +8,7 @@
 
 **Builds on:** [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (2) · [Optics](Optics) (2) · [Electricity](Electricity) (3) · [Quintessic Physics](Quintessic-Physics) (3) · [Quantum Physics](Quantum-Physics) (2)
 
-**Leads into:** [Warfare](Warfare) (3) · [Medicine](Medicine) (1) · [Mechanics](Mechanics) (1) · [Computing](Computing) (4) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Rocketry](Rocketry) (2) · [Aeronautics](Aeronautics) (2) · [Energy Systems](Energy-Systems) (1)
+**Leads into:** [Farming](Farming) (1) · [Warfare](Warfare) (3) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Medicine](Medicine) (1) · [Mechanics](Mechanics) (1) · [Computing](Computing) (4) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Rocketry](Rocketry) (2) · [Aeronautics](Aeronautics) (2) · [Energy Systems](Energy-Systems) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -66,7 +66,7 @@ flowchart LR
 - **Prerequisites:** [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking)
 - **Unlocks:** ⟨[+15]% Production when constructing [Air] units [in all cities]⟩ — valve radios and instruments in every cockpit. Prerequisite for Radar ([EN04](#en04--radar "Radar · STANDARD · Modern")) and Radio ([EN11](#en11--radio "Radio · STANDARD · Modern"), with television). Shared craft in every world, and named as in ours: a heated metal boils electric fire into the evacuated bulb and a charged grid steers it. (The crystal rectifier is likewise shared; in a Process world it passes flow along the generative cycle's arrow.)
 - **Notes:** Shared craft: a heated metal boils electric fire into the evacuated bulb and a charged grid steers it — amplification works in every world. (The crystal rectifier is likewise shared: a junction passes flow one way; in a Process world that way is the generative cycle's arrow.)
-- **Leads to:** [EN02 Transistor](#en02--transistor "Transistor · CORE · Atomic"), [EN04 Radar](#en04--radar "Radar · STANDARD · Modern"), [EN11 Radio](#en11--radio "Radio · STANDARD · Modern"), [CP13 Analog Computing Mastery](Computing#cp13--analog-computing-mastery "Analog Computing Mastery · STANDARD · Modern"), [QM-E03 Resonant-State Computing](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic")
+- **Leads to:** [PH10 Information Theory](Philosophy-and-the-Arts#ph10--information-theory "Information Theory · CORE · Atomic"), [EN02 Transistor](#en02--transistor "Transistor · CORE · Atomic"), [EN04 Radar](#en04--radar "Radar · STANDARD · Modern"), [EN11 Radio](#en11--radio "Radio · STANDARD · Modern"), [CP13 Analog Computing Mastery](Computing#cp13--analog-computing-mastery "Analog Computing Mastery · STANDARD · Modern"), [QM-E03 Resonant-State Computing](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic")
 
 ### EN02 · Transistor
 
@@ -96,7 +96,7 @@ flowchart LR
 - **Prerequisites:** (([EN02](#en02--transistor "Transistor · CORE · Atomic") Transistor + [CH11](Chemistry#ch11--polymer-science "Polymer Science · CORE · Modern") Polymer) or [QM-E03](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic") Resonant-State Computing) + [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table — crystallography)
 - **Unlocks:** Two faces, unequal — and that is the point. *Atomic:* **Fab**ⁿ [500/3; requires a **Microchip Foundry** in this city; +4 Gold; requires **Rare Earths**; ⟨Remove [Neuromorphic Foundry] [in this city]⟩] — Moore's law begins, and belongs to silicon. *Elemental:* **Resonant Crystal Works**ⁿ [250/1; +2 Gold; requires **Rare Earths**] — a flawless switching crystal, but one that does not shrink: *"computation in this world is slower to miniaturise than silicon"* (Model I §7). In elemental worlds the breakthrough is **Resonant Crystal Mastery** — not a rename but a different craft: the crystal switches by resonance, not as a semiconductor, and it does not shrink.
 - **Notes:** Silicon or resonant crystal — the craft of growing a flawless switching substrate is the same craft.
-- **Leads to:** [EN09 Spintronics](#en09--spintronics "Spintronics · RARE · Atomic"), [EN10 Miniaturization](#en10--miniaturization "Miniaturization · STANDARD · Atomic"), [CP09 Artificial General Intelligence](Computing#cp09--artificial-general-intelligence "Artificial General Intelligence · UNCOMMON · Space"), [ES07 Solar Panel](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic")
+- **Leads to:** [FA11 Vertical Farming](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space"), [EN09 Spintronics](#en09--spintronics "Spintronics · RARE · Atomic"), [EN10 Miniaturization](#en10--miniaturization "Miniaturization · STANDARD · Atomic"), [CP09 Artificial General Intelligence](Computing#cp09--artificial-general-intelligence "Artificial General Intelligence · UNCOMMON · Space"), [ES07 Solar Panel](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic")
 
 ### EN07 · MEMS
 

@@ -6,7 +6,7 @@
 
 **12 breakthroughs** — CORE 1 · STANDARD 4 · UNCOMMON 3 · UNIQUE 4 — Primitive – Space
 
-**Builds on:** [Foraging](Foraging) (5) · [Animal Husbandry](Animal-Husbandry) (2) · [Mining](Mining) (1) · [Construction](Construction) (2) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1)
+**Builds on:** [Foraging](Foraging) (5) · [Animal Husbandry](Animal-Husbandry) (2) · [Mining](Mining) (1) · [Construction](Construction) (2) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1) · [Electronics](Electronics) (1)
 
 **Leads into:** [Animal Husbandry](Animal-Husbandry) (2) · [Water Management](Water-Management) (3) · [Chemistry](Chemistry) (1) · [Genetics](Genetics) (2) · [Energy Systems](Energy-Systems) (1)
 
@@ -23,7 +23,7 @@
 | [FA07](#fa07--chinampa-floating-gardens) | Chinampa (Floating Gardens) | UNIQUE | Ancient | [FA01](#fa01--irrigation "Irrigation · CORE · Primitive") + Lake/wetland terrain |
 | [FA09](#fa09--greenhouse-cultivation) | Greenhouse Cultivation | UNCOMMON | Early Modern | [FA03](#fa03--selective-breeding "Selective Breeding · STANDARD · Ancient") + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking) |
 | [FA10](#fa10--hydroponics) | Hydroponics | STANDARD | Modern | [FA01](#fa01--irrigation "Irrigation · CORE · Primitive") + [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) |
-| [FA11](#fa11--vertical-farming) | Vertical Farming | UNCOMMON | Space | [FA10](#fa10--hydroponics "Hydroponics · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) |
+| [FA11](#fa11--vertical-farming) | Vertical Farming | UNCOMMON | Space | [FA10](#fa10--hydroponics "Hydroponics · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [EN06](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic") (Semiconductor Mastery — LED grow lights) |
 | [FA13](#fa13--flood-harvest-tradition) | Flood Harvest Tradition | UNIQUE | Ancient | [FA01](#fa01--irrigation "Irrigation · CORE · Primitive") + Flood-prone river biome |
 | [FA14](#fa14--pastoral-nomadism) | Pastoral Nomadism | UNIQUE | Primitive | [G02](Foraging#g02--seed-saving "Seed Saving · CORE · Primitive") + [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") + Grassland/steppe biome + low city count (≤2) |
 | [FA15](#fa15--mountain-terrace-farming) | Mountain Terrace Farming | UNIQUE | Ancient | [FA01](#fa01--irrigation "Irrigation · CORE · Primitive") + [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + Mountain/highland biome |
@@ -116,7 +116,7 @@ flowchart LR
 ### FA11 · Vertical Farming
 
 - **Tier:** UNCOMMON · **Era:** Space
-- **Prerequisites:** [FA10](#fa10--hydroponics "Hydroponics · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete)
+- **Prerequisites:** [FA10](#fa10--hydroponics "Hydroponics · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [EN06](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic") (Semiconductor Mastery — LED grow lights)
 - **Unlocks:** ⟨[+1 Gold] from all [Hydroponics Lab] buildings⟩ — produce grown and sold inside the city.
 
 ### FA13 · Flood Harvest Tradition

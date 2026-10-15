@@ -28,7 +28,7 @@
 | [WA11](#wa11--trebuchet) | Trebuchet | STANDARD | Medieval | [WA05](#wa05--siege-warfare "Siege Warfare · STANDARD · Classical") + [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient") (Geometry) |
 | [WA12](#wa12--greek-fire-naval-warfare) | Greek Fire Naval Warfare | UNCOMMON | Classical | [F06](Fire#f06--greek-fire "Greek Fire · UNCOMMON · Classical") (Greek Fire) + [SF05](Seafaring#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") (Trireme) |
 | [WA13](#wa13--guerrilla-tactics) | Guerrilla Tactics | UNCOMMON | Classical | [WA01](#wa01--formation-fighting "Formation Fighting · CORE · Ancient") + Forest/jungle/mountain terrain |
-| [WA14](#wa14--mongol-combined-arms) | Mongol Combined Arms | UNIQUE | Medieval | [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") + [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") + Steppe/grassland biome |
+| [WA14](#wa14--mongol-combined-arms) | Mongol Combined Arms | UNIQUE | Medieval | [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") + [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") + [WA27](#wa27--stirrup "Stirrup · STANDARD · Medieval") (Stirrup) + Steppe/grassland biome |
 | [WA16](#wa16--rifling) | Rifling | CORE | Early Modern | [WA10](#wa10--gunpowder "Gunpowder · CORE · Medieval") + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
 | [WA17](#wa17--repeating-crossbow-chu-ko-nu) | Repeating Crossbow (Chu-Ko-Nu) | RARE | Medieval | [WA09](#wa09--crossbow "Crossbow · STANDARD · Medieval") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing) |
 | [WA18](#wa18--pneumatic-weaponry) | Pneumatic Weaponry | RARE | Early Modern | [MC10](Mechanics#mc10--precision-machining "Precision Machining · CORE · Early Modern") (Precision Machining) + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
@@ -82,6 +82,7 @@ flowchart LR
   n_WA01 --> n_WA13
   n_WA07 --> n_WA14
   n_WA04 --> n_WA14
+  n_WA27 --> n_WA14
   n_WA10 --> n_WA16
   n_WA09 --> n_WA17
   n_WA10 --> n_WA22
@@ -187,7 +188,7 @@ flowchart LR
 ### WA14 · Mongol Combined Arms
 
 - **Tier:** UNIQUE · **Era:** Medieval
-- **Prerequisites:** [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") + [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") + Steppe/grassland biome
+- **Prerequisites:** [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") + [WA04](#wa04--composite-bow "Composite Bow · STANDARD · Ancient") + [AH03](Animal-Husbandry#ah03--horse-domestication "Horse Domestication · CORE · Ancient") + [WA27](#wa27--stirrup "Stirrup · STANDARD · Medieval") (Stirrup) + Steppe/grassland biome
 - **Unlocks:** **Mangudai**ⁿ [unit, Mounted ranged; cost 140; mv 5; str 12; ranged str 18; range 2; ⟨Can move after attacking⟩; ⟨No defensive terrain bonus⟩; requires **Horses**]; **Yam Station**ⁿ [replaces Stable; 100/1; ⟨[+2] Unit Supply per city⟩; ⟨[+15]% Production when constructing [Mounted] units [in this city]⟩]. Civ unique: ⟨Great General provides double combat bonus⟩ — the khan's word reaches every horseman. (Mongolia's Keshik remains Mongol; a Mongol player who finds this stacks the two.)
 
 ### WA16 · Rifling
@@ -273,6 +274,7 @@ flowchart LR
 - **Prerequisites:** [WA07](#wa07--cavalry-tactics "Cavalry Tactics · STANDARD · Ancient") (Cavalry Tactics) + [ME04](Metallurgy#me04--iron-smelting "Iron Smelting · CORE · Ancient") (Iron Smelting)
 - **Unlocks:** **Knight** (unit) — the rider braced to strike with his whole weight.
 - **Notes:** Spread west across Eurasia between the 6th and 8th centuries.
+- **Leads to:** [WA14 Mongol Combined Arms](#wa14--mongol-combined-arms "Mongol Combined Arms · UNIQUE · Medieval")
 
 ### WA28 · Drill and Discipline
 

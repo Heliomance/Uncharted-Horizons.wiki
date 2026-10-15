@@ -4,9 +4,9 @@
 
 **19 breakthroughs** — CORE 5 · STANDARD 7 · UNCOMMON 2 · UNIQUE 5 — Primitive – Atomic
 
-**Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (9) · [Construction](Construction) (1) · [Mathematics](Mathematics) (3) · [Trade](Trade) (1) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1)
+**Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (9) · [Construction](Construction) (1) · [Mathematics](Mathematics) (3) · [Trade](Trade) (1) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Electronics](Electronics) (1)
 
-**Leads into:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Metallurgy](Metallurgy) (1) · [Construction](Construction) (1) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (2) · [Medicine](Medicine) (2) · [Mechanics](Mechanics) (2) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (5) · [Optics](Optics) (1) · [Computing](Computing) (2) · [Aeronautics](Aeronautics) (1)
+**Leads into:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Metallurgy](Metallurgy) (1) · [Construction](Construction) (1) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (3) · [Medicine](Medicine) (3) · [Mechanics](Mechanics) (2) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (5) · [Optics](Optics) (1) · [Computing](Computing) (2) · [Aeronautics](Aeronautics) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -29,8 +29,8 @@
 | [CU11](#cu11--courtly-love-tradition) | Courtly Love Tradition | UNIQUE | Medieval | [CU03](#cu03--artistic-tradition "Artistic Tradition · STANDARD · Ancient") (Artistic Tradition) + [CU05](#cu05--theater "Theater · STANDARD · Classical") (Theater) + [SO06](Social-Organization#so06--codified-law "Codified Law · STANDARD · Ancient") (Codified Law) |
 | [PH04](#ph04--scientific-method) | Scientific Method | CORE | Early Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") |
 | [CU07](#cu07--renaissance) | Renaissance | STANDARD | Early Modern | [CU06](#cu06--university "University · CORE · Medieval") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [TR05](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") |
-| [PH09](#ph09--existentialism) | Existentialism | UNCOMMON | Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) |
-| [PH10](#ph10--information-theory) | Information Theory | CORE | Atomic | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) |
+| [PH09](#ph09--existentialism) | Existentialism | UNCOMMON | Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [PH14](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern") (The Enlightenment — the rational order it answered) |
+| [PH10](#ph10--information-theory) | Information Theory | CORE | Atomic | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) + [EN01](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern") (Vacuum Tube — the telephone and radio circuits it measured) |
 | [PH11](#ph11--systems-thinking) | Systems Thinking | UNCOMMON | Atomic | [PH04](#ph04--scientific-method "Scientific Method · CORE · Early Modern") + ([MA14](Mathematics#ma14--chaos-theory "Chaos Theory · UNCOMMON · Atomic") (Chaos Theory) or [MA09](Mathematics#ma09--statistics "Statistics · STANDARD · Modern")) |
 | [CU14](#cu14--historiography) | Historiography | STANDARD | Classical | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) + [CU03](#cu03--artistic-tradition "Artistic Tradition · STANDARD · Ancient") (Artistic Tradition) |
 | [CU15](#cu15--scholastic-theology) | Scholastic Theology | STANDARD | Medieval | [CU02](#cu02--monumental-architecture "Monumental Architecture · CORE · Ancient") (Monumental Architecture) + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic) |
@@ -54,9 +54,9 @@ flowchart LR
   n_CU06["CU06 University"]:::CORE
   n_CU07["CU07 Renaissance"]:::STANDARD
   n_PH14["PH14 The Enlightenment"]:::STANDARD
+  n_PH09["PH09 Existentialism"]:::UNCOMMON
   n_PH04["PH04 Scientific Method"]:::CORE
   n_PH11["PH11 Systems Thinking"]:::UNCOMMON
-  n_PH09["PH09 Existentialism"]:::UNCOMMON
   n_PH10["PH10 Information Theory"]:::CORE
   n_PH12["PH12 Harmonious Inquiry"]:::UNIQUE
   n_CU04 --> n_CU12
@@ -69,6 +69,7 @@ flowchart LR
   n_CU06 --> n_CU07
   n_PH01 --> n_CU07
   n_PH01 --> n_PH09
+  n_PH14 --> n_PH09
   n_PH01 --> n_PH10
   n_PH04 --> n_PH11
   n_CU03 --> n_CU14
@@ -170,7 +171,7 @@ flowchart LR
 - **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical")
 - **Unlocks:** ⟨[+25]% [Science] [in all cities]⟩ — Insight *is* science, so the design's game-changing bonus is this one legal unique. **Experimental Laboratory**ⁿ [190/2; requires a **University** in this city; +2 Science; Scientist ×1] — the experiment as institution (Empiricism, merged here in v3.100: Bacon's empiricism was the method).
 - **Notes:** Game-changing.
-- **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [WA28 Drill and Discipline](Warfare#wa28--drill-and-discipline "Drill and Discipline · STANDARD · Early Modern"), [PH11 Systems Thinking](#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic"), [PH14 The Enlightenment](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern"), [MD05 Germ Theory](Medicine#md05--germ-theory "Germ Theory · CORE · Modern"), [MD15 Contagion Experiments](Medicine#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [CH05 Oxygen Theory](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern"), [CH19 Systematic Element Analysis](Chemistry#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"), [CH21 Philosopher's Stone](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern")
+- **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [WA28 Drill and Discipline](Warfare#wa28--drill-and-discipline "Drill and Discipline · STANDARD · Early Modern"), [MA05 Calculus](Mathematics#ma05--calculus "Calculus · CORE · Early Modern"), [PH11 Systems Thinking](#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic"), [PH14 The Enlightenment](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern"), [MD04 Vaccination](Medicine#md04--vaccination "Vaccination · STANDARD · Early Modern"), [MD05 Germ Theory](Medicine#md05--germ-theory "Germ Theory · CORE · Modern"), [MD15 Contagion Experiments](Medicine#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [CH05 Oxygen Theory](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern"), [CH19 Systematic Element Analysis](Chemistry#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"), [CH21 Philosopher's Stone](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern")
 
 ### CU07 · Renaissance
 
@@ -182,13 +183,13 @@ flowchart LR
 ### PH09 · Existentialism
 
 - **Tier:** UNCOMMON · **Era:** Modern
-- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology)
+- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [PH14](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern") (The Enlightenment — the rational order it answered)
 - **Unlocks:** ⟨[+2 Culture] from every [Artist]⟩ — the movement finds its voices. Existential-crisis events via `Events.json`.
 
 ### PH10 · Information Theory
 
 - **Tier:** CORE · **Era:** Atomic
-- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math)
+- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) + [EN01](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern") (Vacuum Tube — the telephone and radio circuits it measured)
 - **Unlocks:** ⟨[Great Scientist] is earned [+10]% faster⟩ — information made measurable. Prerequisite for Computing.
 - **Leads to:** [CP01 Programmable Computer](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic")
 
@@ -218,3 +219,4 @@ flowchart LR
 - **Prerequisites:** [PH04](#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method) + [CU07](#cu07--renaissance "Renaissance · STANDARD · Early Modern") (Renaissance)
 - **Unlocks:** **Museum**; **The Louvre** (world wonder) — knowledge gathered, ordered and shown.
 - **Notes:** The British Museum (1753); the *Encyclopédie* (1751).
+- **Leads to:** [PH09 Existentialism](#ph09--existentialism "Existentialism · UNCOMMON · Modern")

@@ -4,9 +4,9 @@
 
 **14 breakthroughs** — CORE 1 · STANDARD 6 · UNCOMMON 2 · RARE 1 · UNIQUE 4 — Primitive – Space
 
-**Builds on:** [Foraging](Foraging) (1) · [Social Organization](Social-Organization) (6) · [Animal Husbandry](Animal-Husbandry) (2) · [Metallurgy](Metallurgy) (1) · [Mathematics](Mathematics) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Energy Systems](Energy-Systems) (4)
+**Builds on:** [Foraging](Foraging) (1) · [Social Organization](Social-Organization) (7) · [Animal Husbandry](Animal-Husbandry) (2) · [Metallurgy](Metallurgy) (1) · [Mathematics](Mathematics) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Energy Systems](Energy-Systems) (4)
 
-**Leads into:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Water Management](Water-Management) (1)
+**Leads into:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Water Management](Water-Management) (2)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -17,7 +17,7 @@
 | [TR01](#tr01--barter-system) | Barter System | STANDARD | Primitive | [SO01](Social-Organization#so01--basic-counting "Basic Counting · CORE · Primitive") (Basic Counting) |
 | [TR02](#tr02--currency) | Currency | CORE | Ancient | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [ME01](Metallurgy#me01--copper-working "Copper Working · CORE · Primitive") (Copper Working) |
 | [TR03](#tr03--caravansary) | Caravansary | STANDARD | Ancient | [TR02](#tr02--currency "Currency · CORE · Ancient") + ([AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") or [AH05](Animal-Husbandry#ah05--camel-domestication "Camel Domestication · UNCOMMON · Ancient")) |
-| [TR05](#tr05--letter-of-credit) | Letter of Credit | STANDARD | Medieval | [TR02](#tr02--currency "Currency · CORE · Ancient") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") |
+| [TR05](#tr05--letter-of-credit) | Letter of Credit | STANDARD | Medieval | [TR02](#tr02--currency "Currency · CORE · Ancient") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking — the houses that honoured the bill) |
 | [TR06](#tr06--joint-stock-company) | Joint Stock Company | STANDARD | Early Modern | [TR05](#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking) |
 | [TR08](#tr08--cowrie-shell-currency) | Cowrie Shell Currency | UNIQUE | Ancient | [TR01](#tr01--barter-system "Barter System · STANDARD · Primitive") + Coastal location |
 | [TR09](#tr09--free-trade-agreements) | Free Trade Agreements | STANDARD | Modern | [TR06](#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern") + [SO06](Social-Organization#so06--codified-law "Codified Law · STANDARD · Ancient") (Codified Law) |
@@ -94,7 +94,7 @@ flowchart LR
 ### TR05 · Letter of Credit
 
 - **Tier:** STANDARD · **Era:** Medieval
-- **Prerequisites:** [TR02](#tr02--currency "Currency · CORE · Ancient") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient")
+- **Prerequisites:** [TR02](#tr02--currency "Currency · CORE · Ancient") + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking — the houses that honoured the bill)
 - **Unlocks:** ⟨[+25]% [Gold] from Trade Routes⟩ — value travels without the coin.
 - **Leads to:** [CU07 Renaissance](Philosophy-and-the-Arts#cu07--renaissance "Renaissance · STANDARD · Early Modern"), [TR06 Joint Stock Company](#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern"), [TR10 Futures Market](#tr10--futures-market "Futures Market · UNCOMMON · Modern"), [TR16 Phase Exchange](#tr16--phase-exchange "Phase Exchange · UNCOMMON · Modern")
 
@@ -103,7 +103,7 @@ flowchart LR
 - **Tier:** STANDARD · **Era:** Early Modern
 - **Prerequisites:** [TR05](#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking)
 - **Unlocks:** **Trading Company**ⁿ [375/3; requires a **Bank** in this city; +3 Gold; Merchant ×2; ⟨[+2 Gold] from each Trade Route⟩].
-- **Leads to:** [TR09 Free Trade Agreements](#tr09--free-trade-agreements "Free Trade Agreements · STANDARD · Modern")
+- **Leads to:** [TR09 Free Trade Agreements](#tr09--free-trade-agreements "Free Trade Agreements · STANDARD · Modern"), [WM11 Industrial Canal Network](Water-Management#wm11--industrial-canal-network "Industrial Canal Network · STANDARD · Early Modern")
 
 ### TR08 · Cowrie Shell Currency
 

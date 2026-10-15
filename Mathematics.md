@@ -4,7 +4,7 @@
 
 **20 breakthroughs** — CORE 6 · STANDARD 11 · UNCOMMON 2 · UNIQUE 1 — Ancient – Space
 
-**Builds on:** [Observation](Observation) (2) · [Social Organization](Social-Organization) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Computing](Computing) (2)
+**Builds on:** [Observation](Observation) (2) · [Social Organization](Social-Organization) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (3) · [Computing](Computing) (4)
 
 **Leads into:** [Observation](Observation) (2) · [Construction](Construction) (4) · [Warfare](Warfare) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (3) · [Trade](Trade) (2) · [Mechanics](Mechanics) (3) · [Thermodynamics](Thermodynamics) (2) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1) · [Electricity](Electricity) (2) · [Computing](Computing) (6) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (4) · [Quantum Physics](Quantum-Physics) (6) · [Relativity & Cosmology](Relativity-and-Cosmology) (2) · [Rocketry](Rocketry) (1) · [Aeronautics](Aeronautics) (2)
 
@@ -16,16 +16,16 @@
 |---|---|---|---|---|
 | [MA01](#ma01--geometry) | Geometry | CORE | Ancient | [SO01](Social-Organization#so01--basic-counting "Basic Counting · CORE · Primitive") + [O05](Observation#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") |
 | [MA03](#ma03--basic-algebra) | Basic Algebra | CORE | Classical | [MA01](#ma01--geometry "Geometry · CORE · Ancient") (Geometry — place value) |
-| [MA05](#ma05--calculus) | Calculus | CORE | Early Modern | [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy) |
-| [MA06](#ma06--probability-theory) | Probability Theory | STANDARD | Early Modern | [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") |
+| [MA05](#ma05--calculus) | Calculus | CORE | Early Modern | [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the new mechanics it was made for) |
+| [MA06](#ma06--probability-theory) | Probability Theory | STANDARD | Early Modern | [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking — insurance and the merchant's risk) |
 | [MA07](#ma07--binary-mathematics) | Binary Mathematics | CORE | Early Modern | [MA01](#ma01--geometry "Geometry · CORE · Ancient") (Geometry — place value) + [PH01](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic) |
 | [MA08](#ma08--non-euclidean-geometry) | Non-Euclidean Geometry | CORE | Early Modern | [MA01](#ma01--geometry "Geometry · CORE · Ancient") + [MA05](#ma05--calculus "Calculus · CORE · Early Modern") |
 | [MA09](#ma09--statistics) | Statistics | STANDARD | Modern | [MA06](#ma06--probability-theory "Probability Theory · STANDARD · Early Modern") |
-| [MA11](#ma11--fractal-mathematics) | Fractal Mathematics | UNCOMMON | Atomic | [MA05](#ma05--calculus "Calculus · CORE · Early Modern") + [MA08](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") |
+| [MA11](#ma11--fractal-mathematics) | Fractal Mathematics | UNCOMMON | Atomic | [MA05](#ma05--calculus "Calculus · CORE · Early Modern") + [MA08](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Programmable Computer — Mandelbrot's plots) |
 | [MA12](#ma12--mayan-vigesimal-mathematics) | Mayan Vigesimal Mathematics | UNIQUE | Ancient | [MA01](#ma01--geometry "Geometry · CORE · Ancient") (Geometry — place value) + Tropical/jungle biome |
 | [MA13](#ma13--topology) | Topology | CORE | Modern | [MA08](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") + [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") (Basic Algebra) + [PH01](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic) |
 | [MA14](#ma14--chaos-theory) | Chaos Theory | UNCOMMON | Atomic | [MA05](#ma05--calculus "Calculus · CORE · Early Modern") + [MA09](#ma09--statistics "Statistics · STANDARD · Modern") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Computer) |
-| [MA15](#ma15--optimisation-theory) | Optimisation Theory | STANDARD | Space | [MA13](#ma13--topology "Topology · CORE · Modern") + [MA09](#ma09--statistics "Statistics · STANDARD · Modern") — **cost ×2.5** |
+| [MA15](#ma15--optimisation-theory) | Optimisation Theory | STANDARD | Space | [MA13](#ma13--topology "Topology · CORE · Modern") + [MA09](#ma09--statistics "Statistics · STANDARD · Modern") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Programmable Computer — linear programming ran on computers) — **cost ×2.5** |
 | [MA19](#ma19--higher-dimensional-geometry) | Higher-Dimensional Geometry | STANDARD | Space | [MA15](#ma15--optimisation-theory "Optimisation Theory · STANDARD · Space") + [MA13](#ma13--topology "Topology · CORE · Modern") |
 | [MA16](#ma16--operations-research) | Operations Research | STANDARD | Space | [MA15](#ma15--optimisation-theory "Optimisation Theory · STANDARD · Space") — **cost ×2.5** |
 | [MA17](#ma17--lifecycle-engineering) | Lifecycle Engineering | STANDARD | Space | [MA15](#ma15--optimisation-theory "Optimisation Theory · STANDARD · Space") — **cost ×2.5** |
@@ -93,7 +93,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 6 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 9 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -114,14 +114,14 @@ flowchart LR
 ### MA05 · Calculus
 
 - **Tier:** CORE · **Era:** Early Modern
-- **Prerequisites:** [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy)
+- **Prerequisites:** [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical") (Natural Philosophy) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the new mechanics it was made for)
 - **Unlocks:** *Unlocks* **[Mechanics](Mechanics)** focus (advanced); ⟨[+1] Range &lt;for [Siege] units>⟩ (trajectories solved); +15% Insight to the physical foci.
 - **Leads to:** [O12 Atmospheric Science](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern"), [O15 Mechanical Weather Predictor](Observation#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern"), [WA19 Railgun Concept](Warfare#wa19--railgun-concept "Railgun Concept · RARE · Modern"), [MA08 Non-Euclidean Geometry](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern"), [MA11 Fractal Mathematics](#ma11--fractal-mathematics "Fractal Mathematics · UNCOMMON · Atomic"), [MA14 Chaos Theory](#ma14--chaos-theory "Chaos Theory · UNCOMMON · Atomic"), [TH05 Carnot Efficiency](Thermodynamics#th05--carnot-efficiency "Carnot Efficiency · STANDARD · Early Modern"), [EL03 Electromagnetism](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern"), [EL09 Wireless Transmission](Electricity#el09--wireless-transmission "Wireless Transmission · STANDARD · Modern"), [CP13 Analog Computing Mastery](Computing#cp13--analog-computing-mastery "Analog Computing Mastery · STANDARD · Modern"), [NP02 Atomic Model](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern"), [QM-E01 Fundamental Matter Theory](Quintessic-Physics#qm-e01--fundamental-matter-theory "Fundamental Matter Theory · CORE · Modern"), [QP02 Quantum Mechanics Formalism](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic"), [RK04 Orbital Mechanics](Rocketry#rk04--orbital-mechanics "Orbital Mechanics · CORE · Atomic")
 
 ### MA06 · Probability Theory
 
 - **Tier:** STANDARD · **Era:** Early Modern
-- **Prerequisites:** [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical")
+- **Prerequisites:** [MA03](#ma03--basic-algebra "Basic Algebra · CORE · Classical") + [SO11](Social-Organization#so11--banking "Banking · CORE · Medieval") (Banking — insurance and the merchant's risk)
 - **Unlocks:** ⟨[+1 Gold] from all [Bank] buildings⟩ — insurance priced by probability. ⟨[+10]% [Gold] [in all cities]⟩ — risk, priced and pooled (Insurance, merged here in v3.101).
 - **Leads to:** [MA09 Statistics](#ma09--statistics "Statistics · STANDARD · Modern"), [TR10 Futures Market](Trade#tr10--futures-market "Futures Market · UNCOMMON · Modern")
 
@@ -149,7 +149,7 @@ flowchart LR
 ### MA11 · Fractal Mathematics
 
 - **Tier:** UNCOMMON · **Era:** Atomic
-- **Prerequisites:** [MA05](#ma05--calculus "Calculus · CORE · Early Modern") + [MA08](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern")
+- **Prerequisites:** [MA05](#ma05--calculus "Calculus · CORE · Early Modern") + [MA08](#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Programmable Computer — Mandelbrot's plots)
 - **Unlocks:** ⟨[+1 Science] from [Mine] tiles [in all cities]⟩ — terrain read as mathematics.
 
 ### MA12 · Mayan Vigesimal Mathematics
@@ -176,7 +176,7 @@ flowchart LR
 ### MA15 · Optimisation Theory
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [MA13](#ma13--topology "Topology · CORE · Modern") + [MA09](#ma09--statistics "Statistics · STANDARD · Modern") — **cost ×2.5**
+- **Prerequisites:** [MA13](#ma13--topology "Topology · CORE · Modern") + [MA09](#ma09--statistics "Statistics · STANDARD · Modern") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Programmable Computer — linear programming ran on computers) — **cost ×2.5**
 - **Unlocks:** ⟨[-15]% maintenance cost for [All] buildings [in all cities]⟩, on top of [MA13](#ma13--topology "Topology · CORE · Modern")'s −10%.
 - **Notes:** W18 — Entry: opens the pool.
 - **Leads to:** [MA19 Higher-Dimensional Geometry](#ma19--higher-dimensional-geometry "Higher-Dimensional Geometry · STANDARD · Space"), [MA16 Operations Research](#ma16--operations-research "Operations Research · STANDARD · Space"), [MA17 Lifecycle Engineering](#ma17--lifecycle-engineering "Lifecycle Engineering · STANDARD · Space"), [MA18 Logistics Optimisation](#ma18--logistics-optimisation "Logistics Optimisation · STANDARD · Space"), [MA22 Auction Theory](#ma22--auction-theory "Auction Theory · STANDARD · Space"), [MA23 Post-Quantum Cryptography](#ma23--post-quantum-cryptography "Post-Quantum Cryptography · STANDARD · Space"), [MA20 Computational Proof](#ma20--computational-proof "Computational Proof · STANDARD · Space")

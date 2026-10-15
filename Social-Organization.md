@@ -6,7 +6,7 @@
 
 **Builds on:** [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Trade](Trade) (1) · [Mechanics](Mechanics) (1)
 
-**Leads into:** [Fire](Fire) (1) · [Foraging](Foraging) (1) · [Observation](Observation) (2) · [Construction](Construction) (2) · [Warfare](Warfare) (2) · [Mathematics](Mathematics) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (9) · [Medicine](Medicine) (3) · [Trade](Trade) (6) · [Mechanics](Mechanics) (2) · [Optics](Optics) (1) · [Electricity](Electricity) (1)
+**Leads into:** [Fire](Fire) (1) · [Foraging](Foraging) (1) · [Observation](Observation) (2) · [Construction](Construction) (2) · [Warfare](Warfare) (2) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (9) · [Medicine](Medicine) (3) · [Trade](Trade) (7) · [Mechanics](Mechanics) (2) · [Optics](Optics) (1) · [Electricity](Electricity) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -141,7 +141,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Medieval
 - **Prerequisites:** [SO04](#so04--writing "Writing · CORE · Ancient") + [TR02](Trade#tr02--currency "Currency · CORE · Ancient") (Currency)
 - **Unlocks:** **Bank** (and the Persian **Satrap's Court**), **Coffee House**; **Forbidden Palace** (world wonder); *unlocks* **Economics**-tier trade breakthroughs ([TR06](Trade#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern")). **National Treasury** (national wonder) — every debit matched by a credit: the Medici kept double-entry books (Double-Entry Bookkeeping, merged here in v3.105).
-- **Leads to:** [TR06 Joint Stock Company](Trade#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern")
+- **Leads to:** [MA06 Probability Theory](Mathematics#ma06--probability-theory "Probability Theory · STANDARD · Early Modern"), [TR05 Letter of Credit](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval"), [TR06 Joint Stock Company](Trade#tr06--joint-stock-company "Joint Stock Company · STANDARD · Early Modern")
 
 ### SO13 · Meritocratic Civil Service
 
