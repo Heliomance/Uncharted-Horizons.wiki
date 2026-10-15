@@ -20,7 +20,6 @@
 | [Aerospace Industry](Aeronautics#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") | AE14 | [Aeronautics](Aeronautics) | STANDARD | Space |
 | [Aether Telegraphy (Flow Signalling)](Quintessic-Physics#qm-e18--aether-telegraphy-flow-signalling "Aether Telegraphy (Flow Signalling) · STANDARD · Atomic") | QM-E18 | [Quintessic Physics](Quintessic-Physics) | STANDARD | Atomic |
 | [Aether Tension Engine](Energy-Systems#qm-e07--aether-tension-engine "Aether Tension Engine · RARE · Space") | QM-E07 | [Energy Systems](Energy-Systems) | RARE | Space |
-| [Aetheric Electrodynamics (Fire-Flow Dynamics)](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic") | QM-E15 | [Quintessic Physics](Quintessic-Physics) | STANDARD | Atomic |
 | [Aetheric Vacuum (Void-Cycle Tap)](Quintessic-Physics#qm-e13--aetheric-vacuum-void-cycle-tap "Aetheric Vacuum (Void-Cycle Tap) · STANDARD · Space") | QM-E13 | [Quintessic Physics](Quintessic-Physics) | STANDARD | Space |
 | [AI Advisory Council](Computing#cp17--ai-advisory-council "AI Advisory Council · STANDARD · Space") | CP17 | [Computing](Computing) | STANDARD | Space |
 | [Air Mobility](Aeronautics#ae17--air-mobility "Air Mobility · STANDARD · Space") | AE17 | [Aeronautics](Aeronautics) | STANDARD | Space |
@@ -48,7 +47,6 @@
 | [Asteroid Prospecting](Mining#mi12--asteroid-prospecting "Asteroid Prospecting · STANDARD · Space") | MI12 | [Mining](Mining) | STANDARD | Space |
 | [Atmospheric Engine](Thermodynamics#th14--atmospheric-engine "Atmospheric Engine · STANDARD · Medieval") | TH14 | [Thermodynamics](Thermodynamics) | STANDARD | Medieval |
 | [Atmospheric Heat Management](Thermodynamics#th21--atmospheric-heat-management "Atmospheric Heat Management · STANDARD · Space") | TH21 | [Thermodynamics](Thermodynamics) | STANDARD | Space |
-| [Atmospheric Science](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") | O12 | [Observation](Observation) | STANDARD | Modern |
 | [Atomic Model](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern") | NP02 | [Nuclear Physics](Nuclear-Physics) | CORE | Modern |
 | [Auction Theory](Mathematics#ma22--auction-theory "Auction Theory · STANDARD · Space") | MA22 | [Mathematics](Mathematics) | STANDARD | Space |
 | [Automated Mathematics](Mathematics#ma21--automated-mathematics "Automated Mathematics · STANDARD · Space") | MA21 | [Mathematics](Mathematics) | STANDARD | Space |
@@ -174,7 +172,7 @@
 | [Deep Cryogenics](Thermodynamics#th18--deep-cryogenics "Deep Cryogenics · STANDARD · Space") | TH18 | [Thermodynamics](Thermodynamics) | STANDARD | Space |
 | [Deep Earth Tradition](Mining#mi14--deep-earth-tradition "Deep Earth Tradition · UNIQUE · Ancient") | MI14 | [Mining](Mining) | UNIQUE | Ancient |
 | [Deep Shaft Mining](Mining#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") | MI05 | [Mining](Mining) | CORE | Ancient |
-| [Desalination](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic") | WM07 | [Water Management](Water-Management) | STANDARD | Atomic |
+| [Desalination](Water-Management#wm07--desalination "Desalination · UNCOMMON · Atomic") | WM07 | [Water Management](Water-Management) | UNCOMMON | Atomic |
 | [Dhow Monsoon Trading](Seafaring#sf16--dhow-monsoon-trading "Dhow Monsoon Trading · UNIQUE · Classical") | SF16 | [Seafaring](Seafaring) | UNIQUE | Classical |
 | [Digital Twins](Computing#cp20--digital-twins "Digital Twins · STANDARD · Space") | CP20 | [Computing](Computing) | STANDARD | Space |
 | [Direct-Current Stations](Electricity#el14--direct-current-stations "Direct-Current Stations · STANDARD · Modern") | EL14 | [Electricity](Electricity) | STANDARD | Modern |
@@ -221,7 +219,7 @@
 | [Five-Phase Theory](Chemistry#ch22--five-phase-theory "Five-Phase Theory · STANDARD · Early Modern") | CH22 | [Chemistry](Chemistry) | STANDARD | Early Modern |
 | [Flint Knapping Mastery](Stonework#s07--flint-knapping-mastery "Flint Knapping Mastery · UNCOMMON · Primitive") | S07 | [Stonework](Stonework) | UNCOMMON | Primitive |
 | [Flood Harvest Tradition](Farming#fa13--flood-harvest-tradition "Flood Harvest Tradition · UNIQUE · Ancient") | FA13 | [Farming](Farming) | UNIQUE | Ancient |
-| [Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · STANDARD · Modern") | AE10 | [Aeronautics](Aeronautics) | STANDARD | Modern |
+| [Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · UNCOMMON · Modern") | AE10 | [Aeronautics](Aeronautics) | UNCOMMON | Modern |
 | [Flying Buttress](Construction#co06--flying-buttress "Flying Buttress · STANDARD · Medieval") | CO06 | [Construction](Construction) | STANDARD | Medieval |
 | [Formal Logic](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") | PH01 | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE | Classical |
 | [Formation Fighting](Warfare#wa01--formation-fighting "Formation Fighting · CORE · Ancient") | WA01 | [Warfare](Warfare) | CORE | Ancient |
@@ -242,7 +240,6 @@
 |---|---|---|---|---|
 | [Gearing](Mechanics#mc03--gearing "Gearing · CORE · Classical") | MC03 | [Mechanics](Mechanics) | CORE | Classical |
 | [Gene Therapy](Medicine#md11--gene-therapy "Gene Therapy · STANDARD · Atomic") | MD11 | [Medicine](Medicine) | STANDARD | Atomic |
-| [General Relativity](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") | RC02 | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE | Modern |
 | [Generation Ship](Space-Engineering#se11--generation-ship "Generation Ship · STANDARD · Space") | SE11 | [Space Engineering](Space-Engineering) | STANDARD | Space |
 | [Generative Cycle Engine](Chemistry#ch23--generative-cycle-engine "Generative Cycle Engine · STANDARD · Early Modern") | CH23 | [Chemistry](Chemistry) | STANDARD | Early Modern |
 | [Genetic Engineering](Genetics#gn03--genetic-engineering "Genetic Engineering · STANDARD · Atomic") | GN03 | [Genetics](Genetics) | STANDARD | Atomic |
@@ -279,7 +276,7 @@
 | [Heat Pump Networks](Thermodynamics#th16--heat-pump-networks "Heat Pump Networks · STANDARD · Space") | TH16 | [Thermodynamics](Thermodynamics) | STANDARD | Space |
 | [Heavier-Than-Air Flight](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") | AE03 | [Aeronautics](Aeronautics) | CORE | Modern |
 | [Helicopter](Aeronautics#ae05--helicopter "Helicopter · STANDARD · Modern") | AE05 | [Aeronautics](Aeronautics) | STANDARD | Modern |
-| [Helium Extraction](Chemistry#ch28--helium-extraction "Helium Extraction · STANDARD · Modern") | CH28 | [Chemistry](Chemistry) | STANDARD | Modern |
+| [Helium Extraction](Chemistry#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern") | CH28 | [Chemistry](Chemistry) | UNCOMMON | Modern |
 | [Herbal Medicine](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") | G03 | [Foraging](Foraging) | CORE | Primitive |
 | [Herd Animal Domestication](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive") | AH02 | [Animal Husbandry](Animal-Husbandry) | CORE | Primitive |
 | [Hero's Aeolipile (Early Steam)](Mechanics#mc07--heros-aeolipile-early-steam "Hero's Aeolipile (Early Steam) · RARE · Classical") | MC07 | [Mechanics](Mechanics) | RARE | Classical |
@@ -293,7 +290,7 @@
 | [Human Genetic Enhancement](Genetics#gn06--human-genetic-enhancement "Human Genetic Enhancement · UNCOMMON · Space") | GN06 | [Genetics](Genetics) | UNCOMMON | Space |
 | [Humoral Medicine](Medicine#md17--humoral-medicine "Humoral Medicine · STANDARD · Modern") | MD17 | [Medicine](Medicine) | STANDARD | Modern |
 | [Humoral Pharmacology](Medicine#md18--humoral-pharmacology "Humoral Pharmacology · STANDARD · Modern") | MD18 | [Medicine](Medicine) | STANDARD | Modern |
-| [Hydroponics](Farming#fa10--hydroponics "Hydroponics · STANDARD · Modern") | FA10 | [Farming](Farming) | STANDARD | Modern |
+| [Hydroponics](Farming#fa10--hydroponics "Hydroponics · UNCOMMON · Modern") | FA10 | [Farming](Farming) | UNCOMMON | Modern |
 
 ## I
 
@@ -398,7 +395,7 @@
 | [Nuclear Fission Plant](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic") | ES06 | [Energy Systems](Energy-Systems) | CORE | Atomic |
 | [Nuclear Fusion](Nuclear-Physics#np04--nuclear-fusion "Nuclear Fusion · STANDARD · Atomic") | NP04 | [Nuclear Physics](Nuclear-Physics) | STANDARD | Atomic |
 | [Nuclear Submarine](Seafaring#sf14--nuclear-submarine "Nuclear Submarine · STANDARD · Atomic") | SF14 | [Seafaring](Seafaring) | STANDARD | Atomic |
-| [Nuclear Thermal Rocket](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space") | RK08 | [Rocketry](Rocketry) | STANDARD | Space |
+| [Nuclear Thermal Rocket](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space") | RK08 | [Rocketry](Rocketry) | UNCOMMON | Space |
 | [Nuclear Weapons](Nuclear-Physics#np05--nuclear-weapons "Nuclear Weapons · STANDARD · Atomic") | NP05 | [Nuclear Physics](Nuclear-Physics) | STANDARD | Atomic |
 
 ## O
@@ -479,7 +476,6 @@
 | [Qanat System](Water-Management#wm03--qanat-system "Qanat System · UNIQUE · Ancient") | WM03 | [Water Management](Water-Management) | UNIQUE | Ancient |
 | [Quantum Communication](Quantum-Physics#qp14--quantum-communication "Quantum Communication · STANDARD · Space") | QP14 | [Quantum Physics](Quantum-Physics) | STANDARD | Space |
 | [Quantum Computing](Computing#cp10--quantum-computing "Quantum Computing · STANDARD · Space") | CP10 | [Computing](Computing) | STANDARD | Space |
-| [Quantum Electrodynamics](Quantum-Physics#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") | QP03 | [Quantum Physics](Quantum-Physics) | CORE | Atomic |
 | [Quantum Entanglement Mastery](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") | QP07 | [Quantum Physics](Quantum-Physics) | CORE | Space |
 | [Quantum Field Theory](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") | QP05 | [Quantum Physics](Quantum-Physics) | CORE | Atomic |
 | [Quantum Fission Cascade](Nuclear-Physics#np-f04--quantum-fission-cascade "Quantum Fission Cascade · RARE · Space") | NP-F04 | [Nuclear Physics](Nuclear-Physics) | RARE | Space |
@@ -509,6 +505,7 @@
 | [Refrigeration](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern") | TH02 | [Thermodynamics](Thermodynamics) | STANDARD | Modern |
 | [Reindeer Herding](Animal-Husbandry#ah12--reindeer-herding "Reindeer Herding · UNIQUE · Primitive") | AH12 | [Animal Husbandry](Animal-Husbandry) | UNIQUE | Primitive |
 | [Reinforced Concrete](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | CO11 | [Construction](Construction) | STANDARD | Modern |
+| [Relativity](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") | RC01 | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE | Modern |
 | [Renaissance](Philosophy-and-the-Arts#cu07--renaissance "Renaissance · STANDARD · Early Modern") | CU07 | [Philosophy and the Arts](Philosophy-and-the-Arts) | STANDARD | Early Modern |
 | [Repeating Crossbow (Chu-Ko-Nu)](Warfare#wa17--repeating-crossbow-chu-ko-nu "Repeating Crossbow (Chu-Ko-Nu) · RARE · Medieval") | WA17 | [Warfare](Warfare) | RARE | Medieval |
 | [Resonant-State Computing](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic") | QM-E03 | [Quintessic Physics](Quintessic-Physics) | CORE | Atomic |
@@ -538,7 +535,6 @@
 | [Scholastic Theology](Philosophy-and-the-Arts#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval") | CU15 | [Philosophy and the Arts](Philosophy-and-the-Arts) | STANDARD | Medieval |
 | [Scientific Method](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") | PH04 | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE | Early Modern |
 | [Scramjet](Aeronautics#ae08--scramjet "Scramjet · UNCOMMON · Atomic") | AE08 | [Aeronautics](Aeronautics) | UNCOMMON | Atomic |
-| [Sealed Environments](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") | CO17 | [Construction](Construction) | STANDARD | Modern |
 | [Seed Saving](Foraging#g02--seed-saving "Seed Saving · CORE · Primitive") | G02 | [Foraging](Foraging) | CORE | Primitive |
 | [Selective Breeding](Farming#fa03--selective-breeding "Selective Breeding · STANDARD · Ancient") | FA03 | [Farming](Farming) | STANDARD | Ancient |
 | [Self-Healing Materials](Materials-Science#ms05--self-healing-materials "Self-Healing Materials · UNCOMMON · Atomic") | MS05 | [Materials Science](Materials-Science) | UNCOMMON | Atomic |
@@ -560,7 +556,6 @@
 | [Solar Sail](Rocketry#rk11--solar-sail "Solar Sail · UNCOMMON · Space") | RK11 | [Rocketry](Rocketry) | UNCOMMON | Space |
 | [Space Elevator](Rocketry#rk12--space-elevator "Space Elevator · UNCOMMON · Space") | RK12 | [Rocketry](Rocketry) | UNCOMMON | Space |
 | [Space Station](Rocketry#rk06--space-station "Space Station · STANDARD · Space") | RK06 | [Rocketry](Rocketry) | STANDARD | Space |
-| [Special Relativity](Relativity-and-Cosmology#rc01--special-relativity "Special Relativity · CORE · Modern") | RC01 | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE | Modern |
 | [Specialization of Labor](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") | SO05 | [Social Organization](Social-Organization) | CORE | Ancient |
 | [Spectroscopy](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") | OP08 | [Optics](Optics) | CORE | Modern |
 | [Spintronics](Electronics#en09--spintronics "Spintronics · RARE · Atomic") | EN09 | [Electronics](Electronics) | RARE | Atomic |
@@ -632,7 +627,6 @@
 |---|---|---|---|---|
 | [Unified Field Theory (Elemental)](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic") | QM-E04 | [Quintessic Physics](Quintessic-Physics) | CORE | Atomic |
 | [University](Philosophy-and-the-Arts#cu06--university "University · CORE · Medieval") | CU06 | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE | Medieval |
-| [Uranium Discovery](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern") | MI10 | [Mining](Mining) | CORE | Modern |
 
 ## V
 

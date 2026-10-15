@@ -6,7 +6,7 @@
 
 **Builds on:** [Fire](Fire) (2) · [Social Organization](Social-Organization) (1) · [Mathematics](Mathematics) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Chemistry](Chemistry) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Quantum Physics](Quantum-Physics) (1)
 
-**Leads into:** [Farming](Farming) (1) · [Construction](Construction) (1) · [Medicine](Medicine) (2) · [Chemistry](Chemistry) (2) · [Electronics](Electronics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Quantum Physics](Quantum-Physics) (2) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (1) · [Energy Systems](Energy-Systems) (1)
+**Leads into:** [Farming](Farming) (1) · [Seafaring](Seafaring) (1) · [Medicine](Medicine) (2) · [Chemistry](Chemistry) (2) · [Electronics](Electronics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Quantum Physics](Quantum-Physics) (2) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (1) · [Space Engineering](Space-Engineering) (1) · [Energy Systems](Energy-Systems) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -56,7 +56,7 @@ flowchart LR
 - **Prerequisites:** [F02](Fire#f02--kiln-construction "Kiln Construction · CORE · Primitive") (Kiln Construction) + ([F03](Fire#f03--charcoal-production "Charcoal Production · CORE · Primitive") (Charcoal Production — potash from wood ash) or Desert/coast tile in territory)
 - **Unlocks:** ⟨[+15]% Production when constructing [Lighthouse] buildings [in all cities]⟩ — glass for the lantern. Two traditions: soda glass, fluxed with natron or the ash of salt-loving plants from desert and shore (Egypt, Rome, Venice); and potash glass, fluxed with wood ash, the forest glass of inland Europe (Theophilus, c. 1120: two parts beechwood ash to one of sand washed from a river), later Bohemian crystal. The silica is everywhere: river sand, crushed quartz pebbles, sandstone (Civ V has no Sand resource).
 - **Notes:** Inland China made glass with lead and barium (Warring States).
-- **Leads to:** [FA09 Greenhouse Cultivation](Farming#fa09--greenhouse-cultivation "Greenhouse Cultivation · UNCOMMON · Early Modern"), [CO17 Sealed Environments](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern"), [OP02 Lens Grinding](#op02--lens-grinding "Lens Grinding · CORE · Medieval"), [OP09 Ibn al-Haytham's Optics](#op09--ibn-al-haythams-optics "Ibn al-Haytham's Optics · RARE · Medieval"), [EN01 Vacuum Tube](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern")
+- **Leads to:** [FA09 Greenhouse Cultivation](Farming#fa09--greenhouse-cultivation "Greenhouse Cultivation · UNCOMMON · Early Modern"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [OP02 Lens Grinding](#op02--lens-grinding "Lens Grinding · CORE · Medieval"), [OP09 Ibn al-Haytham's Optics](#op09--ibn-al-haythams-optics "Ibn al-Haytham's Optics · RARE · Medieval"), [EN01 Vacuum Tube](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic")
 
 ### OP02 · Lens Grinding
 
@@ -76,7 +76,7 @@ flowchart LR
 
 - **Tier:** CORE · **Era:** Atomic
 - **Prerequisites:** [OP02](#op02--lens-grinding "Lens Grinding · CORE · Medieval") + ([QP02](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") Quantum Mechanics, or [QM-E03](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic") Resonant-State Computing)
-- **Unlocks:** Coherent light — a *phenomenon*, dual-framed by account. *Atomic:* stimulated emission (quantum). *Elemental:* a resonant cavity forces the aether / fire-phase into a single pure mode — a "Resonant Ray" (Substance) / "Harmonic Ray" (Process), drawing on [QM-E03](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic"). Either way: ; ⟨[+10]% Strength &lt;for [Ranged] units>⟩ (laser targeting).
+- **Unlocks:** Coherent light — a *phenomenon*, dual-framed by account. *Atomic:* stimulated emission (quantum). *Elemental:* a resonant cavity forces the aether / fire-phase into a single pure mode — a "Resonant Ray" (Substance) / "Harmonic Ray" (Process), drawing on [QM-E03](Quintessic-Physics#qm-e03--resonant-state-computing "Resonant-State Computing · CORE · Atomic"). Either way: ⟨[+10]% Strength &lt;for [Ranged] units>⟩ (laser targeting).
 - **Notes:** Light forced into a single voice — whether by quantum leap or by resonance.
 - **Leads to:** [QP07 Quantum Entanglement Mastery](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space"), [RC03 Gravitational Waves Detection](Relativity-and-Cosmology#rc03--gravitational-waves-detection "Gravitational Waves Detection · STANDARD · Atomic"), [RK11 Solar Sail](Rocketry#rk11--solar-sail "Solar Sail · UNCOMMON · Space"), [MS03 Metamaterials](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic"), [ES11 Beamed Power](Energy-Systems#es11--beamed-power "Beamed Power · UNCOMMON · Space")
 
@@ -85,7 +85,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Modern
 - **Prerequisites:** [OP03](#op03--telescope "Telescope · CORE · Early Modern") + [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table)
 - **Unlocks:** ⟨[+1 Gold] from [Mine] tiles [in all cities]⟩ — ore composition read without sampling. Prerequisite for Radioactivity ([NP01](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern")) and Limiting Fineness ([QM-E14](Quintessic-Physics#qm-e14--limiting-fineness "Limiting Fineness · CORE · Modern")).
-- **Leads to:** [CH28 Helium Extraction](Chemistry#ch28--helium-extraction "Helium Extraction · STANDARD · Modern"), [NP01 Radioactivity](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern"), [QM-E14 Limiting Fineness](Quintessic-Physics#qm-e14--limiting-fineness "Limiting Fineness · CORE · Modern")
+- **Leads to:** [CH28 Helium Extraction](Chemistry#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern"), [NP01 Radioactivity](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern"), [QM-E14 Limiting Fineness](Quintessic-Physics#qm-e14--limiting-fineness "Limiting Fineness · CORE · Modern")
 
 ### OP09 · Ibn al-Haytham's Optics
 

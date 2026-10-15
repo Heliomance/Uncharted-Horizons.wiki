@@ -6,7 +6,7 @@
 
 **18 breakthroughs** — CORE 5 · STANDARD 8 · RARE 1 · UNIQUE 4 — Primitive – Atomic
 
-**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Observation](Observation) (3) · [Metallurgy](Metallurgy) (3) · [Construction](Construction) (3) · [Warfare](Warfare) (1) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Aeronautics](Aeronautics) (1)
+**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Observation](Observation) (3) · [Metallurgy](Metallurgy) (3) · [Construction](Construction) (3) · [Warfare](Warfare) (1) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Aeronautics](Aeronautics) (1)
 
 **Leads into:** [Observation](Observation) (1) · [Warfare](Warfare) (2) · [Aeronautics](Aeronautics) (1)
 
@@ -28,7 +28,7 @@
 | [SF10](#sf10--drydock) | Drydock | STANDARD | Medieval | [SF05](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch) |
 | [SF11](#sf11--ship-of-the-line) | Ship of the Line | STANDARD | Early Modern | [SF09](#sf09--caraveldeep-ocean-ship "Caravel/Deep Ocean Ship · STANDARD · Medieval") + [WA22](Warfare#wa22--cannons "Cannons · STANDARD · Medieval") (Cannons) |
 | [SF12](#sf12--ironclad) | Ironclad | STANDARD | Modern | [SF11](#sf11--ship-of-the-line "Ship of the Line · STANDARD · Early Modern") + [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") |
-| [SF13](#sf13--submarine) | Submarine | STANDARD | Modern | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
+| [SF13](#sf13--submarine) | Submarine | STANDARD | Modern | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [SF14](#sf14--nuclear-submarine) | Nuclear Submarine | STANDARD | Atomic | [SF13](#sf13--submarine "Submarine · STANDARD · Modern") + ([NP03](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") Nuclear Fission, or [QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic") Bound-Energy Release) |
 | [SF15](#sf15--ekranoplan) | Ekranoplan | RARE | Atomic | [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [AE03](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") (Flight) |
 | [SF16](#sf16--dhow-monsoon-trading) | Dhow Monsoon Trading | UNIQUE | Classical | [SF05](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") + [TR01](Trade#tr01--barter-system "Barter System · STANDARD · Primitive") + Desert/arid coastal biome |
@@ -153,7 +153,7 @@ flowchart LR
 - **Tier:** STANDARD · **Era:** Medieval
 - **Prerequisites:** [SF05](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical") + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch)
 - **Unlocks:** **Drydock**ⁿ [70/1; requires a **Harbor** in this city; ⟨[+25]% Production when constructing [Water] units [in this city]⟩; ⟨[Water] Units adjacent to this city heal [+10] HP per turn when healing⟩; ⟨Must be next to [Coast]⟩].
-- **Leads to:** [AE10 Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · STANDARD · Modern")
+- **Leads to:** [AE10 Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · UNCOMMON · Modern")
 
 ### SF11 · Ship of the Line
 
@@ -172,8 +172,8 @@ flowchart LR
 ### SF13 · Submarine
 
 - **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
-- **Unlocks:** **Submarine** (unit — base-game `Invisible to others`).
+- **Prerequisites:** [SF12](#sf12--ironclad "Ironclad · STANDARD · Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking) + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing)
+- **Unlocks:** **Submarine** (unit — its base-game type is `Invisible to non-adjacent units`); ⟨[+25]% Production when constructing [Submarine] units [in all cities]⟩ — the sealed hull (from Sealed Environments, cut in v3.124).
 - **Leads to:** [SF14 Nuclear Submarine](#sf14--nuclear-submarine "Nuclear Submarine · STANDARD · Atomic")
 
 ### SF14 · Nuclear Submarine

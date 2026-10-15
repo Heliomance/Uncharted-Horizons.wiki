@@ -2,7 +2,7 @@
 
 ## CORE
 
-142 breakthroughs.
+139 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -95,7 +95,6 @@
 | [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") | Telescope | [Optics](Optics) | Early Modern |
 | [EL02](Electricity#el02--voltaic-pile-battery "Voltaic Pile (Battery) · CORE · Early Modern") | Voltaic Pile (Battery) | [Electricity](Electricity) | Early Modern |
 | [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") | Electromagnetism | [Electricity](Electricity) | Early Modern |
-| [MI10](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern") | Uranium Discovery | [Mining](Mining) | Modern |
 | [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") | Bessemer Process | [Metallurgy](Metallurgy) | Modern |
 | [ME13](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern") | Aluminium Extraction | [Metallurgy](Metallurgy) | Modern |
 | [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") | Topology | [Mathematics](Mathematics) | Modern |
@@ -117,8 +116,7 @@
 | [QM-E14](Quintessic-Physics#qm-e14--limiting-fineness "Limiting Fineness · CORE · Modern") | Limiting Fineness | [Quintessic Physics](Quintessic-Physics) | Modern |
 | [QM-E16](Quintessic-Physics#qm-e16--boundary-survey "Boundary Survey · CORE · Modern") | Boundary Survey | [Quintessic Physics](Quintessic-Physics) | Modern |
 | [QP01](Quantum-Physics#qp01--wave-particle-duality "Wave-Particle Duality · CORE · Modern") | Wave-Particle Duality | [Quantum Physics](Quantum-Physics) | Modern |
-| [RC01](Relativity-and-Cosmology#rc01--special-relativity "Special Relativity · CORE · Modern") | Special Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | Modern |
-| [RC02](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") | General Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | Modern |
+| [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") | Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | Modern |
 | [RK02](Rocketry#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") | Liquid Fuel Rocket | [Rocketry](Rocketry) | Modern |
 | [AE03](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") | Heavier-Than-Air Flight | [Aeronautics](Aeronautics) | Modern |
 | [MI11](Mining#mi11--rare-earth-extraction "Rare Earth Extraction · CORE · Atomic") | Rare Earth Extraction | [Mining](Mining) | Atomic |
@@ -136,7 +134,6 @@
 | [QM-E04](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic") | Unified Field Theory (Elemental) | [Quintessic Physics](Quintessic-Physics) | Atomic |
 | [QM-E08](Quintessic-Physics#qm-e08--boundary-furnace--cycle-limit-observatory "Boundary Furnace / Cycle-Limit Observatory · CORE · Atomic") | Boundary Furnace / Cycle-Limit Observatory | [Quintessic Physics](Quintessic-Physics) | Atomic |
 | [QP02](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") | Quantum Mechanics Formalism | [Quantum Physics](Quantum-Physics) | Atomic |
-| [QP03](Quantum-Physics#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") | Quantum Electrodynamics | [Quantum Physics](Quantum-Physics) | Atomic |
 | [QP04](Quantum-Physics#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") | Particle Accelerator | [Quantum Physics](Quantum-Physics) | Atomic |
 | [QP05](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") | Quantum Field Theory | [Quantum Physics](Quantum-Physics) | Atomic |
 | [RK03](Rocketry#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") | Multi-Stage Rocket | [Rocketry](Rocketry) | Atomic |
@@ -151,7 +148,7 @@
 
 ## STANDARD
 
-253 breakthroughs.
+245 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -230,10 +227,7 @@
 | [OP10](Optics#op10--semaphore "Semaphore · STANDARD · Early Modern") | Semaphore | [Optics](Optics) | Early Modern |
 | [EL04](Electricity#el04--telegraph "Telegraph · STANDARD · Early Modern") | Telegraph | [Electricity](Electricity) | Early Modern |
 | [AE01](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern") | Hot Air Balloon | [Aeronautics](Aeronautics) | Early Modern |
-| [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") | Atmospheric Science | [Observation](Observation) | Modern |
-| [FA10](Farming#fa10--hydroponics "Hydroponics · STANDARD · Modern") | Hydroponics | [Farming](Farming) | Modern |
 | [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | Reinforced Concrete | [Construction](Construction) | Modern |
-| [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") | Sealed Environments | [Construction](Construction) | Modern |
 | [CO26](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | Ring Fortress | [Construction](Construction) | Modern |
 | [SF12](Seafaring#sf12--ironclad "Ironclad · STANDARD · Modern") | Ironclad | [Seafaring](Seafaring) | Modern |
 | [SF13](Seafaring#sf13--submarine "Submarine · STANDARD · Modern") | Submarine | [Seafaring](Seafaring) | Modern |
@@ -256,7 +250,6 @@
 | [CH21](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern") | Philosopher's Stone | [Chemistry](Chemistry) | Modern |
 | [CH24](Chemistry#ch24--phase-destruction-warfare "Phase-Destruction Warfare · STANDARD · Modern") | Phase-Destruction Warfare | [Chemistry](Chemistry) | Modern |
 | [CH27](Chemistry#ch27--formless-reserve "Formless Reserve · STANDARD · Modern") | Formless Reserve | [Chemistry](Chemistry) | Modern |
-| [CH28](Chemistry#ch28--helium-extraction "Helium Extraction · STANDARD · Modern") | Helium Extraction | [Chemistry](Chemistry) | Modern |
 | [EL09](Electricity#el09--wireless-transmission "Wireless Transmission · STANDARD · Modern") | Wireless Transmission | [Electricity](Electricity) | Modern |
 | [EL14](Electricity#el14--direct-current-stations "Direct-Current Stations · STANDARD · Modern") | Direct-Current Stations | [Electricity](Electricity) | Modern |
 | [EN04](Electronics#en04--radar "Radar · STANDARD · Modern") | Radar | [Electronics](Electronics) | Modern |
@@ -269,7 +262,6 @@
 | [AE02](Aeronautics#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern") | Dirigible/Airship | [Aeronautics](Aeronautics) | Modern |
 | [AE04](Aeronautics#ae04--jet-engine "Jet Engine · STANDARD · Modern") | Jet Engine | [Aeronautics](Aeronautics) | Modern |
 | [AE05](Aeronautics#ae05--helicopter "Helicopter · STANDARD · Modern") | Helicopter | [Aeronautics](Aeronautics) | Modern |
-| [AE10](Aeronautics#ae10--flying-boat "Flying Boat · STANDARD · Modern") | Flying Boat | [Aeronautics](Aeronautics) | Modern |
 | [AE13](Aeronautics#ae13--rigid-airship "Rigid Airship · STANDARD · Modern") | Rigid Airship | [Aeronautics](Aeronautics) | Modern |
 | [ES03](Energy-Systems#es03--coal-power-plant "Coal Power Plant · STANDARD · Modern") | Coal Power Plant | [Energy Systems](Energy-Systems) | Modern |
 | [ES03-W](Energy-Systems#es03-w--biomass-power-plant "Biomass Power Plant · STANDARD · Modern") | Biomass Power Plant | [Energy Systems](Energy-Systems) | Modern |
@@ -280,7 +272,6 @@
 | [MD06](Medicine#md06--antibiotics "Antibiotics · STANDARD · Atomic") | Antibiotics | [Medicine](Medicine) | Atomic |
 | [MD11](Medicine#md11--gene-therapy "Gene Therapy · STANDARD · Atomic") | Gene Therapy | [Medicine](Medicine) | Atomic |
 | [MD-V01](Medicine#md-v01--vital-essence-medicine "Vital Essence Medicine · STANDARD · Atomic") | Vital Essence Medicine | [Medicine](Medicine) | Atomic |
-| [WM07](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic") | Desalination | [Water Management](Water-Management) | Atomic |
 | [MC12](Mechanics#mc12--robotics "Robotics · STANDARD · Atomic") | Robotics | [Mechanics](Mechanics) | Atomic |
 | [EL11](Electricity#el11--superconductivity "Superconductivity · STANDARD · Atomic") | Superconductivity | [Electricity](Electricity) | Atomic |
 | [EN06](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic") | Semiconductor Mastery | [Electronics](Electronics) | Atomic |
@@ -296,7 +287,6 @@
 | [NP-F01](Nuclear-Physics#np-f01--advanced-fuel-cycles "Advanced Fuel Cycles · STANDARD · Atomic") | Advanced Fuel Cycles | [Nuclear Physics](Nuclear-Physics) | Atomic |
 | [NP-F02](Nuclear-Physics#np-f02--micro-fission-reactors "Micro-Fission Reactors · STANDARD · Atomic") | Micro-Fission Reactors | [Nuclear Physics](Nuclear-Physics) | Atomic |
 | [QM-E10](Quintessic-Physics#qm-e10--temperament-medicine "Temperament Medicine · STANDARD · Atomic") | Temperament Medicine | [Quintessic Physics](Quintessic-Physics) | Atomic |
-| [QM-E15](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic") | Aetheric Electrodynamics (Fire-Flow Dynamics) | [Quintessic Physics](Quintessic-Physics) | Atomic |
 | [QM-E17](Quintessic-Physics#qm-e17--complete-catalogue-complete-phase-codex "Complete Catalogue (Complete Phase Codex) · STANDARD · Atomic") | Complete Catalogue (Complete Phase Codex) | [Quintessic Physics](Quintessic-Physics) | Atomic |
 | [QM-E18](Quintessic-Physics#qm-e18--aether-telegraphy-flow-signalling "Aether Telegraphy (Flow Signalling) · STANDARD · Atomic") | Aether Telegraphy (Flow Signalling) | [Quintessic Physics](Quintessic-Physics) | Atomic |
 | [QM-E20](Quintessic-Physics#qm-e20--quintessic-warhead "Quintessic Warhead · STANDARD · Atomic") | Quintessic Warhead | [Quintessic Physics](Quintessic-Physics) | Atomic |
@@ -369,7 +359,6 @@
 | [RC11](Relativity-and-Cosmology#rc11--gravitational-leakage-survey "Gravitational Leakage Survey · STANDARD · Space") | Gravitational Leakage Survey | [Relativity & Cosmology](Relativity-and-Cosmology) | Space |
 | [RK06](Rocketry#rk06--space-station "Space Station · STANDARD · Space") | Space Station | [Rocketry](Rocketry) | Space |
 | [RK07](Rocketry#rk07--reusable-launch-vehicle "Reusable Launch Vehicle · STANDARD · Space") | Reusable Launch Vehicle | [Rocketry](Rocketry) | Space |
-| [RK08](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space") | Nuclear Thermal Rocket | [Rocketry](Rocketry) | Space |
 | [RK09](Rocketry#rk09--ion-drive "Ion Drive · STANDARD · Space") | Ion Drive | [Rocketry](Rocketry) | Space |
 | [RK10](Rocketry#rk10--fusion-drive "Fusion Drive · STANDARD · Space") | Fusion Drive | [Rocketry](Rocketry) | Space |
 | [RK17](Rocketry#rk17--reconnaissance-satellites "Reconnaissance Satellites · STANDARD · Space") | Reconnaissance Satellites | [Rocketry](Rocketry) | Space |
@@ -411,7 +400,7 @@
 
 ## UNCOMMON
 
-56 breakthroughs.
+61 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -436,12 +425,15 @@
 | [CO09](Construction#co09--suspension-bridge "Suspension Bridge · UNCOMMON · Medieval") | Suspension Bridge | [Construction](Construction) | Medieval |
 | [WM12](Water-Management#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval") | Tidal Mill | [Water Management](Water-Management) | Medieval |
 | [FA09](Farming#fa09--greenhouse-cultivation "Greenhouse Cultivation · UNCOMMON · Early Modern") | Greenhouse Cultivation | [Farming](Farming) | Early Modern |
+| [FA10](Farming#fa10--hydroponics "Hydroponics · UNCOMMON · Modern") | Hydroponics | [Farming](Farming) | Modern |
 | [PH09](Philosophy-and-the-Arts#ph09--existentialism "Existentialism · UNCOMMON · Modern") | Existentialism | [Philosophy and the Arts](Philosophy-and-the-Arts) | Modern |
 | [MD08](Medicine#md08--prosthetics "Prosthetics · UNCOMMON · Modern") | Prosthetics | [Medicine](Medicine) | Modern |
 | [TR10](Trade#tr10--futures-market "Futures Market · UNCOMMON · Modern") | Futures Market | [Trade](Trade) | Modern |
 | [TR16](Trade#tr16--phase-exchange "Phase Exchange · UNCOMMON · Modern") | Phase Exchange | [Trade](Trade) | Modern |
 | [CH14](Chemistry#ch14--photochemistry "Photochemistry · UNCOMMON · Modern") | Photochemistry | [Chemistry](Chemistry) | Modern |
+| [CH28](Chemistry#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern") | Helium Extraction | [Chemistry](Chemistry) | Modern |
 | [EL10](Electricity#el10--piezoelectricity "Piezoelectricity · UNCOMMON · Modern") | Piezoelectricity | [Electricity](Electricity) | Modern |
+| [AE10](Aeronautics#ae10--flying-boat "Flying Boat · UNCOMMON · Modern") | Flying Boat | [Aeronautics](Aeronautics) | Modern |
 | [ES09](Energy-Systems#es09--geothermal-power "Geothermal Power · UNCOMMON · Modern") | Geothermal Power | [Energy Systems](Energy-Systems) | Modern |
 | [ES16](Energy-Systems#es16--caloric-engine-plant "Caloric Engine Plant · UNCOMMON · Modern") | Caloric Engine Plant | [Energy Systems](Energy-Systems) | Modern |
 | [ME14](Metallurgy#me14--titanium-working "Titanium Working · UNCOMMON · Atomic") | Titanium Working | [Metallurgy](Metallurgy) | Atomic |
@@ -450,6 +442,7 @@
 | [MA14](Mathematics#ma14--chaos-theory "Chaos Theory · UNCOMMON · Atomic") | Chaos Theory | [Mathematics](Mathematics) | Atomic |
 | [PH11](Philosophy-and-the-Arts#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic") | Systems Thinking | [Philosophy and the Arts](Philosophy-and-the-Arts) | Atomic |
 | [MD19](Medicine#md19--temperament-engineering "Temperament Engineering · UNCOMMON · Atomic") | Temperament Engineering | [Medicine](Medicine) | Atomic |
+| [WM07](Water-Management#wm07--desalination "Desalination · UNCOMMON · Atomic") | Desalination | [Water Management](Water-Management) | Atomic |
 | [EN07](Electronics#en07--mems "MEMS · UNCOMMON · Atomic") | MEMS | [Electronics](Electronics) | Atomic |
 | [NP07](Nuclear-Physics#np07--breeder-reactor "Breeder Reactor · UNCOMMON · Atomic") | Breeder Reactor | [Nuclear Physics](Nuclear-Physics) | Atomic |
 | [QM-E26](Quintessic-Physics#qm-e26--dissonance-weaponry "Dissonance Weaponry · UNCOMMON · Atomic") | Dissonance Weaponry | [Quintessic Physics](Quintessic-Physics) | Atomic |
@@ -463,6 +456,7 @@
 | [FA11](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space") | Vertical Farming | [Farming](Farming) | Space |
 | [MD13](Medicine#md13--cryogenic-preservation "Cryogenic Preservation · UNCOMMON · Space") | Cryogenic Preservation | [Medicine](Medicine) | Space |
 | [CP09](Computing#cp09--artificial-general-intelligence "Artificial General Intelligence · UNCOMMON · Space") | Artificial General Intelligence | [Computing](Computing) | Space |
+| [RK08](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space") | Nuclear Thermal Rocket | [Rocketry](Rocketry) | Space |
 | [RK11](Rocketry#rk11--solar-sail "Solar Sail · UNCOMMON · Space") | Solar Sail | [Rocketry](Rocketry) | Space |
 | [RK12](Rocketry#rk12--space-elevator "Space Elevator · UNCOMMON · Space") | Space Elevator | [Rocketry](Rocketry) | Space |
 | [RK15](Rocketry#rk15--mass-driver "Mass Driver · UNCOMMON · Space") | Mass Driver | [Rocketry](Rocketry) | Space |

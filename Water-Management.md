@@ -2,7 +2,7 @@
 
 **Available from:** [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") (Irrigation)
 
-**11 breakthroughs** — CORE 3 · STANDARD 3 · UNCOMMON 1 · UNIQUE 4 — Ancient – Atomic
+**11 breakthroughs** — CORE 3 · STANDARD 2 · UNCOMMON 2 · UNIQUE 4 — Ancient – Atomic
 
 **Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (1) · [Farming](Farming) (3) · [Construction](Construction) (4) · [Trade](Trade) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1)
 
@@ -19,7 +19,7 @@
 | [WM03](#wm03--qanat-system) | Qanat System | UNIQUE | Ancient | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") + Desert/arid biome |
 | [WM05](#wm05--water-mill) | Water Mill | CORE | Classical | [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
 | [WM06](#wm06--dam-construction) | Dam Construction | STANDARD | Modern | [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") (Aqueduct — flood control) + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator) |
-| [WM07](#wm07--desalination) | Desalination | STANDARD | Atomic | [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") |
+| [WM07](#wm07--desalination) | Desalination | UNCOMMON | Atomic | [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") |
 | [WM08](#wm08--stepwell-architecture) | Stepwell Architecture | UNIQUE | Ancient | [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") + Arid/semi-arid biome |
 | [WM09](#wm09--rice-paddy-mastery) | Rice Paddy Mastery | UNIQUE | Ancient | [FA01](Farming#fa01--irrigation "Irrigation · CORE · Primitive") + [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + River biome + Tropical or Temperate biome |
 | [WM10](#wm10--ice-architecture) | Ice Architecture | UNIQUE | Ancient | [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient") + Tundra/Arctic biome |
@@ -33,7 +33,7 @@ flowchart LR
   n_WM01["WM01 Canal Building"]:::CORE
   n_WM02["WM02 Aqueduct"]:::CORE
   n_WM06["WM06 Dam Construction"]:::STANDARD
-  n_WM07["WM07 Desalination"]:::STANDARD
+  n_WM07["WM07 Desalination"]:::UNCOMMON
   n_WM08["WM08 Stepwell Architecture"]:::UNIQUE
   n_WM10["WM10 Ice Architecture"]:::UNIQUE
   n_WM05["WM05 Water Mill"]:::CORE
@@ -73,7 +73,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Ancient
 - **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [CO03](Construction#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch)
 - **Unlocks:** **Aqueduct**; **Hanging Gardens** (world wonder). **Remove Marsh** (improvement; and the Dutch **Polder** is gated here); draining is one use of a bog — Turbary ([F16](Fire#f16--turbary "Turbary · STANDARD · Ancient")) offers the other, cutting it for peat; ⟨[+1 Food] from [Flood plains] tiles [in all cities]⟩ — the river kept in its bed (Flood Control, merged here in v3.102: the two shared their prerequisites, and Roman hydraulic engineering did both).
-- **Leads to:** [MD16 Miasma Engineering](Medicine#md16--miasma-engineering "Miasma Engineering · STANDARD · Modern"), [WM06 Dam Construction](#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [WM07 Desalination](#wm07--desalination "Desalination · STANDARD · Atomic"), [WM08 Stepwell Architecture](#wm08--stepwell-architecture "Stepwell Architecture · UNIQUE · Ancient"), [WM10 Ice Architecture](#wm10--ice-architecture "Ice Architecture · UNIQUE · Ancient")
+- **Leads to:** [MD16 Miasma Engineering](Medicine#md16--miasma-engineering "Miasma Engineering · STANDARD · Modern"), [WM06 Dam Construction](#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [WM07 Desalination](#wm07--desalination "Desalination · UNCOMMON · Atomic"), [WM08 Stepwell Architecture](#wm08--stepwell-architecture "Stepwell Architecture · UNIQUE · Ancient"), [WM10 Ice Architecture](#wm10--ice-architecture "Ice Architecture · UNIQUE · Ancient")
 
 ### WM03 · Qanat System
 
@@ -98,7 +98,7 @@ flowchart LR
 
 ### WM07 · Desalination
 
-- **Tier:** STANDARD · **Era:** Atomic
+- **Tier:** UNCOMMON · **Era:** Atomic
 - **Prerequisites:** [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [WM02](#wm02--aqueduct "Aqueduct · CORE · Ancient")
 - **Unlocks:** **Desalination Plant**ⁿ [125/1; ⟨[+1 Food] from [Desert] tiles [in this city]⟩; ⟨Must be next to [Coast]⟩] — the desert coast becomes a garden.
 

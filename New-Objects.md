@@ -42,7 +42,7 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Cycle Forge | [CH23 Generative Cycle Engine](Chemistry#ch23--generative-cycle-engine "Generative Cycle Engine · STANDARD · Early Modern") | [Chemistry](Chemistry) | STANDARD | Early Modern |
 | Database Centre | [CP04 Internet](Computing#cp04--internet "Internet · CORE · Atomic") | [Computing](Computing) | CORE | Atomic |
 | Deep Matter Lab | [QM-E01 Fundamental Matter Theory](Quintessic-Physics#qm-e01--fundamental-matter-theory "Fundamental Matter Theory · CORE · Modern") | [Quintessic Physics](Quintessic-Physics) | CORE | Modern |
-| Desalination Plant | [WM07 Desalination](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic") | [Water Management](Water-Management) | STANDARD | Atomic |
+| Desalination Plant | [WM07 Desalination](Water-Management#wm07--desalination "Desalination · UNCOMMON · Atomic") | [Water Management](Water-Management) | UNCOMMON | Atomic |
 | Distillery | [CH04 Distillation](Chemistry#ch04--distillation "Distillation · CORE · Medieval") | [Chemistry](Chemistry) | CORE | Medieval |
 | Distillery Fuel Depot | [MC09 Internal Combustion Engine](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern") | [Mechanics](Mechanics) | CORE | Modern |
 | Drug Design Lab | [GN09 Massively Parallel Bio-Processing](Genetics#gn09--massively-parallel-bio-processing "Massively Parallel Bio-Processing · STANDARD · Atomic") | [Genetics](Genetics) | STANDARD | Atomic |
@@ -73,7 +73,7 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Heat Exchange | [TH11 Caloric Storage](Thermodynamics#th11--caloric-storage "Caloric Storage · STANDARD · Modern") | [Thermodynamics](Thermodynamics) | STANDARD | Modern |
 | Herbalist | [G03 Herbal Medicine](Foraging#g03--herbal-medicine "Herbal Medicine · CORE · Primitive") | [Foraging](Foraging) | CORE | Primitive |
 | Herder Camp | [AH12 Reindeer Herding](Animal-Husbandry#ah12--reindeer-herding "Reindeer Herding · UNIQUE · Primitive") | [Animal Husbandry](Animal-Husbandry) | UNIQUE | Primitive |
-| Hydroponics Lab | [FA10 Hydroponics](Farming#fa10--hydroponics "Hydroponics · STANDARD · Modern") | [Farming](Farming) | STANDARD | Modern |
+| Hydroponics Lab | [FA10 Hydroponics](Farming#fa10--hydroponics "Hydroponics · UNCOMMON · Modern") | [Farming](Farming) | UNCOMMON | Modern |
 | Jeweler | [S08 Jade/Gemstone Working](Stonework#s08--jadegemstone-working "Jade/Gemstone Working · UNCOMMON · Ancient") | [Stonework](Stonework) | UNCOMMON | Ancient |
 | Llama Pen | [AH10 Llama/Alpaca Domestication](Animal-Husbandry#ah10--llamaalpaca-domestication "Llama/Alpaca Domestication · UNIQUE · Primitive") | [Animal Husbandry](Animal-Husbandry) | UNIQUE | Primitive |
 | Long Count Observatory | [MA12 Mayan Vigesimal Mathematics](Mathematics#ma12--mayan-vigesimal-mathematics "Mayan Vigesimal Mathematics · UNIQUE · Ancient") | [Mathematics](Mathematics) | UNIQUE | Ancient |
@@ -250,7 +250,7 @@ Every new object the design declares (marked ⁿ in the Unlocks text: 299 in all
 | Elephant Cavalry | [AH06 Elephant Domestication](Animal-Husbandry#ah06--elephant-domestication "Elephant Domestication · UNCOMMON · Ancient") | [Animal Husbandry](Animal-Husbandry) | UNCOMMON | Ancient |
 | Field Repair Unit | [MS11 Field Repair Systems](Materials-Science#ms11--field-repair-systems "Field Repair Systems · STANDARD · Space") | [Materials Science](Materials-Science) | STANDARD | Space |
 | Fire Ship | [F06 Greek Fire](Fire#f06--greek-fire "Greek Fire · UNCOMMON · Classical") | [Fire](Fire) | UNCOMMON | Classical |
-| Flying Boat | [AE10 Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · STANDARD · Modern") | [Aeronautics](Aeronautics) | STANDARD | Modern |
+| Flying Boat | [AE10 Flying Boat](Aeronautics#ae10--flying-boat "Flying Boat · UNCOMMON · Modern") | [Aeronautics](Aeronautics) | UNCOMMON | Modern |
 | Horse Archer | [AH13 Steppe Rider Tradition](Animal-Husbandry#ah13--steppe-rider-tradition "Steppe Rider Tradition · UNIQUE · Ancient") | [Animal Husbandry](Animal-Husbandry) | UNIQUE | Ancient |
 | Huscarl | [WA25 Berserker Tradition](Warfare#wa25--berserker-tradition "Berserker Tradition · UNIQUE · Medieval") | [Warfare](Warfare) | UNIQUE | Medieval |
 | Longship | [SF07 Viking Longship](Seafaring#sf07--viking-longship "Viking Longship · UNIQUE · Medieval") | [Seafaring](Seafaring) | UNIQUE | Medieval |

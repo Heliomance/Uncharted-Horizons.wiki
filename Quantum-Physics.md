@@ -2,7 +2,7 @@
 
 **Available from:** [NP02](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern") + [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") (Corpuscular/atomic worlds only — see [Quintessic Physics](Quintessic-Physics) for the elemental equivalent)
 
-**15 breakthroughs** — CORE 7 · STANDARD 7 · RARE 1 — Modern – Space
+**14 breakthroughs** — CORE 6 · STANDARD 7 · RARE 1 — Modern – Space
 
 **Builds on:** [Mathematics](Mathematics) (6) · [Mechanics](Mechanics) (1) · [Optics](Optics) (2) · [Electricity](Electricity) (3) · [Nuclear Physics](Nuclear-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (1)
 
@@ -16,12 +16,11 @@
 |---|---|---|---|---|
 | [QP01](#qp01--wave-particle-duality) | Wave-Particle Duality | CORE | Modern | [NP02](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern") + [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") (Telescope) |
 | [QP02](#qp02--quantum-mechanics-formalism) | Quantum Mechanics Formalism | CORE | Atomic | [QP01](#qp01--wave-particle-duality "Wave-Particle Duality · CORE · Modern") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology — set theory) |
-| [QP03](#qp03--quantum-electrodynamics) | Quantum Electrodynamics | CORE | Atomic | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") |
 | [QP04](#qp04--particle-accelerator) | Particle Accelerator | CORE | Atomic | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") + [EL07](Electricity#el07--power-grid "Power Grid · CORE · Modern") (Power Grid) |
-| [QP05](#qp05--quantum-field-theory) | Quantum Field Theory | CORE | Atomic | [QP03](#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology) |
+| [QP05](#qp05--quantum-field-theory) | Quantum Field Theory | CORE | Atomic | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology) |
 | [QP06](#qp06--standard-model-completion) | Standard Model Completion | STANDARD | Atomic | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") |
 | [QP07](#qp07--quantum-entanglement-mastery) | Quantum Entanglement Mastery | CORE | Space | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [OP07](Optics#op07--laser "Laser · CORE · Atomic") (Laser) |
-| [QP08](#qp08--quantum-gravity-theory) | Quantum Gravity Theory | CORE | Space | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC02](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") (General Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator) |
+| [QP08](#qp08--quantum-gravity-theory) | Quantum Gravity Theory | CORE | Space | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") (Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator) |
 | [QP09](#qp09--string-theory-validation) | String Theory Validation | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") |
 | [QP10](#qp10--loop-quantum-gravity) | Loop Quantum Gravity | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") |
 | [QP11](#qp11--exotic-matter-synthesis) | Exotic Matter Synthesis | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [QP12](#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space") (Casimir Effect Amplification) + [MS02](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic") (Nanotechnology) |
@@ -36,23 +35,21 @@
 flowchart LR
   n_QP01["QP01 Wave-Particle Duality"]:::CORE
   n_QP02["QP02 Quantum Mechanics Formalism"]:::CORE
-  n_QP03["QP03 Quantum Electrodynamics"]:::CORE
-  n_QP05["QP05 Quantum Field Theory"]:::CORE
+  n_QP04["QP04 Particle Accelerator"]:::CORE
   n_QP06["QP06 Standard Model Completion"]:::STANDARD
   n_QP15["QP15 Beyond the Standard Model"]:::STANDARD
   n_QP08["QP08 Quantum Gravity Theory"]:::CORE
   n_QP09["QP09 String Theory Validation"]:::STANDARD
   n_QP10["QP10 Loop Quantum Gravity"]:::STANDARD
   n_QP11["QP11 Exotic Matter Synthesis"]:::STANDARD
+  n_QP05["QP05 Quantum Field Theory"]:::CORE
   n_QP12["QP12 Casimir Effect Amplification"]:::STANDARD
-  n_QP04["QP04 Particle Accelerator"]:::CORE
   n_QP07["QP07 Quantum Entanglement Mastery"]:::CORE
   n_QP13["QP13 Hidden Variable Discovery"]:::RARE
   n_QP14["QP14 Quantum Communication"]:::STANDARD
   n_QP01 --> n_QP02
-  n_QP02 --> n_QP03
   n_QP02 --> n_QP04
-  n_QP03 --> n_QP05
+  n_QP02 --> n_QP05
   n_QP05 --> n_QP06
   n_QP04 --> n_QP06
   n_QP02 --> n_QP07
@@ -76,7 +73,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 13 of these 15 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 12 of these 14 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -92,14 +89,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Atomic
 - **Prerequisites:** [QP01](#qp01--wave-particle-duality "Wave-Particle Duality · CORE · Modern") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology — set theory)
 - **Unlocks:** ⟨Triggers a [Quantum Strangeness] event⟩ on discovery (the Science Advisor reports what the new mechanics implies); ⟨[Great Engineer] is earned [+10]% faster⟩ — engineering the very small. Semiconductor and laser theory: prerequisite for the Transistor ([EN02](Electronics#en02--transistor "Transistor · CORE · Atomic")) and the Laser ([OP07](Optics#op07--laser "Laser · CORE · Atomic")).
-- **Leads to:** [OP07 Laser](Optics#op07--laser "Laser · CORE · Atomic"), [EN09 Spintronics](Electronics#en09--spintronics "Spintronics · RARE · Atomic"), [NP-F04 Quantum Fission Cascade](Nuclear-Physics#np-f04--quantum-fission-cascade "Quantum Fission Cascade · RARE · Space"), [QP03 Quantum Electrodynamics](#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic"), [QP04 Particle Accelerator](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic"), [QP07 Quantum Entanglement Mastery](#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space"), [QP13 Hidden Variable Discovery](#qp13--hidden-variable-discovery "Hidden Variable Discovery · RARE · Space"), [MS02 Nanotechnology / Fine Structuring](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic"), [GN10 Bio-Quantum Coherence](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space"), [ES07 Solar Panel](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic")
-
-### QP03 · Quantum Electrodynamics
-
-- **Tier:** CORE · **Era:** Atomic
-- **Prerequisites:** [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern")
-- **Unlocks:** +10% Insight to [Electronics](Electronics). Mirrored by Aetheric Electrodynamics ([QM-E15](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic")).
-- **Leads to:** [QP05 Quantum Field Theory](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic"), [RK09 Ion Drive](Rocketry#rk09--ion-drive "Ion Drive · STANDARD · Space"), [MS03 Metamaterials](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic")
+- **Leads to:** [OP07 Laser](Optics#op07--laser "Laser · CORE · Atomic"), [EN09 Spintronics](Electronics#en09--spintronics "Spintronics · RARE · Atomic"), [NP-F04 Quantum Fission Cascade](Nuclear-Physics#np-f04--quantum-fission-cascade "Quantum Fission Cascade · RARE · Space"), [QP04 Particle Accelerator](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic"), [QP05 Quantum Field Theory](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic"), [QP07 Quantum Entanglement Mastery](#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space"), [QP13 Hidden Variable Discovery](#qp13--hidden-variable-discovery "Hidden Variable Discovery · RARE · Space"), [MS02 Nanotechnology / Fine Structuring](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic"), [GN10 Bio-Quantum Coherence](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space"), [ES07 Solar Panel](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic")
 
 ### QP04 · Particle Accelerator
 
@@ -111,9 +101,9 @@ flowchart LR
 ### QP05 · Quantum Field Theory
 
 - **Tier:** CORE · **Era:** Atomic
-- **Prerequisites:** [QP03](#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology)
-- **Unlocks:** Read as [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); prerequisite for the FTL paths.
-- **Leads to:** [QP06 Standard Model Completion](#qp06--standard-model-completion "Standard Model Completion · STANDARD · Atomic"), [QP08 Quantum Gravity Theory](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space"), [QP12 Casimir Effect Amplification](#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space"), [RC04 Black Hole Thermodynamics](Relativity-and-Cosmology#rc04--black-hole-thermodynamics "Black Hole Thermodynamics · STANDARD · Atomic")
+- **Prerequisites:** [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology)
+- **Unlocks:** Read as [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); +10% Insight to [Electronics](Electronics); prerequisite for the FTL paths, the Ion Drive ([RK09](Rocketry#rk09--ion-drive "Ion Drive · STANDARD · Space")) and Metamaterials ([MS03](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic")). Quantum Electrodynamics, the first quantum field theory, merged here in v3.124. Mirrored by Unified Field Theory ([QM-E04](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic")).
+- **Leads to:** [QP06 Standard Model Completion](#qp06--standard-model-completion "Standard Model Completion · STANDARD · Atomic"), [QP08 Quantum Gravity Theory](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space"), [QP12 Casimir Effect Amplification](#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space"), [RC04 Black Hole Thermodynamics](Relativity-and-Cosmology#rc04--black-hole-thermodynamics "Black Hole Thermodynamics · STANDARD · Atomic"), [RK09 Ion Drive](Rocketry#rk09--ion-drive "Ion Drive · STANDARD · Space"), [MS03 Metamaterials](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic")
 
 ### QP06 · Standard Model Completion
 
@@ -132,7 +122,7 @@ flowchart LR
 ### QP08 · Quantum Gravity Theory
 
 - **Tier:** CORE · **Era:** Space
-- **Prerequisites:** [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC02](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") (General Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator)
+- **Prerequisites:** [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") (Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator)
 - **Unlocks:** ⟨Reveal up to [all] [Strategic resource] within a [20] tile radius⟩ (a Triggerable on discovery — gravitational mapping); read as [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); the critical node for Warp, Wormhole and Hyperspace FTL.
 - **Leads to:** [QP09 String Theory Validation](#qp09--string-theory-validation "String Theory Validation · STANDARD · Space"), [QP10 Loop Quantum Gravity](#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space"), [QP11 Exotic Matter Synthesis](#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space"), [QP15 Beyond the Standard Model](#qp15--beyond-the-standard-model "Beyond the Standard Model · STANDARD · Space"), [RC05 Dark Matter Identification](Relativity-and-Cosmology#rc05--dark-matter-identification "Dark Matter Identification · STANDARD · Space"), [RC06 Dark Energy Understanding](Relativity-and-Cosmology#rc06--dark-energy-understanding "Dark Energy Understanding · STANDARD · Space"), [RC07 Closed Timelike Curves](Relativity-and-Cosmology#rc07--closed-timelike-curves "Closed Timelike Curves · STANDARD · Space"), [RC08 Gravitational Coupling Experiment](Relativity-and-Cosmology#rc08--gravitational-coupling-experiment "Gravitational Coupling Experiment · STANDARD · Space"), [ES12 Zero-Point Energy](Energy-Systems#es12--zero-point-energy "Zero-Point Energy · RARE · Space")
 

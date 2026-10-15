@@ -1,4 +1,4 @@
-**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.123**: 35 focus areas and 544 breakthroughs.
+**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.124**: 35 focus areas and 538 breakthroughs.
 
 > Players do not research specific technologies. Instead, they assign research effort to **Focus Areas** — broad fields of inquiry such as *[Fire](Fire)*, *[Farming](Farming)*, or *[Electricity](Electricity)*. Over time, investment in a Focus Area produces **Breakthroughs**: specific discoveries that grant technologies, units, buildings, or abilities. Some Breakthroughs unlock new Focus Areas.
 
@@ -31,13 +31,13 @@
 | 🔥 | [Fire](Fire) | 12 | Primitive – Medieval |
 | 🌿 | [Foraging](Foraging) | 13 | Primitive – Classical |
 | ⛏️ | [Stonework](Stonework) | 10 | Primitive – Ancient |
-| 🔭 | [Observation](Observation) | 14 | Primitive – Modern |
+| 🔭 | [Observation](Observation) | 13 | Primitive – Early Modern |
 | 👥 | [Social Organization](Social-Organization) | 13 | Primitive – Early Modern |
 | 🌾 | [Farming](Farming) | 12 | Primitive – Space |
 | 🐎 | [Animal Husbandry](Animal-Husbandry) | 12 | Primitive – Medieval |
-| ⛰️ | [Mining](Mining) | 10 | Ancient – Space |
+| ⛰️ | [Mining](Mining) | 9 | Ancient – Space |
 | ⚒️ | [Metallurgy](Metallurgy) | 15 | Primitive – Atomic |
-| 🏗️ | [Construction](Construction) | 24 | Primitive – Space |
+| 🏗️ | [Construction](Construction) | 23 | Primitive – Space |
 | ⚓ | [Seafaring](Seafaring) | 18 | Primitive – Atomic |
 | ⚔️ | [Warfare](Warfare) | 26 | Primitive – Atomic |
 | 📐 | [Mathematics](Mathematics) | 20 | Ancient – Space |
@@ -54,9 +54,9 @@
 | 💻 | [Electronics](Electronics) | 9 | Modern – Atomic |
 | 🖥️ | [Computing](Computing) | 19 | Modern – Space |
 | ☢️ | [Nuclear Physics](Nuclear-Physics) | 20 | Modern – Space |
-| ✦ | [Quintessic Physics](Quintessic-Physics) | 25 | Modern – Space |
-| 🔬 | [Quantum Physics](Quantum-Physics) | 15 | Modern – Space |
-| 🌌 | [Relativity & Cosmology](Relativity-and-Cosmology) | 11 | Modern – Space |
+| ✦ | [Quintessic Physics](Quintessic-Physics) | 24 | Modern – Space |
+| 🔬 | [Quantum Physics](Quantum-Physics) | 14 | Modern – Space |
+| 🌌 | [Relativity & Cosmology](Relativity-and-Cosmology) | 10 | Modern – Space |
 | 🚀 | [Rocketry](Rocketry) | 16 | Modern – Space |
 | 🔬 | [Materials Science](Materials-Science) | 13 | Atomic – Space |
 | 🧬 | [Genetics](Genetics) | 13 | Modern – Space |

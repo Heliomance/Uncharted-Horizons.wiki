@@ -4,9 +4,9 @@
 
 *Also reachable in this focus (dual-path; home focus in parentheses): Explosives / non-gunpowder ([CH08](Chemistry#ch08--explosives-non-gunpowder "Explosives (non-gunpowder) · STANDARD · Modern"), from [Chemistry](Chemistry)).*
 
-**10 breakthroughs** — CORE 6 · STANDARD 3 · UNIQUE 1 — Ancient – Space
+**9 breakthroughs** — CORE 5 · STANDARD 3 · UNIQUE 1 — Ancient – Space
 
-**Builds on:** [Fire](Fire) (1) · [Stonework](Stonework) (2) · [Observation](Observation) (1) · [Construction](Construction) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (3) · [Nuclear Physics](Nuclear-Physics) (1) · [Space Engineering](Space-Engineering) (1)
+**Builds on:** [Fire](Fire) (1) · [Stonework](Stonework) (2) · [Observation](Observation) (1) · [Construction](Construction) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (3) · [Space Engineering](Space-Engineering) (1)
 
 **Leads into:** [Fire](Fire) (1) · [Farming](Farming) (1) · [Metallurgy](Metallurgy) (3) · [Construction](Construction) (1) · [Warfare](Warfare) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Space Engineering](Space-Engineering) (1) · [Energy Systems](Energy-Systems) (3)
 
@@ -23,7 +23,6 @@
 | [MI06B](#mi06b--volcanic-ash-processing) | Volcanic Ash Processing | STANDARD | Ancient | [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") + Volcanic region |
 | [MI07](#mi07--petroleum-discovery) | Petroleum Discovery | CORE | Early Modern | [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") + [O08](Observation#o08--geological-observation "Geological Observation · CORE · Ancient") (Geological Observation) + [MC08](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern") (Steam Engine — the steam-driven drilling rig, and an industry that wanted lamp oil) |
 | [MI08](#mi08--saltpeter-mining) | Saltpeter Mining | CORE | Medieval | [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") + [CH01](Chemistry#ch01--alchemy "Alchemy · CORE · Classical") (Alchemy — saltpetre was an alchemist's find) |
-| [MI10](#mi10--uranium-discovery) | Uranium Discovery | CORE | Modern | [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") + [NP01](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern") (Radioactivity) |
 | [MI11](#mi11--rare-earth-extraction) | Rare Earth Extraction | CORE | Atomic | [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") + [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) |
 | [MI12](#mi12--asteroid-prospecting) | Asteroid Prospecting | STANDARD | Space | [SE02](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") (Orbital Assembly) + [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") |
 | [MI13](#mi13--wood-gas-production) | Wood Gas Production | STANDARD | Early Modern | [F03](Fire#f03--charcoal-production "Charcoal Production · CORE · Primitive") (Charcoal) + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) |
@@ -37,7 +36,6 @@ flowchart LR
   n_MI06["MI06 Coal Discovery"]:::CORE
   n_MI07["MI07 Petroleum Discovery"]:::CORE
   n_MI08["MI08 Saltpeter Mining"]:::CORE
-  n_MI10["MI10 Uranium Discovery"]:::CORE
   n_MI11["MI11 Rare Earth Extraction"]:::CORE
   n_MI12["MI12 Asteroid Prospecting"]:::STANDARD
   n_MI14["MI14 Deep Earth Tradition"]:::UNIQUE
@@ -46,7 +44,6 @@ flowchart LR
   n_MI05 --> n_MI06
   n_MI05 --> n_MI07
   n_MI05 --> n_MI08
-  n_MI05 --> n_MI10
   n_MI05 --> n_MI11
   n_MI05 --> n_MI12
   n_MI05 --> n_MI14
@@ -57,7 +54,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 8 of these 10 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 7 of these 9 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -67,7 +64,7 @@ flowchart LR
 - **Prerequisites:** [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") + [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") (Mud Brick — shaft support)
 - **Unlocks:** *Reveals* **Silver** and **Salt** (deep deposits — the second reveal); ⟨[+1 Production] from [Mine] tiles [in all cities]⟩. Going underground changes everything.
 - **Notes:** Going underground changes everything.
-- **Leads to:** [MI06 Coal Discovery](#mi06--coal-discovery "Coal Discovery · CORE · Medieval"), [MI07 Petroleum Discovery](#mi07--petroleum-discovery "Petroleum Discovery · CORE · Early Modern"), [MI08 Saltpeter Mining](#mi08--saltpeter-mining "Saltpeter Mining · CORE · Medieval"), [MI10 Uranium Discovery](#mi10--uranium-discovery "Uranium Discovery · CORE · Modern"), [MI11 Rare Earth Extraction](#mi11--rare-earth-extraction "Rare Earth Extraction · CORE · Atomic"), [MI12 Asteroid Prospecting](#mi12--asteroid-prospecting "Asteroid Prospecting · STANDARD · Space"), [MI14 Deep Earth Tradition](#mi14--deep-earth-tradition "Deep Earth Tradition · UNIQUE · Ancient"), [ME06 Damascus/Wootz Steel](Metallurgy#me06--damascuswootz-steel "Damascus/Wootz Steel · UNIQUE · Classical"), [QM-E16 Boundary Survey](Quintessic-Physics#qm-e16--boundary-survey "Boundary Survey · CORE · Modern"), [ES09 Geothermal Power](Energy-Systems#es09--geothermal-power "Geothermal Power · UNCOMMON · Modern")
+- **Leads to:** [MI06 Coal Discovery](#mi06--coal-discovery "Coal Discovery · CORE · Medieval"), [MI07 Petroleum Discovery](#mi07--petroleum-discovery "Petroleum Discovery · CORE · Early Modern"), [MI08 Saltpeter Mining](#mi08--saltpeter-mining "Saltpeter Mining · CORE · Medieval"), [MI11 Rare Earth Extraction](#mi11--rare-earth-extraction "Rare Earth Extraction · CORE · Atomic"), [MI12 Asteroid Prospecting](#mi12--asteroid-prospecting "Asteroid Prospecting · STANDARD · Space"), [MI14 Deep Earth Tradition](#mi14--deep-earth-tradition "Deep Earth Tradition · UNIQUE · Ancient"), [ME06 Damascus/Wootz Steel](Metallurgy#me06--damascuswootz-steel "Damascus/Wootz Steel · UNIQUE · Classical"), [NP01 Radioactivity](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern"), [QM-E16 Boundary Survey](Quintessic-Physics#qm-e16--boundary-survey "Boundary Survey · CORE · Modern"), [ES09 Geothermal Power](Energy-Systems#es09--geothermal-power "Geothermal Power · UNCOMMON · Modern")
 
 ### MI06 · Coal Discovery
 
@@ -98,13 +95,6 @@ flowchart LR
 - **Unlocks:** *Reveals* **Saltpeter**ⁿ (new strategic resource; on Desert, Plains and Hill tiles; improved by Mine; deposits of 2–4, like Iron); ⟨[+1] Unit Supply per city⟩ (preserved rations). **The gunpowder strategic — consumed by** the Musketman ([WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval")), the Cannon ([WA22](Warfare#wa22--cannons "Cannons · STANDARD · Medieval")) and the Fireworks Ground ([F07](Fire#f07--advanced-pyrotechnics "Advanced Pyrotechnics · CORE · Medieval")); the Air Rifleman ([WA18](Warfare#wa18--pneumatic-weaponry "Pneumatic Weaponry · RARE · Early Modern")) pointedly needs none. A civilisation in a gunpowder world without nitre fights with pikes and crossbows until Rifling ([WA16](Warfare#wa16--rifling "Rifling · CORE · Early Modern")), exactly as an iron-less civilisation fights with Pikemen — and trades or marches for it meanwhile. Valuable even in [GUNPOWDER_ABSENT](Worked-Example-Worlds#the-no-gunpowder-world) worlds.
 - **Notes:** Valuable for food/military supply even in [GUNPOWDER_ABSENT](Worked-Example-Worlds#the-no-gunpowder-world) games.
 - **Leads to:** [F07 Advanced Pyrotechnics](Fire#f07--advanced-pyrotechnics "Advanced Pyrotechnics · CORE · Medieval"), [FA16 Nitrate Fertiliser](Farming#fa16--nitrate-fertiliser "Nitrate Fertiliser · STANDARD · Early Modern"), [WA10 Gunpowder](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval")
-
-### MI10 · Uranium Discovery
-
-- **Tier:** CORE · **Era:** Modern
-- **Prerequisites:** [MI05](#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") + [NP01](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern") (Radioactivity)
-- **Unlocks:** *Reveals* **Uranium** (the canonical Atomic Theory `revealedBy`). Atomic worlds only.
-- **Leads to:** [NP03 Nuclear Fission](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic")
 
 ### MI11 · Rare Earth Extraction
 

@@ -4,7 +4,7 @@
 
 **10 breakthroughs** — STANDARD 8 · UNCOMMON 2 — Atomic – Space
 
-**Builds on:** [Observation](Observation) (1) · [Mining](Mining) (1) · [Construction](Construction) (2) · [Warfare](Warfare) (1) · [Medicine](Medicine) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (2) · [Nuclear Physics](Nuclear-Physics) (2) · [Quintessic Physics](Quintessic-Physics) (2) · [Rocketry](Rocketry) (3) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (2) · [Energy Systems](Energy-Systems) (1)
+**Builds on:** [Mining](Mining) (1) · [Construction](Construction) (2) · [Warfare](Warfare) (1) · [Medicine](Medicine) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (2) · [Optics](Optics) (1) · [Nuclear Physics](Nuclear-Physics) (2) · [Quintessic Physics](Quintessic-Physics) (2) · [Rocketry](Rocketry) (3) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (2) · [Energy Systems](Energy-Systems) (1)
 
 **Leads into:** [Mining](Mining) (1) · [Construction](Construction) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1)
 
@@ -16,12 +16,12 @@ All Space Engineering breakthroughs represent orbital and deep-space projects ma
 
 | ID | Breakthrough | Tier | Era | Prerequisites |
 |---|---|---|---|---|
-| [SE01](#se01--life-support-systems) | Life Support Systems | STANDARD | Atomic | [MD05](Medicine#md05--germ-theory "Germ Theory · CORE · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments) |
+| [SE01](#se01--life-support-systems) | Life Support Systems | STANDARD | Atomic | [MD05](Medicine#md05--germ-theory "Germ Theory · CORE · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking) |
 | [SE02](#se02--orbital-assembly) | Orbital Assembly | STANDARD | Space | [RK03](Rocketry#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [MC12](Mechanics#mc12--robotics "Robotics · STANDARD · Atomic") (Robotics) |
 | [SE03](#se03--radiation-shielding) | Radiation Shielding | STANDARD | Space | ([NP01](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern") Radioactivity, or [QM-E16](Quintessic-Physics#qm-e16--boundary-survey "Boundary Survey · CORE · Modern") Boundary Survey) + [MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") |
 | [SE05](#se05--closed-loop-ecology) | Closed-Loop Ecology | STANDARD | Space | [SE01](#se01--life-support-systems "Life Support Systems · STANDARD · Atomic") + [GN05](Genetics#gn05--synthetic-biology "Synthetic Biology · STANDARD · Space") (Synthetic Biology) |
 | [SE06](#se06--orbital-resource-delivery) | Orbital Resource Delivery | STANDARD | Space | [MI12](Mining#mi12--asteroid-prospecting "Asteroid Prospecting · STANDARD · Space") (Asteroid Prospecting) + [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") + [MC12](Mechanics#mc12--robotics "Robotics · STANDARD · Atomic") (Robotics) |
-| [SE07](#se07--planetary-engineering-theory) | Planetary Engineering Theory | STANDARD | Space | [GN07](Genetics#gn07--extremophile-engineering "Extremophile Engineering · STANDARD · Space") + [SE06](#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space") + [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") (Atmospheric Science) |
+| [SE07](#se07--planetary-engineering-theory) | Planetary Engineering Theory | STANDARD | Space | [GN07](Genetics#gn07--extremophile-engineering "Extremophile Engineering · STANDARD · Space") + [SE06](#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space") |
 | [SE08](#se08--oneill-cylinder) | O'Neill Cylinder | UNCOMMON | Space | [SE02](#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") + [SE05](#se05--closed-loop-ecology "Closed-Loop Ecology · STANDARD · Space") |
 | [SE09](#se09--advanced-solar-power) | Advanced Solar Power | UNCOMMON | Space | [SE02](#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") (Orbital Assembly) + [RK07](Rocketry#rk07--reusable-launch-vehicle "Reusable Launch Vehicle · STANDARD · Space") (Reusable Launch Vehicle) + [ES07](Energy-Systems#es07--solar-panel "Solar Panel · STANDARD · Atomic") (Solar Panel) |
 | [SE11](#se11--generation-ship) | Generation Ship | STANDARD | Space | [SE05](#se05--closed-loop-ecology "Closed-Loop Ecology · STANDARD · Space") + [SE02](#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") (Orbital Assembly) |
@@ -62,7 +62,7 @@ flowchart LR
 ### SE01 · Life Support Systems
 
 - **Tier:** STANDARD · **Era:** Atomic
-- **Prerequisites:** [MD05](Medicine#md05--germ-theory "Germ Theory · CORE · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") + [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") (Sealed Environments)
+- **Prerequisites:** [MD05](Medicine#md05--germ-theory "Germ Theory · CORE · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") + [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") (Reinforced Concrete) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking)
 - **Unlocks:** ⟨[+10]% Strength &lt;for [Submarine] units>⟩ — the sealed hull breathes. Prerequisite for crewed spaceflight.
 - **Leads to:** [SE05 Closed-Loop Ecology](#se05--closed-loop-ecology "Closed-Loop Ecology · STANDARD · Space")
 
@@ -97,7 +97,7 @@ flowchart LR
 ### SE07 · Planetary Engineering Theory
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [GN07](Genetics#gn07--extremophile-engineering "Extremophile Engineering · STANDARD · Space") + [SE06](#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space") + [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") (Atmospheric Science)
+- **Prerequisites:** [GN07](Genetics#gn07--extremophile-engineering "Extremophile Engineering · STANDARD · Space") + [SE06](#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space")
 - **Unlocks:** ⟨[-25]% construction time for [All] improvements⟩ — hard land made gentle.
 - **Notes:** Not actual off-world terraforming — applied to Earth's own climate challenges.
 

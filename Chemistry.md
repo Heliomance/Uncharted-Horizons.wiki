@@ -4,11 +4,11 @@
 
 *Also reachable in this focus (dual-path; home focus in parentheses): Wood Gas Production ([MI13](Mining#mi13--wood-gas-production "Wood Gas Production · STANDARD · Early Modern"), from [Mining](Mining)); Internal Combustion Engine ([MC09](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern"), from [Mechanics](Mechanics)); Biomass/Biogas ([ES13](Energy-Systems#es13--biomassbiogas "Biomass/Biogas · STANDARD · Modern"), from [Energy Systems](Energy-Systems)); Gunpowder ([WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval"), from [Warfare](Warfare)); Phase Exchange ([TR16](Trade#tr16--phase-exchange "Phase Exchange · UNCOMMON · Modern"), from [Trade](Trade)).*
 
-**23 breakthroughs** — CORE 9 · STANDARD 12 · UNCOMMON 1 · RARE 1 — Classical – Modern
+**23 breakthroughs** — CORE 9 · STANDARD 11 · UNCOMMON 2 · RARE 1 — Classical – Modern
 
 **Builds on:** [Fire](Fire) (1) · [Observation](Observation) (1) · [Farming](Farming) (1) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (1) · [Philosophy and the Arts](Philosophy-and-the-Arts) (5) · [Thermodynamics](Thermodynamics) (3) · [Optics](Optics) (2)
 
-**Leads into:** [Observation](Observation) (1) · [Farming](Farming) (1) · [Mining](Mining) (3) · [Metallurgy](Metallurgy) (4) · [Construction](Construction) (2) · [Medicine](Medicine) (4) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (2) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (3) · [Thermodynamics](Thermodynamics) (3) · [Optics](Optics) (1) · [Electricity](Electricity) (3) · [Electronics](Electronics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (11) · [Rocketry](Rocketry) (3) · [Materials Science](Materials-Science) (3) · [Genetics](Genetics) (2) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (2)
+**Leads into:** [Farming](Farming) (1) · [Mining](Mining) (3) · [Metallurgy](Metallurgy) (4) · [Construction](Construction) (1) · [Seafaring](Seafaring) (1) · [Medicine](Medicine) (4) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (2) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (3) · [Thermodynamics](Thermodynamics) (3) · [Optics](Optics) (1) · [Electricity](Electricity) (3) · [Electronics](Electronics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (11) · [Rocketry](Rocketry) (3) · [Materials Science](Materials-Science) (3) · [Genetics](Genetics) (2) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (2)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -38,7 +38,7 @@
 | [CH25](#ch25--organic-synthesis-attempt) | Organic Synthesis Attempt | CORE | Modern | [CH07](#ch07--organic-chemistry "Organic Chemistry · CORE · Modern") (Organic Chemistry) |
 | [CH26](#ch26--closed-loop-calorimetry) | Closed-Loop Calorimetry | STANDARD | Early Modern | [CH22](#ch22--five-phase-theory "Five-Phase Theory · STANDARD · Early Modern") (Five-Phase Theory) + [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") (Laws of Thermodynamics) |
 | [CH27](#ch27--formless-reserve) | Formless Reserve | STANDARD | Modern | [CH20](#ch20--transmutation-practice "Transmutation Practice · STANDARD · Early Modern") (Transmutation Practice) + [TH02](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern") (Refrigeration) |
-| [CH28](#ch28--helium-extraction) | Helium Extraction | STANDARD | Modern | [CH06](#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy) |
+| [CH28](#ch28--helium-extraction) | Helium Extraction | UNCOMMON | Modern | [CH06](#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy) |
 
 ## Prerequisite map
 
@@ -57,7 +57,7 @@ flowchart LR
   n_CH25["CH25 Organic Synthesis Attempt"]:::CORE
   n_CH12["CH12 Catalysis"]:::STANDARD
   n_CH14["CH14 Photochemistry"]:::UNCOMMON
-  n_CH28["CH28 Helium Extraction"]:::STANDARD
+  n_CH28["CH28 Helium Extraction"]:::UNCOMMON
   n_CH19["CH19 Systematic Element Analysis"]:::CORE
   n_CH20["CH20 Transmutation Practice"]:::STANDARD
   n_CH21["CH21 Philosopher's Stone"]:::STANDARD
@@ -125,7 +125,7 @@ flowchart LR
 - **Prerequisites:** [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method) + [CH04](#ch04--distillation "Distillation · CORE · Medieval") (Distillation — acids)
 - **Unlocks:** ⟨[+1 Production] from all [Forge] buildings⟩ — combustion understood, so every furnace burns hotter. The systematic chemistry of Lavoisier's balance — elements, compounds, gases weighed — and the prerequisite for the Periodic Table ([CH06](#ch06--periodic-table "Periodic Table · CORE · Modern")).
 - **Notes:** The older phlogiston account was this same chemistry described through missing oxygen ([§5](World-Truths), *[What qualifies as a World Truth](Foundational-Questions#what-qualifies-as-a-world-truth)*).
-- **Leads to:** [O12 Atmospheric Science](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern"), [MI13 Wood Gas Production](Mining#mi13--wood-gas-production "Wood Gas Production · STANDARD · Early Modern"), [ME12 Bessemer Process](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern"), [CO11 Reinforced Concrete](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern"), [CO17 Sealed Environments](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern"), [MD07 Anaesthesia](Medicine#md07--anaesthesia "Anaesthesia · STANDARD · Modern"), [CH06 Periodic Table](#ch06--periodic-table "Periodic Table · CORE · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic")
+- **Leads to:** [MI13 Wood Gas Production](Mining#mi13--wood-gas-production "Wood Gas Production · STANDARD · Early Modern"), [ME12 Bessemer Process](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern"), [CO11 Reinforced Concrete](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [MD07 Anaesthesia](Medicine#md07--anaesthesia "Anaesthesia · STANDARD · Modern"), [CH06 Periodic Table](#ch06--periodic-table "Periodic Table · CORE · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic")
 
 ### CH06 · Periodic Table
 
@@ -133,7 +133,7 @@ flowchart LR
 - **Prerequisites:** [CH05](#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") + [MA03](Mathematics#ma03--basic-algebra "Basic Algebra · CORE · Classical") (Basic Algebra)
 - **Unlocks:** **Research Lab**; ⟨[+1 Science] from [Strategic resource] tiles [in all cities]⟩ (you finally know what you are looking at); ⟨[+1 Gold] from [Gems] tiles [in all cities]⟩ — precision cutting, from knowing the crystal (Crystallography, merged here in v3.99); grants [MATTER_THEORY](Foundational-Questions#understanding-tokens) *if validated*. **Frontier Question [FQ9](Foundational-Questions "FQ9: Matter"):** resolved by [CH19](#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"). In Elemental worlds (~45%: Substance 25% + Process 20%) CH06 dead-ends — the table refuses to cohere — and the Elemental Codex ([CH19](#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern")) serves in its place.
 - **Notes:** You finally know what you're looking for — in most universes.
-- **Leads to:** [FA10 Hydroponics](Farming#fa10--hydroponics "Hydroponics · STANDARD · Modern"), [MI11 Rare Earth Extraction](Mining#mi11--rare-earth-extraction "Rare Earth Extraction · CORE · Atomic"), [ME13 Aluminium Extraction](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern"), [ME14 Titanium Working](Metallurgy#me14--titanium-working "Titanium Working · UNCOMMON · Atomic"), [WM07 Desalination](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic"), [TH02 Refrigeration](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern"), [CH07 Organic Chemistry](#ch07--organic-chemistry "Organic Chemistry · CORE · Modern"), [CH12 Catalysis](#ch12--catalysis "Catalysis · STANDARD · Modern"), [CH14 Photochemistry](#ch14--photochemistry "Photochemistry · UNCOMMON · Modern"), [CH28 Helium Extraction](#ch28--helium-extraction "Helium Extraction · STANDARD · Modern"), [OP08 Spectroscopy](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern"), [EL10 Piezoelectricity](Electricity#el10--piezoelectricity "Piezoelectricity · UNCOMMON · Modern"), [EN06 Semiconductor Mastery](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic"), [NP01 Radioactivity](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern"), [SE06 Orbital Resource Delivery](Space-Engineering#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space")
+- **Leads to:** [FA10 Hydroponics](Farming#fa10--hydroponics "Hydroponics · UNCOMMON · Modern"), [MI11 Rare Earth Extraction](Mining#mi11--rare-earth-extraction "Rare Earth Extraction · CORE · Atomic"), [ME13 Aluminium Extraction](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern"), [ME14 Titanium Working](Metallurgy#me14--titanium-working "Titanium Working · UNCOMMON · Atomic"), [WM07 Desalination](Water-Management#wm07--desalination "Desalination · UNCOMMON · Atomic"), [TH02 Refrigeration](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern"), [CH07 Organic Chemistry](#ch07--organic-chemistry "Organic Chemistry · CORE · Modern"), [CH12 Catalysis](#ch12--catalysis "Catalysis · STANDARD · Modern"), [CH14 Photochemistry](#ch14--photochemistry "Photochemistry · UNCOMMON · Modern"), [CH28 Helium Extraction](#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern"), [OP08 Spectroscopy](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern"), [EL10 Piezoelectricity](Electricity#el10--piezoelectricity "Piezoelectricity · UNCOMMON · Modern"), [EN06 Semiconductor Mastery](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic"), [NP01 Radioactivity](Nuclear-Physics#np01--radioactivity "Radioactivity · CORE · Modern"), [SE06 Orbital Resource Delivery](Space-Engineering#se06--orbital-resource-delivery "Orbital Resource Delivery · STANDARD · Space")
 
 ### CH07 · Organic Chemistry
 
@@ -177,7 +177,7 @@ flowchart LR
 
 - **Tier:** STANDARD · **Era:** Modern
 - **Prerequisites:** [CH06](#ch06--periodic-table "Periodic Table · CORE · Modern")
-- **Unlocks:** ⟨[+1 Food] from [Farm] tiles [in all cities]⟩ — the Haber process: the canonical Fertilizer bonus, now earned by chemistry rather than by Atmospheric Science. *Also discoverable through [Farming](Farming).* The primary of the fixed-nitrogen Competing Solution; Nitrate Fertiliser ([FA16](Farming#fa16--nitrate-fertiliser "Nitrate Fertiliser · STANDARD · Early Modern")) is its alternative.
+- **Unlocks:** ⟨[+1 Food] from [Farm] tiles [in all cities]⟩ — the Haber process: the canonical Fertilizer bonus, earned by chemistry. *Also discoverable through [Farming](Farming).* The primary of the fixed-nitrogen Competing Solution; Nitrate Fertiliser ([FA16](Farming#fa16--nitrate-fertiliser "Nitrate Fertiliser · STANDARD · Early Modern")) is its alternative.
 
 ### CH13 · Rocket Propellant
 
@@ -271,7 +271,7 @@ flowchart LR
 
 ### CH28 · Helium Extraction
 
-- **Tier:** STANDARD · **Era:** Modern
+- **Tier:** UNCOMMON · **Era:** Modern
 - **Prerequisites:** [CH06](#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy)
 - **Unlocks:** A lifting gas that does not burn. **Ends the Airship Disaster** for this civilisation — every airship's risk carries `<before discovering [Helium Extraction]>` — and a civilisation that holds it is unshaken by reports of other nations' disasters, since it knows the danger was the gas, not the airship. It does not restore confidence already lost. Liquid helium also opened low-temperature physics: Refrigeration ([TH02](Thermodynamics#th02--refrigeration "Refrigeration · STANDARD · Modern"), which now holds Cryogenics) and Superconductivity ([EL11](Electricity#el11--superconductivity "Superconductivity · STANDARD · Atomic")) cost ×0.8 for a civilisation that has it (a multiplier, [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices)).
-- **Notes:** Found first in the Sun's spectrum (1868) and named for it, which holds in any world; superconductivity was discovered in 1911 in mercury cooled by liquid helium.
+- **Notes:** Found first in the Sun's spectrum (1868) and named for it, which holds in any world; superconductivity was discovered in 1911 in mercury cooled by liquid helium. Helium was long a near-monopoly: the United States banned its export in 1927, which is why the Hindenburg flew on hydrogen.

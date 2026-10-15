@@ -2,11 +2,11 @@
 
 **Available from:** Game Start
 
-**14 breakthroughs** — CORE 5 · STANDARD 6 · UNCOMMON 1 · RARE 1 · UNIQUE 1 — Primitive – Modern
+**13 breakthroughs** — CORE 5 · STANDARD 5 · UNCOMMON 1 · RARE 1 · UNIQUE 1 — Primitive – Early Modern
 
-**Builds on:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (1)
+**Builds on:** [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (1) · [Mechanics](Mechanics) (1)
 
-**Leads into:** [Fire](Fire) (2) · [Stonework](Stonework) (1) · [Animal Husbandry](Animal-Husbandry) (11) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (3) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Medicine](Medicine) (2) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (2) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1) · [Genetics](Genetics) (1) · [Aeronautics](Aeronautics) (1) · [Space Engineering](Space-Engineering) (1) · [Energy Systems](Energy-Systems) (1)
+**Leads into:** [Fire](Fire) (2) · [Stonework](Stonework) (1) · [Animal Husbandry](Animal-Husbandry) (11) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (3) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Medicine](Medicine) (2) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (2) · [Chemistry](Chemistry) (1) · [Electricity](Electricity) (1) · [Aeronautics](Aeronautics) (1) · [Energy Systems](Energy-Systems) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -23,7 +23,6 @@
 | [O08](#o08--geological-observation) | Geological Observation | CORE | Ancient | [S04](Stonework#s04--ore-identification "Ore Identification · CORE · Primitive") (Ore Identification) |
 | [O09](#o09--migratory-pattern-mapping) | Migratory Pattern Mapping | UNCOMMON | Primitive | [O03](#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") |
 | [O10](#o10--antikythera-style-mechanism) | Antikythera-Style Mechanism | RARE | Classical | [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") (Gearing) |
-| [O12](#o12--atmospheric-science) | Atmospheric Science | STANDARD | Modern | [O02](#o02--weather-prediction "Weather Prediction · STANDARD · Primitive") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") (Calculus) |
 | [O13](#o13--mechanical-ephemeris) | Mechanical Ephemeris | STANDARD | Classical | [O10](#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") + ([SF04](Seafaring#sf04--celestial-navigation "Celestial Navigation · CORE · Ancient") (Celestial Navigation) or [O05](#o05--celestial-mathematics "Celestial Mathematics · CORE · Ancient")) |
 | [O14](#o14--tide-computing-engine) | Tide Computing Engine | STANDARD | Medieval | [O10](#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") + [O04](#o04--tidal-patterns "Tidal Patterns · STANDARD · Primitive") (Tidal Patterns) |
 | [O15](#o15--mechanical-weather-predictor) | Mechanical Weather Predictor | STANDARD | Early Modern | [O10](#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical") + [O02](#o02--weather-prediction "Weather Prediction · STANDARD · Primitive") (Weather Prediction) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") (Calculus) |
@@ -35,7 +34,6 @@
 flowchart LR
   n_O01["O01 Star Tracking"]:::CORE
   n_O02["O02 Weather Prediction"]:::STANDARD
-  n_O12["O12 Atmospheric Science"]:::STANDARD
   n_O15["O15 Mechanical Weather Predictor"]:::STANDARD
   n_O04["O04 Tidal Patterns"]:::STANDARD
   n_O14["O14 Tide Computing Engine"]:::STANDARD
@@ -53,7 +51,6 @@ flowchart LR
   n_O01 --> n_O06
   n_O03 --> n_O09
   n_O05 --> n_O10
-  n_O02 --> n_O12
   n_O10 --> n_O13
   n_O05 -.-> n_O13
   n_O10 --> n_O14
@@ -68,7 +65,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 7 of these 14 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 6 of these 13 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -84,7 +81,7 @@ flowchart LR
 - **Tier:** STANDARD · **Era:** Primitive
 - **Prerequisites:** [O01](#o01--star-tracking "Star Tracking · CORE · Primitive")
 - **Unlocks:** ⟨[+5]% growth [in all cities]⟩ and ⟨[+1] Sight &lt;for [Water] units>⟩ — reading the sky for the field and the sea.
-- **Leads to:** [O12 Atmospheric Science](#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern"), [O15 Mechanical Weather Predictor](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")
+- **Leads to:** [O15 Mechanical Weather Predictor](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")
 
 ### O03 · Animal Behavior Study
 
@@ -135,13 +132,6 @@ flowchart LR
 - **Unlocks:** **Antikythera Engine**ⁿ [national wonder; 120/0; +3 Science, +2 Culture; ⟨[+15]% [Science] [in this city]⟩]; +15% Insight to [Mathematics](Mathematics) and Observation. **Seed of the Antikythera chain** ([O13](#o13--mechanical-ephemeris "Mechanical Ephemeris · STANDARD · Classical")/[O14](#o14--tide-computing-engine "Tide Computing Engine · STANDARD · Medieval")/[O15](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")).
 - **Notes:** What if the Antikythera tradition continued?
 - **Leads to:** [O13 Mechanical Ephemeris](#o13--mechanical-ephemeris "Mechanical Ephemeris · STANDARD · Classical"), [O14 Tide Computing Engine](#o14--tide-computing-engine "Tide Computing Engine · STANDARD · Medieval"), [O15 Mechanical Weather Predictor](#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern")
-
-### O12 · Atmospheric Science
-
-- **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [O02](#o02--weather-prediction "Weather Prediction · STANDARD · Primitive") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") (Calculus)
-- **Unlocks:** ⟨[+1 Gold] from all [Harbor] buildings⟩ — storm warnings for shipping. Prerequisite for Planetary Engineering ([SE07](Space-Engineering#se07--planetary-engineering-theory "Planetary Engineering Theory · STANDARD · Space")). (The empire-wide farm bonus belongs to Catalysis, [CH12](Chemistry#ch12--catalysis "Catalysis · STANDARD · Modern") — the Haber process.)
-- **Leads to:** [GN07 Extremophile Engineering](Genetics#gn07--extremophile-engineering "Extremophile Engineering · STANDARD · Space"), [SE07 Planetary Engineering Theory](Space-Engineering#se07--planetary-engineering-theory "Planetary Engineering Theory · STANDARD · Space")
 
 ### O13 · Mechanical Ephemeris
 

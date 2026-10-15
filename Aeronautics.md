@@ -4,7 +4,7 @@
 
 *Also reachable in this focus (dual-path; home focus in parentheses): Ekranoplan ([SF15](Seafaring#sf15--ekranoplan "Ekranoplan · RARE · Atomic"), from [Seafaring](Seafaring)).*
 
-**20 breakthroughs** — CORE 1 · STANDARD 15 · UNCOMMON 3 · RARE 1 — Early Modern – Space
+**20 breakthroughs** — CORE 1 · STANDARD 14 · UNCOMMON 4 · RARE 1 — Early Modern – Space
 
 **Builds on:** [Fire](Fire) (1) · [Observation](Observation) (1) · [Metallurgy](Metallurgy) (3) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (3) · [Mechanics](Mechanics) (4) · [Thermodynamics](Thermodynamics) (2) · [Electricity](Electricity) (3) · [Electronics](Electronics) (2) · [Quintessic Physics](Quintessic-Physics) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (4)
 
@@ -24,7 +24,7 @@
 | [AE07](#ae07--stealth-technology) | Stealth Technology | UNCOMMON | Atomic | [AE04](#ae04--jet-engine "Jet Engine · STANDARD · Modern") + [EN04](Electronics#en04--radar "Radar · STANDARD · Modern") (Radar) + ([MS03](Materials-Science#ms03--metamaterials "Metamaterials · UNCOMMON · Atomic") or [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient")) |
 | [AE08](#ae08--scramjet) | Scramjet | UNCOMMON | Atomic | [AE04](#ae04--jet-engine "Jet Engine · STANDARD · Modern") (Jet Engine — supersonic) + [MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") (Composite Materials) + [TH05](Thermodynamics#th05--carnot-efficiency "Carnot Efficiency · STANDARD · Early Modern") |
 | [AE09](#ae09--ornithopter) | Ornithopter | RARE | Early Modern | [O03](Observation#o03--animal-behavior-study "Animal Behavior Study · CORE · Primitive") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Classical") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") |
-| [AE10](#ae10--flying-boat) | Flying Boat | STANDARD | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [SF10](Seafaring#sf10--drydock "Drydock · STANDARD · Medieval") (Drydock) |
+| [AE10](#ae10--flying-boat) | Flying Boat | UNCOMMON | Modern | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [SF10](Seafaring#sf10--drydock "Drydock · STANDARD · Medieval") (Drydock) |
 | [AE11](#ae11--electric-aviation) | Electric Aviation | UNCOMMON | Atomic | [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + ([EL12](Electricity#el12--room-temperature-superconductor "Room Temperature Superconductor · RARE · Atomic") (Room Temp Superconductor) or ([EL02](Electricity#el02--voltaic-pile-battery "Voltaic Pile (Battery) · CORE · Early Modern") (Voltaic Pile — batteries) + [EN10](Electronics#en10--miniaturization "Miniaturization · STANDARD · Atomic") (Miniaturization))) |
 | [AE13](#ae13--rigid-airship) | Rigid Airship | STANDARD | Modern | [AE02](#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern") (Dirigible/Airship) + [ME13](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern") (Aluminium Extraction — duralumin frames) |
 | [AE12](#ae12--grand-aerostat) | Grand Aerostat | STANDARD | Atomic | [AE13](#ae13--rigid-airship "Rigid Airship · STANDARD · Modern") (Rigid Airship) + ([MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") or [TX08](Textiles-and-Materials#tx08--carbon-fiber "Carbon Fiber · CORE · Atomic")) |
@@ -58,7 +58,7 @@ flowchart LR
   n_AE20["AE20 Current Rigging"]:::STANDARD
   n_QM_E23["QM-E23 Current Sail"]:::STANDARD
   n_AE05["AE05 Helicopter"]:::STANDARD
-  n_AE10["AE10 Flying Boat"]:::STANDARD
+  n_AE10["AE10 Flying Boat"]:::UNCOMMON
   n_AE11["AE11 Electric Aviation"]:::UNCOMMON
   n_AE09["AE09 Ornithopter"]:::RARE
   n_AE01 --> n_AE02
@@ -112,7 +112,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Modern
 - **Prerequisites:** [MC09](Mechanics#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern") + [MA03](Mathematics#ma03--basic-algebra "Basic Algebra · CORE · Classical") (Basic Algebra — trigonometry)
 - **Unlocks:** **Triplane** and **Great War Bomber** (units — canonical Flight; both require **Oil**); **Carrier** (unit). (Fighter, Bomber and Paratrooper move to Radar, [EN04](Electronics#en04--radar "Radar · STANDARD · Modern"), as in the canonical tree.)
-- **Leads to:** [SF15 Ekranoplan](Seafaring#sf15--ekranoplan "Ekranoplan · RARE · Atomic"), [WA20 Drone Warfare](Warfare#wa20--drone-warfare "Drone Warfare · CORE · Atomic"), [AE04 Jet Engine](#ae04--jet-engine "Jet Engine · STANDARD · Modern"), [AE05 Helicopter](#ae05--helicopter "Helicopter · STANDARD · Modern"), [AE10 Flying Boat](#ae10--flying-boat "Flying Boat · STANDARD · Modern"), [AE11 Electric Aviation](#ae11--electric-aviation "Electric Aviation · UNCOMMON · Atomic")
+- **Leads to:** [SF15 Ekranoplan](Seafaring#sf15--ekranoplan "Ekranoplan · RARE · Atomic"), [WA20 Drone Warfare](Warfare#wa20--drone-warfare "Drone Warfare · CORE · Atomic"), [AE04 Jet Engine](#ae04--jet-engine "Jet Engine · STANDARD · Modern"), [AE05 Helicopter](#ae05--helicopter "Helicopter · STANDARD · Modern"), [AE10 Flying Boat](#ae10--flying-boat "Flying Boat · UNCOMMON · Modern"), [AE11 Electric Aviation](#ae11--electric-aviation "Electric Aviation · UNCOMMON · Atomic")
 
 ### AE04 · Jet Engine
 
@@ -148,7 +148,7 @@ flowchart LR
 
 ### AE10 · Flying Boat
 
-- **Tier:** STANDARD · **Era:** Modern
+- **Tier:** UNCOMMON · **Era:** Modern
 - **Prerequisites:** [AE03](#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") + [SF10](Seafaring#sf10--drydock "Drydock · STANDARD · Medieval") (Drydock)
 - **Unlocks:** **Flying Boat**ⁿ [unit, Fighter; cost 250; ranged str 25; range 8; ⟨Can see invisible [Submarine] units⟩; no resource] — the maritime patrol that finds submarines. (Seaplane tenders have no Unciv mechanism.)
 - **Notes:** Catalina/Short Sunderland era of ocean-spanning flight.

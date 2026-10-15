@@ -6,7 +6,7 @@
 
 **Builds on:** [Mining](Mining) (1) · [Mathematics](Mathematics) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (1) · [Optics](Optics) (1) · [Electricity](Electricity) (5) · [Electronics](Electronics) (1) · [Quantum Physics](Quantum-Physics) (3) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Energy Systems](Energy-Systems) (4)
 
-**Leads into:** [Mining](Mining) (1) · [Seafaring](Seafaring) (1) · [Quantum Physics](Quantum-Physics) (1) · [Rocketry](Rocketry) (4) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (3)
+**Leads into:** [Seafaring](Seafaring) (1) · [Quantum Physics](Quantum-Physics) (1) · [Rocketry](Rocketry) (4) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (3)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -14,9 +14,9 @@
 
 | ID | Breakthrough | Tier | Era | Prerequisites |
 |---|---|---|---|---|
-| [NP01](#np01--radioactivity) | Radioactivity | CORE | Modern | [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy) |
+| [NP01](#np01--radioactivity) | Radioactivity | CORE | Modern | [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy) + [MI05](Mining#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") (Deep Shaft Mining) |
 | [NP02](#np02--atomic-model) | Atomic Model | CORE | Modern | [NP01](#np01--radioactivity "Radioactivity · CORE · Modern") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") |
-| [NP03](#np03--nuclear-fission) | Nuclear Fission | CORE | Atomic | [NP02](#np02--atomic-model "Atomic Model · CORE · Modern") + [MI10](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern") (Uranium) |
+| [NP03](#np03--nuclear-fission) | Nuclear Fission | CORE | Atomic | [NP02](#np02--atomic-model "Atomic Model · CORE · Modern") |
 | [NP04](#np04--nuclear-fusion) | Nuclear Fusion | STANDARD | Atomic | [NP02](#np02--atomic-model "Atomic Model · CORE · Modern") + [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") + [EL11](Electricity#el11--superconductivity "Superconductivity · STANDARD · Atomic") (Superconductivity) |
 | [NP05](#np05--nuclear-weapons) | Nuclear Weapons | STANDARD | Atomic | [NP03](#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") |
 | [NP06](#np06--thermonuclear-weapon) | Thermonuclear Weapon | STANDARD | Atomic | [NP05](#np05--nuclear-weapons "Nuclear Weapons · STANDARD · Atomic") + [NP04](#np04--nuclear-fusion "Nuclear Fusion · STANDARD · Atomic") |
@@ -93,16 +93,16 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 13 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 12 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
 ### NP01 · Radioactivity
 
 - **Tier:** CORE · **Era:** Modern
-- **Prerequisites:** [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy)
-- **Unlocks:** ⟨[+1 Gold] from [Uranium] tiles [in all cities]⟩ — radium, the costliest substance on Earth. Uranium detection: prerequisite for Uranium Discovery ([MI10](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern")). Atomic worlds only.
-- **Leads to:** [MI10 Uranium Discovery](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern"), [NP02 Atomic Model](#np02--atomic-model "Atomic Model · CORE · Modern"), [SE03 Radiation Shielding](Space-Engineering#se03--radiation-shielding "Radiation Shielding · STANDARD · Space")
+- **Prerequisites:** [CH06](Chemistry#ch06--periodic-table "Periodic Table · CORE · Modern") (Periodic Table) + [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") (Spectroscopy) + [MI05](Mining#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") (Deep Shaft Mining)
+- **Unlocks:** *Reveals* **Uranium** (the canonical Atomic Theory `revealedBy`); ⟨[+1 Gold] from [Uranium] tiles [in all cities]⟩ — radium, the costliest substance on Earth. Uranium Discovery merged here in v3.124. Atomic worlds only.
+- **Leads to:** [NP02 Atomic Model](#np02--atomic-model "Atomic Model · CORE · Modern"), [SE03 Radiation Shielding](Space-Engineering#se03--radiation-shielding "Radiation Shielding · STANDARD · Space")
 
 ### NP02 · Atomic Model
 
@@ -114,9 +114,9 @@ flowchart LR
 ### NP03 · Nuclear Fission
 
 - **Tier:** CORE · **Era:** Atomic
-- **Prerequisites:** [NP02](#np02--atomic-model "Atomic Model · CORE · Modern") + [MI10](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern") (Uranium)
+- **Prerequisites:** [NP02](#np02--atomic-model "Atomic Model · CORE · Modern")
 - **Unlocks:** ⟨Reveal up to [all] [Uranium] within a [20] tile radius⟩ (a Triggerable on discovery — prospectors know what to look for). Prerequisite for Nuclear Weapons ([NP05](#np05--nuclear-weapons "Nuclear Weapons · STANDARD · Atomic")), the Nuclear Plant ([ES06](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic")) and the fission-path chain. Atomic worlds only — the familiar reactor, familiar in every way.
-- **Leads to:** [SF14 Nuclear Submarine](Seafaring#sf14--nuclear-submarine "Nuclear Submarine · STANDARD · Atomic"), [NP05 Nuclear Weapons](#np05--nuclear-weapons "Nuclear Weapons · STANDARD · Atomic"), [NP07 Breeder Reactor](#np07--breeder-reactor "Breeder Reactor · UNCOMMON · Atomic"), [NP08 Thorium Reactor](#np08--thorium-reactor "Thorium Reactor · STANDARD · Atomic"), [NP11 Antimatter Production](#np11--antimatter-production "Antimatter Production · STANDARD · Space"), [RK08 Nuclear Thermal Rocket](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space"), [ES06 Nuclear Fission Plant](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic")
+- **Leads to:** [SF14 Nuclear Submarine](Seafaring#sf14--nuclear-submarine "Nuclear Submarine · STANDARD · Atomic"), [NP05 Nuclear Weapons](#np05--nuclear-weapons "Nuclear Weapons · STANDARD · Atomic"), [NP07 Breeder Reactor](#np07--breeder-reactor "Breeder Reactor · UNCOMMON · Atomic"), [NP08 Thorium Reactor](#np08--thorium-reactor "Thorium Reactor · STANDARD · Atomic"), [NP11 Antimatter Production](#np11--antimatter-production "Antimatter Production · STANDARD · Space"), [RK08 Nuclear Thermal Rocket](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space"), [ES06 Nuclear Fission Plant](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic")
 
 ### NP04 · Nuclear Fusion
 

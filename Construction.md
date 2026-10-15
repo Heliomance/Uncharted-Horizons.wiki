@@ -2,9 +2,9 @@
 
 **Available from:** [S03](Stonework#s03--quarrying "Quarrying · CORE · Ancient") (Quarrying)
 
-**24 breakthroughs** — CORE 6 · STANDARD 8 · UNCOMMON 3 · RARE 2 · UNIQUE 5 — Primitive – Space
+**23 breakthroughs** — CORE 6 · STANDARD 7 · UNCOMMON 3 · RARE 2 · UNIQUE 5 — Primitive – Space
 
-**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (3) · [Social Organization](Social-Organization) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Warfare](Warfare) (4) · [Mathematics](Mathematics) (4) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (2) · [Optics](Optics) (1) · [Computing](Computing) (1) · [Materials Science](Materials-Science) (1) · [Space Engineering](Space-Engineering) (1)
+**Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (3) · [Social Organization](Social-Organization) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Warfare](Warfare) (4) · [Mathematics](Mathematics) (4) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (1) · [Computing](Computing) (1) · [Materials Science](Materials-Science) (1) · [Space Engineering](Space-Engineering) (1)
 
 **Leads into:** [Farming](Farming) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (1) · [Seafaring](Seafaring) (3) · [Warfare](Warfare) (3) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Water Management](Water-Management) (4) · [Electricity](Electricity) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Rocketry](Rocketry) (2) · [Space Engineering](Space-Engineering) (2)
 
@@ -28,7 +28,6 @@
 | [CO13](#co13--geodesic-structures) | Geodesic Structures | UNCOMMON | Atomic | [CO11](#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") + [MA03](Mathematics#ma03--basic-algebra "Basic Algebra · CORE · Classical") (Basic Algebra — trigonometry) |
 | [CO14](#co14--3d-printed-construction) | 3D Printed Construction | RARE | Atomic | [MC11](Mechanics#mc11--assembly-line "Assembly Line · STANDARD · Modern") (Assembly Line — prefabrication) + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Computer) + [MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") (Composites) |
 | [CO15](#co15--orbital-construction) | Orbital Construction | STANDARD | Space | [CO13](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic") + [SE02](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") (Orbital Assembly) |
-| [CO17](#co17--sealed-environments) | Sealed Environments | STANDARD | Modern | [CO11](#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking) |
 | [CO23](#co23--railway-network) | Railway Network | CORE | Early Modern | [MC08](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern") (Steam Engine) + [CO03](#co03--arch-construction "Arch Construction · CORE · Ancient") (Arch Construction — roads) + [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") (Blast Furnace) |
 | [CO18](#co18--coral-architecture) | Coral Architecture | UNIQUE | Ancient | [CO01](#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + Coastal + Tropical biome |
 | [CO19](#co19--crannog-lake-dwelling) | Crannog Lake Dwelling | UNIQUE | Ancient | [CO01](#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") + Lake/wetland terrain |
@@ -56,7 +55,6 @@ flowchart LR
   n_CO11["CO11 Reinforced Concrete"]:::STANDARD
   n_CO13["CO13 Geodesic Structures"]:::UNCOMMON
   n_CO15["CO15 Orbital Construction"]:::STANDARD
-  n_CO17["CO17 Sealed Environments"]:::STANDARD
   n_CO26["CO26 Ring Fortress"]:::STANDARD
   n_CO06["CO06 Flying Buttress"]:::STANDARD
   n_CO09["CO09 Suspension Bridge"]:::UNCOMMON
@@ -76,7 +74,6 @@ flowchart LR
   n_CO04 -.-> n_CO11
   n_CO11 --> n_CO13
   n_CO13 --> n_CO15
-  n_CO11 --> n_CO17
   n_CO03 --> n_CO23
   n_CO01 --> n_CO18
   n_CO01 --> n_CO19
@@ -93,7 +90,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 20 of these 24 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 19 of these 23 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -171,7 +168,7 @@ flowchart LR
 - **Tier:** STANDARD · **Era:** Modern
 - **Prerequisites:** ([CO04](#co04--roman-concrete "Roman Concrete · STANDARD · Classical") or [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern")) + [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") — Roman Concrete, or the chemistry of Portland cement; and Bessemer steel
 - **Unlocks:** ⟨[+10]% Production when constructing [All] buildings [in all cities]⟩ — steel and concrete build fast and stand hard; ⟨Improves movement speed on roads⟩ — the canonical Machinery unique, for cement roads (Portland Cement, merged here in v3.99: reinforced concrete was Portland cement and steel). Dams ([WM06](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern")) become possible.
-- **Leads to:** [FA11 Vertical Farming](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space"), [CO13 Geodesic Structures](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic"), [CO17 Sealed Environments](#co17--sealed-environments "Sealed Environments · STANDARD · Modern"), [CO26 Ring Fortress](#co26--ring-fortress "Ring Fortress · STANDARD · Modern"), [WM06 Dam Construction](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [SE02 Orbital Assembly](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space")
+- **Leads to:** [FA11 Vertical Farming](Farming#fa11--vertical-farming "Vertical Farming · UNCOMMON · Space"), [CO13 Geodesic Structures](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic"), [CO26 Ring Fortress](#co26--ring-fortress "Ring Fortress · STANDARD · Modern"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [WM06 Dam Construction](Water-Management#wm06--dam-construction "Dam Construction · STANDARD · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic"), [SE02 Orbital Assembly](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space")
 
 ### CO13 · Geodesic Structures
 
@@ -192,13 +189,6 @@ flowchart LR
 - **Prerequisites:** [CO13](#co13--geodesic-structures "Geodesic Structures · UNCOMMON · Atomic") + [SE02](Space-Engineering#se02--orbital-assembly "Orbital Assembly · STANDARD · Space") (Orbital Assembly)
 - **Unlocks:** **Orbital Platform**ⁿ [560/3; +2 Production; ⟨[+10]% [Production] [in this city]⟩ — orbital industry; any city may have one]. Enables the Space Station ([RK06](Rocketry#rk06--space-station "Space Station · STANDARD · Space")) and the large orbital projects.
 - **Leads to:** [RK06 Space Station](Rocketry#rk06--space-station "Space Station · STANDARD · Space"), [RK12 Space Elevator](Rocketry#rk12--space-elevator "Space Elevator · UNCOMMON · Space")
-
-### CO17 · Sealed Environments
-
-- **Tier:** STANDARD · **Era:** Modern
-- **Prerequisites:** [CO11](#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") + [CH05](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern") (Oxygen Theory) + [OP01](Optics#op01--glassmaking "Glassmaking · CORE · Ancient") (Glassmaking)
-- **Unlocks:** ⟨[+25]% Production when constructing [Submarine] units [in all cities]⟩ — the sealed hull. Prerequisite for the Submarine ([SF13](Seafaring#sf13--submarine "Submarine · STANDARD · Modern")) and Life Support ([SE01](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic")).
-- **Leads to:** [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [SE01 Life Support Systems](Space-Engineering#se01--life-support-systems "Life Support Systems · STANDARD · Atomic")
 
 ### CO23 · Railway Network
 

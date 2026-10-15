@@ -2,7 +2,7 @@
 
 **Available from:** [CH13](Chemistry#ch13--rocket-propellant "Rocket Propellant · CORE · Modern") (Rocket Propellant)
 
-**16 breakthroughs** — CORE 4 · STANDARD 7 · UNCOMMON 3 · RARE 2 — Modern – Space
+**16 breakthroughs** — CORE 4 · STANDARD 6 · UNCOMMON 4 · RARE 2 — Modern – Space
 
 **Builds on:** [Construction](Construction) (2) · [Warfare](Warfare) (1) · [Mathematics](Mathematics) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Thermodynamics](Thermodynamics) (1) · [Chemistry](Chemistry) (3) · [Optics](Optics) (1) · [Electricity](Electricity) (2) · [Electronics](Electronics) (2) · [Nuclear Physics](Nuclear-Physics) (4) · [Quintessic Physics](Quintessic-Physics) (5) · [Quantum Physics](Quantum-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Materials Science](Materials-Science) (1)
 
@@ -10,7 +10,7 @@
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
-**Elemental-world equivalence:** the propulsion breakthroughs below that name nuclear physics ([RK08](#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space"), [RK10](#rk10--fusion-drive "Fusion Drive · STANDARD · Space"), [RK13](#rk13--orion-nuclear-pulse "Orion Nuclear Pulse · RARE · Space"), [RK14](#rk14--bussard-ramjet "Bussard Ramjet · RARE · Space")) have straight elemental counterparts with identical mechanics, gated by the Quintessic chain (QM-E) instead of NP/ES. The Quintessic Reactor ([QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic")) substitutes for a fission core, the Re-Tempering Reactor ([QM-E05](Quintessic-Physics#qm-e05--re-tempering-reactor "Re-Tempering Reactor · STANDARD · Space")) for a fusion core. Only the names and flavour change: a *Nuclear Thermal Rocket* is a *Quintessic Thermal Rocket*, an *Orion Nuclear Pulse* is an *Alchemical Pulse Drive*, and so on. The [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle) token resolves the prerequisite in either kind of world.
+**Elemental-world equivalence:** the propulsion breakthroughs below that name nuclear physics ([RK08](#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space"), [RK10](#rk10--fusion-drive "Fusion Drive · STANDARD · Space"), [RK13](#rk13--orion-nuclear-pulse "Orion Nuclear Pulse · RARE · Space"), [RK14](#rk14--bussard-ramjet "Bussard Ramjet · RARE · Space")) have straight elemental counterparts with identical mechanics, gated by the Quintessic chain (QM-E) instead of NP/ES. The Quintessic Reactor ([QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic")) substitutes for a fission core, the Re-Tempering Reactor ([QM-E05](Quintessic-Physics#qm-e05--re-tempering-reactor "Re-Tempering Reactor · STANDARD · Space")) for a fusion core. Only the names and flavour change: a *Nuclear Thermal Rocket* is a *Quintessic Thermal Rocket*, an *Orion Nuclear Pulse* is an *Alchemical Pulse Drive*, and so on. The [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle) token resolves the prerequisite in either kind of world.
 
 ## Overview
 
@@ -18,12 +18,12 @@
 |---|---|---|---|---|
 | [RK02](#rk02--liquid-fuel-rocket) | Liquid Fuel Rocket | CORE | Modern | [CH13](Chemistry#ch13--rocket-propellant "Rocket Propellant · CORE · Modern") (Rocket Propellant — solid-fuel rockets) + [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") + ([CH09](Chemistry#ch09--petrochemistry "Petrochemistry · STANDARD · Modern") or [CH09-W](Chemistry#ch09-w--bio-organic-synthesis "Bio-Organic Synthesis · STANDARD · Modern")) |
 | [RK03](#rk03--multi-stage-rocket) | Multi-Stage Rocket | CORE | Atomic | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") |
-| [RK04](#rk04--orbital-mechanics) | Orbital Mechanics | CORE | Atomic | [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [RC01](Relativity-and-Cosmology#rc01--special-relativity "Special Relativity · CORE · Modern") |
+| [RK04](#rk04--orbital-mechanics) | Orbital Mechanics | CORE | Atomic | [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") |
 | [RK05](#rk05--satellite-technology) | Satellite Technology | CORE | Atomic | [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [EN03](Electronics#en03--integrated-circuit "Integrated Circuit · CORE · Atomic") |
 | [RK06](#rk06--space-station) | Space Station | STANDARD | Space | [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [CO15](Construction#co15--orbital-construction "Orbital Construction · STANDARD · Space") (Orbital Construction) |
 | [RK07](#rk07--reusable-launch-vehicle) | Reusable Launch Vehicle | STANDARD | Space | [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [MS01](Materials-Science#ms01--composite-materials "Composite Materials · CORE · Atomic") (Composites) |
-| [RK08](#rk08--nuclear-thermal-rocket) | Nuclear Thermal Rocket | STANDARD | Space | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle) ([NP03](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") Fission, or [QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic") Quintessic Reactor) |
-| [RK09](#rk09--ion-drive) | Ion Drive | STANDARD | Space | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator — the motor) + ([QP03](Quantum-Physics#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") Quantum Electrodynamics, or [QM-E15](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic") Aetheric Electrodynamics) |
+| [RK08](#rk08--nuclear-thermal-rocket) | Nuclear Thermal Rocket | UNCOMMON | Space | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle) ([NP03](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") Fission, or [QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic") Quintessic Reactor) |
+| [RK09](#rk09--ion-drive) | Ion Drive | STANDARD | Space | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator — the motor) + ([QP05](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") Quantum Field Theory, or [QM-E04](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic") Unified Field Theory) |
 | [RK10](#rk10--fusion-drive) | Fusion Drive | STANDARD | Space | [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + ([NP04](Nuclear-Physics#np04--nuclear-fusion "Nuclear Fusion · STANDARD · Atomic") Fusion or [QM-E05](Quintessic-Physics#qm-e05--re-tempering-reactor "Re-Tempering Reactor · STANDARD · Space") Re-Tempering Reactor) |
 | [RK11](#rk11--solar-sail) | Solar Sail | UNCOMMON | Space | [RK04](#rk04--orbital-mechanics "Orbital Mechanics · CORE · Atomic") + [OP07](Optics#op07--laser "Laser · CORE · Atomic") (Laser) |
 | [RK12](#rk12--space-elevator) | Space Elevator | UNCOMMON | Space | [TX08](Textiles-and-Materials#tx08--carbon-fiber "Carbon Fiber · CORE · Atomic") (Carbon Fiber) + [CO15](Construction#co15--orbital-construction "Orbital Construction · STANDARD · Space") |
@@ -47,7 +47,7 @@ flowchart LR
   n_RK17["RK17 Reconnaissance Satellites"]:::STANDARD
   n_RK06["RK06 Space Station"]:::STANDARD
   n_RK07["RK07 Reusable Launch Vehicle"]:::STANDARD
-  n_RK08["RK08 Nuclear Thermal Rocket"]:::STANDARD
+  n_RK08["RK08 Nuclear Thermal Rocket"]:::UNCOMMON
   n_RK09["RK09 Ion Drive"]:::STANDARD
   n_RK14["RK14 Bussard Ramjet"]:::RARE
   n_RK10["RK10 Fusion Drive"]:::STANDARD
@@ -85,7 +85,7 @@ flowchart LR
 - **Prerequisites:** [CH13](Chemistry#ch13--rocket-propellant "Rocket Propellant · CORE · Modern") (Rocket Propellant — solid-fuel rockets) + [TH01](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern") + ([CH09](Chemistry#ch09--petrochemistry "Petrochemistry · STANDARD · Modern") or [CH09-W](Chemistry#ch09-w--bio-organic-synthesis "Bio-Organic Synthesis · STANDARD · Modern"))
 - **Unlocks:** **Guided Missile** (unit; moved here from Solid Fuel Rocket in [§7](Base-Game-Object-Assignments) — guidance is what liquid fuel makes possible). Prerequisite for the space programme ([RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic")).
 - **Notes:** Bio-ethanol or plant-derived fuels work for rocketry — less efficient but viable.
-- **Leads to:** [NP-F03 Fission Fragment Propulsion](Nuclear-Physics#np-f03--fission-fragment-propulsion "Fission Fragment Propulsion · STANDARD · Space"), [RK03 Multi-Stage Rocket](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic"), [RK08 Nuclear Thermal Rocket](#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space"), [RK09 Ion Drive](#rk09--ion-drive "Ion Drive · STANDARD · Space"), [RK10 Fusion Drive](#rk10--fusion-drive "Fusion Drive · STANDARD · Space"), [RK13 Orion Nuclear Pulse](#rk13--orion-nuclear-pulse "Orion Nuclear Pulse · RARE · Space")
+- **Leads to:** [NP-F03 Fission Fragment Propulsion](Nuclear-Physics#np-f03--fission-fragment-propulsion "Fission Fragment Propulsion · STANDARD · Space"), [RK03 Multi-Stage Rocket](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic"), [RK08 Nuclear Thermal Rocket](#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space"), [RK09 Ion Drive](#rk09--ion-drive "Ion Drive · STANDARD · Space"), [RK10 Fusion Drive](#rk10--fusion-drive "Fusion Drive · STANDARD · Space"), [RK13 Orion Nuclear Pulse](#rk13--orion-nuclear-pulse "Orion Nuclear Pulse · RARE · Space")
 
 ### RK03 · Multi-Stage Rocket
 
@@ -97,7 +97,7 @@ flowchart LR
 ### RK04 · Orbital Mechanics
 
 - **Tier:** CORE · **Era:** Atomic
-- **Prerequisites:** [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [RC01](Relativity-and-Cosmology#rc01--special-relativity "Special Relativity · CORE · Modern")
+- **Prerequisites:** [RK03](#rk03--multi-stage-rocket "Multi-Stage Rocket · CORE · Atomic") + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern")
 - **Unlocks:** **Apollo Program** (national wonder — the canonical enabler of spaceship parts); **Space Agency**ⁿ [250/1; +2 Gold]. ⟨[+10]% Production when constructing [SS Booster] units [in all cities] &lt;for every [min([Researched [Propulsion] Technologies], 3)]>⟩ — the Boosters are the ship's sub-light stages, so they draw on its propulsion: +10% for each breakthrough tagged ⟨Propulsion⟩ that the civilisation knows, up to three.
 - **Leads to:** [RK11 Solar Sail](#rk11--solar-sail "Solar Sail · UNCOMMON · Space"), [RK15 Mass Driver](#rk15--mass-driver "Mass Driver · UNCOMMON · Space")
 
@@ -124,14 +124,14 @@ flowchart LR
 
 ### RK08 · Nuclear Thermal Rocket
 
-- **Tier:** STANDARD · **Era:** Space
+- **Tier:** UNCOMMON · **Era:** Space
 - **Prerequisites:** [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle) ([NP03](Nuclear-Physics#np03--nuclear-fission "Nuclear Fission · CORE · Atomic") Fission, or [QM-E02](Quintessic-Physics#qm-e02--bound-energy-release "Bound-Energy Release · CORE · Atomic") Quintessic Reactor)
 - **Unlocks:** ⟨Propulsion⟩ (tag), counted toward the Boosters' propulsion by Orbital Mechanics ([RK04](#rk04--orbital-mechanics "Orbital Mechanics · CORE · Atomic")): nuclear-thermal upper stages. In elemental worlds, where nothing is nuclear, it is named for its reactor as that world's science understands it: Quintessic Thermal Rocket (Substance) / Overcycle Thermal Rocket (Process). (The earlier "Deep Space Probe" is gone: Unciv has no probes.)
 
 ### RK09 · Ion Drive
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator — the motor) + ([QP03](Quantum-Physics#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") Quantum Electrodynamics, or [QM-E15](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic") Aetheric Electrodynamics)
+- **Prerequisites:** [RK02](#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") + [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") (Electric Generator — the motor) + ([QP05](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") Quantum Field Theory, or [QM-E04](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic") Unified Field Theory)
 - **Unlocks:** ⟨Propulsion⟩ (tag), counted toward the Boosters' propulsion by Orbital Mechanics ([RK04](#rk04--orbital-mechanics "Orbital Mechanics · CORE · Atomic")); prerequisite for Asteroid Prospecting ([MI12](Mining#mi12--asteroid-prospecting "Asteroid Prospecting · STANDARD · Space")). (Probe range has no Unciv mechanism.)
 - **Leads to:** [RK14 Bussard Ramjet](#rk14--bussard-ramjet "Bussard Ramjet · RARE · Space")
 

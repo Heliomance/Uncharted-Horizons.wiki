@@ -3,10 +3,10 @@
 | Metric | Count |
 |---|---|
 | Focus Areas | 35 (5 starting + 31 unlockable) |
-| Total Breakthroughs | ~544 |
-| CORE Breakthroughs | ~142 |
-| STANDARD Breakthroughs | ~253 |
-| UNCOMMON Breakthroughs | ~56 |
+| Total Breakthroughs | ~538 |
+| CORE Breakthroughs | ~139 |
+| STANDARD Breakthroughs | ~245 |
+| UNCOMMON Breakthroughs | ~61 |
 | RARE Breakthroughs | ~39 |
 | UNIQUE Breakthroughs | ~54 |
 | World Truth Axes | 11 (4 Foundational + 7 Frontier) + 3 Geological + 3 Contingency (~15,000+ physics signatures) |
@@ -19,9 +19,9 @@
 
 ## Tier design philosophy
 
-- **CORE** (~146): The skeleton — guaranteed, reliable, sufficient to reach victory alone.
-- **STANDARD** (~233): The flesh — what most civilisations will discover, including RARE chain follow-ups and the many theory-variant breakthroughs of the World Truths system.
-- **UNCOMMON** (~60): The branching paths — where civilisations diverge. Obsolescence creates natural variation without removing anything from the global pool.
+- **CORE** (~139): The skeleton — guaranteed, reliable, sufficient to reach victory alone.
+- **STANDARD** (~245): The flesh — what most civilisations will discover, including RARE chain follow-ups and the many theory-variant breakthroughs of the World Truths system.
+- **UNCOMMON** (~61): The branching paths — where civilisations diverge. Obsolescence creates natural variation without removing anything from the global pool.
 - **RARE** (~39): The surprises — exciting, powerful, never required. Gateway breakthroughs to speculative chains.
 - **UNIQUE** (~54): The identity — cultural and environmental specialisations that define your civilisation's playstyle. First come, first served. Each game, 2–5 per civilisation, ~20–35 claimed, ~20–35 unclaimed.
 
@@ -29,7 +29,7 @@
 
 <sub>Generated from the breakthrough tables when this wiki was built; the figures above are the document's own.</sub>
 
-35 foci, 544 breakthroughs.
+35 foci, 538 breakthroughs.
 
 | Era | CORE | STANDARD | UNCOMMON | RARE | UNIQUE | Total |
 |---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | Classical | 9 | 13 | 6 | 5 | 10 | 43 |
 | Medieval | 16 | 14 | 3 | 3 | 5 | 41 |
 | Early Modern | 19 | 26 | 1 | 3 | 0 | 49 |
-| Modern | 26 | 46 | 8 | 1 | 0 | 81 |
-| Atomic | 24 | 36 | 16 | 10 | 0 | 86 |
-| Space | 3 | 96 | 11 | 12 | 0 | 122 |
-| **Total** | **142** | **253** | **56** | **39** | **54** | **544** |
+| Modern | 24 | 41 | 11 | 1 | 0 | 77 |
+| Atomic | 23 | 34 | 17 | 10 | 0 | 84 |
+| Space | 3 | 95 | 12 | 12 | 0 | 122 |
+| **Total** | **139** | **245** | **61** | **39** | **54** | **538** |

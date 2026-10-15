@@ -77,7 +77,7 @@
 
 - **A STANDARD airship chain** — Dirigible ([AE02](Aeronautics#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern")), the new **Rigid Airship** ([AE13](Aeronautics#ae13--rigid-airship "Rigid Airship · STANDARD · Modern"), the Zeppelin, on aluminium frames) and the Grand Aerostat ([AE12](Aeronautics#ae12--grand-aerostat "Grand Aerostat · STANDARD · Atomic"), RARE → STANDARD) — with no obsolescence by aeroplanes: the two lines trade (speed and strength against sight, endurance and no oil).
 - **The Airship Disaster ([§5](World-Truths))**, a second kind of road not taken: lost confidence. Every gas airship carries a 1% per-turn chance of triggering an event that destroys it — native, since Unciv passes the triggering unit into the event (`Event.triggerChoice`, verified). A **confidence ladder** follows: the sufferer's undiscovered airship breakthroughs drop to RARE; each contacted major civilisation receives a report and drops one step (a first report to UNCOMMON, a second to RARE); confidence never recovers. The ladder and the broadcast are fork code.
-- **Helium Extraction** ([CH28](Chemistry#ch28--helium-extraction "Helium Extraction · STANDARD · Modern"), STANDARD, Modern) ends the risk and makes its holder deaf to reports, without restoring lost confidence; it also makes Cryogenics and Superconductivity ×0.8. Hot-air balloons never burn.
+- **Helium Extraction** ([CH28](Chemistry#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern"), STANDARD, Modern) ends the risk and makes its holder deaf to reports, without restoring lost confidence; it also makes Cryogenics and Superconductivity ×0.8. Hot-air balloons never burn.
 
 ## v3.71 — Phlogiston Is a Model, Not a World
 

@@ -6,7 +6,7 @@
 
 **13 breakthroughs** — STANDARD 9 · UNCOMMON 3 · RARE 1 — Modern – Space
 
-**Builds on:** [Observation](Observation) (1) · [Farming](Farming) (2) · [Medicine](Medicine) (4) · [Chemistry](Chemistry) (2) · [Optics](Optics) (1) · [Computing](Computing) (6) · [Quantum Physics](Quantum-Physics) (1)
+**Builds on:** [Farming](Farming) (2) · [Medicine](Medicine) (4) · [Chemistry](Chemistry) (2) · [Optics](Optics) (1) · [Computing](Computing) (6) · [Quantum Physics](Quantum-Physics) (1)
 
 **Leads into:** [Medicine](Medicine) (3) · [Computing](Computing) (3) · [Quantum Physics](Quantum-Physics) (1) · [Space Engineering](Space-Engineering) (2)
 
@@ -21,7 +21,7 @@
 | [GN04](#gn04--cloning) | Cloning | UNCOMMON | Atomic | [GN02](#gn02--dna-structure "DNA Structure · STANDARD · Atomic") + [MD03](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical") |
 | [GN05](#gn05--synthetic-biology) | Synthetic Biology | STANDARD | Space | [GN03](#gn03--genetic-engineering "Genetic Engineering · STANDARD · Atomic") + [CP07](Computing#cp07--artificial-intelligence-narrow "Artificial Intelligence (Narrow) · STANDARD · Atomic") (AI) |
 | [GN06](#gn06--human-genetic-enhancement) | Human Genetic Enhancement | UNCOMMON | Space | [GN03](#gn03--genetic-engineering "Genetic Engineering · STANDARD · Atomic") + [MD11](Medicine#md11--gene-therapy "Gene Therapy · STANDARD · Atomic") |
-| [GN07](#gn07--extremophile-engineering) | Extremophile Engineering | STANDARD | Space | [GN05](#gn05--synthetic-biology "Synthetic Biology · STANDARD · Space") + [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") (Atmospheric Science) |
+| [GN07](#gn07--extremophile-engineering) | Extremophile Engineering | STANDARD | Space | [GN05](#gn05--synthetic-biology "Synthetic Biology · STANDARD · Space") |
 | [GN08](#gn08--bio-computing) | Bio-Computing | RARE | Atomic | [GN03](#gn03--genetic-engineering "Genetic Engineering · STANDARD · Atomic") + [CP01](Computing#cp01--programmable-computer "Programmable Computer · CORE · Atomic") (Programmable Computer) |
 | [GN09](#gn09--massively-parallel-bio-processing) | Massively Parallel Bio-Processing | STANDARD | Atomic | [GN08](#gn08--bio-computing "Bio-Computing · RARE · Atomic") + [CP08](Computing#cp08--machine-learning "Machine Learning · STANDARD · Atomic") (Machine Learning) |
 | [GN10](#gn10--bio-quantum-coherence) | Bio-Quantum Coherence | STANDARD | Space | [GN08](#gn08--bio-computing "Bio-Computing · RARE · Atomic") + [QP02](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") (Quantum Mechanics) |
@@ -68,7 +68,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 12 of these 13 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 11 of these 13 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -108,7 +108,7 @@ flowchart LR
 ### GN07 · Extremophile Engineering
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [GN05](#gn05--synthetic-biology "Synthetic Biology · STANDARD · Space") + [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") (Atmospheric Science)
+- **Prerequisites:** [GN05](#gn05--synthetic-biology "Synthetic Biology · STANDARD · Space")
 - **Unlocks:** ⟨[+1 Food] from [Desert] tiles [in all cities]⟩; ⟨[+1 Food] from [Tundra] tiles [in all cities]⟩ — organisms that thrive where crops fail. (Converting terrain has no Unciv mechanism.)
 - **Leads to:** [SE07 Planetary Engineering Theory](Space-Engineering#se07--planetary-engineering-theory "Planetary Engineering Theory · STANDARD · Space")
 

@@ -292,17 +292,14 @@
 
 ## Modern
 
-81 breakthroughs.
+77 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
-| [O12](Observation#o12--atmospheric-science "Atmospheric Science · STANDARD · Modern") | Atmospheric Science | [Observation](Observation) | STANDARD |
-| [FA10](Farming#fa10--hydroponics "Hydroponics · STANDARD · Modern") | Hydroponics | [Farming](Farming) | STANDARD |
-| [MI10](Mining#mi10--uranium-discovery "Uranium Discovery · CORE · Modern") | Uranium Discovery | [Mining](Mining) | CORE |
+| [FA10](Farming#fa10--hydroponics "Hydroponics · UNCOMMON · Modern") | Hydroponics | [Farming](Farming) | UNCOMMON |
 | [ME12](Metallurgy#me12--bessemer-process "Bessemer Process · CORE · Modern") | Bessemer Process | [Metallurgy](Metallurgy) | CORE |
 | [ME13](Metallurgy#me13--aluminium-extraction "Aluminium Extraction · CORE · Modern") | Aluminium Extraction | [Metallurgy](Metallurgy) | CORE |
 | [CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern") | Reinforced Concrete | [Construction](Construction) | STANDARD |
-| [CO17](Construction#co17--sealed-environments "Sealed Environments · STANDARD · Modern") | Sealed Environments | [Construction](Construction) | STANDARD |
 | [CO26](Construction#co26--ring-fortress "Ring Fortress · STANDARD · Modern") | Ring Fortress | [Construction](Construction) | STANDARD |
 | [SF12](Seafaring#sf12--ironclad "Ironclad · STANDARD · Modern") | Ironclad | [Seafaring](Seafaring) | STANDARD |
 | [SF13](Seafaring#sf13--submarine "Submarine · STANDARD · Modern") | Submarine | [Seafaring](Seafaring) | STANDARD |
@@ -340,7 +337,7 @@
 | [CH24](Chemistry#ch24--phase-destruction-warfare "Phase-Destruction Warfare · STANDARD · Modern") | Phase-Destruction Warfare | [Chemistry](Chemistry) | STANDARD |
 | [CH25](Chemistry#ch25--organic-synthesis-attempt "Organic Synthesis Attempt · CORE · Modern") | Organic Synthesis Attempt | [Chemistry](Chemistry) | CORE |
 | [CH27](Chemistry#ch27--formless-reserve "Formless Reserve · STANDARD · Modern") | Formless Reserve | [Chemistry](Chemistry) | STANDARD |
-| [CH28](Chemistry#ch28--helium-extraction "Helium Extraction · STANDARD · Modern") | Helium Extraction | [Chemistry](Chemistry) | STANDARD |
+| [CH28](Chemistry#ch28--helium-extraction "Helium Extraction · UNCOMMON · Modern") | Helium Extraction | [Chemistry](Chemistry) | UNCOMMON |
 | [OP08](Optics#op08--spectroscopy "Spectroscopy · CORE · Modern") | Spectroscopy | [Optics](Optics) | CORE |
 | [EL06](Electricity#el06--electric-generator "Electric Generator · CORE · Modern") | Electric Generator | [Electricity](Electricity) | CORE |
 | [EL07](Electricity#el07--power-grid "Power Grid · CORE · Modern") | Power Grid | [Electricity](Electricity) | CORE |
@@ -360,15 +357,14 @@
 | [QM-E16](Quintessic-Physics#qm-e16--boundary-survey "Boundary Survey · CORE · Modern") | Boundary Survey | [Quintessic Physics](Quintessic-Physics) | CORE |
 | [QM-E24](Quintessic-Physics#qm-e24--self-renewing-structures "Self-Renewing Structures · STANDARD · Modern") | Self-Renewing Structures | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QP01](Quantum-Physics#qp01--wave-particle-duality "Wave-Particle Duality · CORE · Modern") | Wave-Particle Duality | [Quantum Physics](Quantum-Physics) | CORE |
-| [RC01](Relativity-and-Cosmology#rc01--special-relativity "Special Relativity · CORE · Modern") | Special Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE |
-| [RC02](Relativity-and-Cosmology#rc02--general-relativity "General Relativity · CORE · Modern") | General Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE |
+| [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") | Relativity | [Relativity & Cosmology](Relativity-and-Cosmology) | CORE |
 | [RK02](Rocketry#rk02--liquid-fuel-rocket "Liquid Fuel Rocket · CORE · Modern") | Liquid Fuel Rocket | [Rocketry](Rocketry) | CORE |
 | [GN12](Genetics#gn12--vital-essence-isolation "Vital Essence Isolation · STANDARD · Modern") | Vital Essence Isolation | [Genetics](Genetics) | STANDARD |
 | [AE02](Aeronautics#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern") | Dirigible/Airship | [Aeronautics](Aeronautics) | STANDARD |
 | [AE03](Aeronautics#ae03--heavier-than-air-flight "Heavier-Than-Air Flight · CORE · Modern") | Heavier-Than-Air Flight | [Aeronautics](Aeronautics) | CORE |
 | [AE04](Aeronautics#ae04--jet-engine "Jet Engine · STANDARD · Modern") | Jet Engine | [Aeronautics](Aeronautics) | STANDARD |
 | [AE05](Aeronautics#ae05--helicopter "Helicopter · STANDARD · Modern") | Helicopter | [Aeronautics](Aeronautics) | STANDARD |
-| [AE10](Aeronautics#ae10--flying-boat "Flying Boat · STANDARD · Modern") | Flying Boat | [Aeronautics](Aeronautics) | STANDARD |
+| [AE10](Aeronautics#ae10--flying-boat "Flying Boat · UNCOMMON · Modern") | Flying Boat | [Aeronautics](Aeronautics) | UNCOMMON |
 | [AE13](Aeronautics#ae13--rigid-airship "Rigid Airship · STANDARD · Modern") | Rigid Airship | [Aeronautics](Aeronautics) | STANDARD |
 | [ES03](Energy-Systems#es03--coal-power-plant "Coal Power Plant · STANDARD · Modern") | Coal Power Plant | [Energy Systems](Energy-Systems) | STANDARD |
 | [ES03-W](Energy-Systems#es03-w--biomass-power-plant "Biomass Power Plant · STANDARD · Modern") | Biomass Power Plant | [Energy Systems](Energy-Systems) | STANDARD |
@@ -380,7 +376,7 @@
 
 ## Atomic
 
-86 breakthroughs.
+84 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -403,7 +399,7 @@
 | [MD19](Medicine#md19--temperament-engineering "Temperament Engineering · UNCOMMON · Atomic") | Temperament Engineering | [Medicine](Medicine) | UNCOMMON |
 | [MD-V01](Medicine#md-v01--vital-essence-medicine "Vital Essence Medicine · STANDARD · Atomic") | Vital Essence Medicine | [Medicine](Medicine) | STANDARD |
 | [TX08](Textiles-and-Materials#tx08--carbon-fiber "Carbon Fiber · CORE · Atomic") | Carbon Fiber | [Textiles & Materials](Textiles-and-Materials) | CORE |
-| [WM07](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic") | Desalination | [Water Management](Water-Management) | STANDARD |
+| [WM07](Water-Management#wm07--desalination "Desalination · UNCOMMON · Atomic") | Desalination | [Water Management](Water-Management) | UNCOMMON |
 | [MC12](Mechanics#mc12--robotics "Robotics · STANDARD · Atomic") | Robotics | [Mechanics](Mechanics) | STANDARD |
 | [OP07](Optics#op07--laser "Laser · CORE · Atomic") | Laser | [Optics](Optics) | CORE |
 | [EL11](Electricity#el11--superconductivity "Superconductivity · STANDARD · Atomic") | Superconductivity | [Electricity](Electricity) | STANDARD |
@@ -435,13 +431,11 @@
 | [QM-E04](Quintessic-Physics#qm-e04--unified-field-theory-elemental "Unified Field Theory (Elemental) · CORE · Atomic") | Unified Field Theory (Elemental) | [Quintessic Physics](Quintessic-Physics) | CORE |
 | [QM-E08](Quintessic-Physics#qm-e08--boundary-furnace--cycle-limit-observatory "Boundary Furnace / Cycle-Limit Observatory · CORE · Atomic") | Boundary Furnace / Cycle-Limit Observatory | [Quintessic Physics](Quintessic-Physics) | CORE |
 | [QM-E10](Quintessic-Physics#qm-e10--temperament-medicine "Temperament Medicine · STANDARD · Atomic") | Temperament Medicine | [Quintessic Physics](Quintessic-Physics) | STANDARD |
-| [QM-E15](Quintessic-Physics#qm-e15--aetheric-electrodynamics-fire-flow-dynamics "Aetheric Electrodynamics (Fire-Flow Dynamics) · STANDARD · Atomic") | Aetheric Electrodynamics (Fire-Flow Dynamics) | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QM-E17](Quintessic-Physics#qm-e17--complete-catalogue-complete-phase-codex "Complete Catalogue (Complete Phase Codex) · STANDARD · Atomic") | Complete Catalogue (Complete Phase Codex) | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QM-E18](Quintessic-Physics#qm-e18--aether-telegraphy-flow-signalling "Aether Telegraphy (Flow Signalling) · STANDARD · Atomic") | Aether Telegraphy (Flow Signalling) | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QM-E20](Quintessic-Physics#qm-e20--quintessic-warhead "Quintessic Warhead · STANDARD · Atomic") | Quintessic Warhead | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QM-E26](Quintessic-Physics#qm-e26--dissonance-weaponry "Dissonance Weaponry · UNCOMMON · Atomic") | Dissonance Weaponry | [Quintessic Physics](Quintessic-Physics) | UNCOMMON |
 | [QP02](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") | Quantum Mechanics Formalism | [Quantum Physics](Quantum-Physics) | CORE |
-| [QP03](Quantum-Physics#qp03--quantum-electrodynamics "Quantum Electrodynamics · CORE · Atomic") | Quantum Electrodynamics | [Quantum Physics](Quantum-Physics) | CORE |
 | [QP04](Quantum-Physics#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") | Particle Accelerator | [Quantum Physics](Quantum-Physics) | CORE |
 | [QP05](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") | Quantum Field Theory | [Quantum Physics](Quantum-Physics) | CORE |
 | [QP06](Quantum-Physics#qp06--standard-model-completion "Standard Model Completion · STANDARD · Atomic") | Standard Model Completion | [Quantum Physics](Quantum-Physics) | STANDARD |
@@ -547,7 +541,7 @@
 | [RC11](Relativity-and-Cosmology#rc11--gravitational-leakage-survey "Gravitational Leakage Survey · STANDARD · Space") | Gravitational Leakage Survey | [Relativity & Cosmology](Relativity-and-Cosmology) | STANDARD |
 | [RK06](Rocketry#rk06--space-station "Space Station · STANDARD · Space") | Space Station | [Rocketry](Rocketry) | STANDARD |
 | [RK07](Rocketry#rk07--reusable-launch-vehicle "Reusable Launch Vehicle · STANDARD · Space") | Reusable Launch Vehicle | [Rocketry](Rocketry) | STANDARD |
-| [RK08](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · STANDARD · Space") | Nuclear Thermal Rocket | [Rocketry](Rocketry) | STANDARD |
+| [RK08](Rocketry#rk08--nuclear-thermal-rocket "Nuclear Thermal Rocket · UNCOMMON · Space") | Nuclear Thermal Rocket | [Rocketry](Rocketry) | UNCOMMON |
 | [RK09](Rocketry#rk09--ion-drive "Ion Drive · STANDARD · Space") | Ion Drive | [Rocketry](Rocketry) | STANDARD |
 | [RK10](Rocketry#rk10--fusion-drive "Fusion Drive · STANDARD · Space") | Fusion Drive | [Rocketry](Rocketry) | STANDARD |
 | [RK11](Rocketry#rk11--solar-sail "Solar Sail · UNCOMMON · Space") | Solar Sail | [Rocketry](Rocketry) | UNCOMMON |
