@@ -2,6 +2,14 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.118 — Glass Without a Shore
+
+- **Glassmaking no longer needs a desert or coast tile.** It requires Kiln Construction and either Charcoal Production or a desert or coast tile: the two traditions of glass. Soda glass took its flux from natron and the ash of salt-loving plants of desert and shore (Egypt, Rome, Venice). Potash glass took it from wood ash: the forest glass of inland Europe (Theophilus, c. 1120: two parts beechwood ash to one of sand washed from a river), later Bohemian crystal. The silica was never the difficulty: river sand, crushed quartz pebbles and sandstone are found almost everywhere, and inland China made glass with lead and barium.
+- **Why:** a terrain condition cannot be met by trade, and Glassmaking opens the [Optics](Optics) focus and stands on every route to 152 rows (27 CORE): the Telescope, the Vacuum Tube, the Programmable Computer, nuclear fission, the quantum chain, Quantum Gravity Theory and Orbital Assembly. A civilisation with neither a desert nor a coast could not win in an atomic world, and in an elemental one only by Warp or Wormhole.
+- **In practice the gate is gone,** since Charcoal Production is a Primitive CORE row with no terrain condition; the shore keeps its story, not an advantage. Inland, the Lighthouse bonus does nothing, but opening the [Optics](Optics) focus is the row's benefit (v3.84). The tools read the row as Kiln Construction plus Charcoal Production, as they read every environmental alternative.
+- **Guarantee Rule 1** now says what v3.117 and this change make true: no terrain condition stands on the CORE path to Interstellar. Its only environmental conditions are iron in territory, which trade or conquest can supply, and a city of five.
+- ~544 breakthroughs.
+
 ## v3.117 — The Windmill, the Dry Country's Mill
 
 - **The industrial chain no longer needs a river.** Irrigation requires a "River or Water source", and through Canal Building and the Water Mill it stood on every route to the Workshop, the Blast Furnace, the Steam Engine and everything after them: 170 rows, among them Orbital Mechanics, whose Apollo Program enables spaceship parts. A civilisation without water could never win; in a light simulator run with Irrigation removed it won none of 300 games.
