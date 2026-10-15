@@ -2,9 +2,13 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.114 — Dialectical Thinking Removed
+
+- **PH08 Dialectical Thinking is removed**, by the rule that a row must justify its existence (v3.80). With Synthesis gone (v3.113) its only effect was ⟨Resting point for Influence with City-States is increased by [10]⟩, which Radio and Talking Drum Networks also grant, and no row needed it. Philosophy and the Arts keeps two UNCOMMON rows, Existentialism and Systems Thinking. ~545 breakthroughs.
+
 ## v3.113 — Experiment and Synthesis Removed
 
-- **Experiment and Synthesis are removed** from Scientific Method ([PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern")) and Dialectical Thinking ([PH08](Philosophy-and-the-Arts#ph08--dialectical-thinking "Dialectical Thinking · UNCOMMON · Early Modern")), and from [§7.0](Mechanical-Grounding)'s list of the fork's custom uniques. They were never part of the agreed design: two abilities written for the per-turn roll model ("spend Gold to boost one Revealed breakthrough's roll"; "once per era, re-roll one failed breakthrough") with no price, no size and no definition of a failed breakthrough, and no meaning in the discovery model's occurrence windows. [§7.0](Mechanical-Grounding) no longer counts its list: "one of these seven" had gone stale as the list grew.
+- **Experiment and Synthesis are removed** from Scientific Method ([PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern")) and Dialectical Thinking (PH08), and from [§7.0](Mechanical-Grounding)'s list of the fork's custom uniques. They were never part of the agreed design: two abilities written for the per-turn roll model ("spend Gold to boost one Revealed breakthrough's roll"; "once per era, re-roll one failed breakthrough") with no price, no size and no definition of a failed breakthrough, and no meaning in the discovery model's occurrence windows. [§7.0](Mechanical-Grounding) no longer counts its list: "one of these seven" had gone stale as the list grew.
 - **The Experimental Laboratory's spec is restored** on Scientific Method: [190/2; requires a **University** in this city; +2 Science; Scientist ×1]. The v3.100 merge copied the building's name without its brackets (the merge script's spec reader stopped before the opening bracket), leaving the Early Modern era's Science landmark with no cost or statistics. The values are those the power pass recorded: +2 Science and a Scientist slot (v3.80 kept the +2 as the era's landmark), the price and upkeep set by value in v3.90, and the University requirement added in v3.88.
 
 ## v3.112 — The FTL Endgame Redesign Written In

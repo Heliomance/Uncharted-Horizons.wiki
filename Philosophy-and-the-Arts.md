@@ -2,7 +2,7 @@
 
 **Available from:** [SO02](Social-Organization#so02--storytelling "Storytelling · CORE · Primitive") (Storytelling) + [SO03](Social-Organization#so03--tribal-law "Tribal Law · CORE · Primitive") (Tribal Law)
 
-**20 breakthroughs** — CORE 5 · STANDARD 7 · UNCOMMON 3 · UNIQUE 5 — Primitive – Atomic
+**19 breakthroughs** — CORE 5 · STANDARD 7 · UNCOMMON 2 · UNIQUE 5 — Primitive – Atomic
 
 **Builds on:** [Stonework](Stonework) (1) · [Observation](Observation) (2) · [Social Organization](Social-Organization) (9) · [Construction](Construction) (1) · [Mathematics](Mathematics) (3) · [Trade](Trade) (1) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1)
 
@@ -28,7 +28,6 @@
 | [CU06](#cu06--university) | University | CORE | Medieval | [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") (Printing Press) |
 | [CU11](#cu11--courtly-love-tradition) | Courtly Love Tradition | UNIQUE | Medieval | [CU03](#cu03--artistic-tradition "Artistic Tradition · STANDARD · Ancient") (Artistic Tradition) + [CU05](#cu05--theater "Theater · STANDARD · Classical") (Theater) + [SO06](Social-Organization#so06--codified-law "Codified Law · STANDARD · Ancient") (Codified Law) |
 | [PH04](#ph04--scientific-method) | Scientific Method | CORE | Early Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") |
-| [PH08](#ph08--dialectical-thinking) | Dialectical Thinking | UNCOMMON | Early Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") |
 | [CU07](#cu07--renaissance) | Renaissance | STANDARD | Early Modern | [CU06](#cu06--university "University · CORE · Medieval") + [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) + [TR05](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") |
 | [PH09](#ph09--existentialism) | Existentialism | UNCOMMON | Modern | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic — epistemology) |
 | [PH10](#ph10--information-theory) | Information Theory | CORE | Atomic | [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical") + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) |
@@ -57,7 +56,6 @@ flowchart LR
   n_PH14["PH14 The Enlightenment"]:::STANDARD
   n_PH04["PH04 Scientific Method"]:::CORE
   n_PH11["PH11 Systems Thinking"]:::UNCOMMON
-  n_PH08["PH08 Dialectical Thinking"]:::UNCOMMON
   n_PH09["PH09 Existentialism"]:::UNCOMMON
   n_PH10["PH10 Information Theory"]:::CORE
   n_PH12["PH12 Harmonious Inquiry"]:::UNIQUE
@@ -68,7 +66,6 @@ flowchart LR
   n_CU03 --> n_CU11
   n_CU05 --> n_CU11
   n_PH01 --> n_PH04
-  n_PH01 --> n_PH08
   n_CU06 --> n_CU07
   n_PH01 --> n_CU07
   n_PH01 --> n_PH09
@@ -86,7 +83,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 15 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 15 of these 19 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -137,7 +134,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Classical
 - **Prerequisites:** [O06](Observation#o06--natural-philosophy "Natural Philosophy · CORE · Classical")
 - **Unlocks:** ⟨Gifts of Gold to City-States generate [+25]% more Influence⟩ — the structured argument persuades. ⟨[+1 Science] from every specialist [in all cities]⟩; ⟨[-25]% enemy spy effectiveness [in all cities]⟩ (`<when espionage is enabled>`) — scepticism as defence: Aristotle's logic and his account of knowledge (Epistemology, merged here in v3.105).
-- **Leads to:** [MA07 Binary Mathematics](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern"), [MA13 Topology](Mathematics#ma13--topology "Topology · CORE · Modern"), [CU06 University](#cu06--university "University · CORE · Medieval"), [PH04 Scientific Method](#ph04--scientific-method "Scientific Method · CORE · Early Modern"), [PH08 Dialectical Thinking](#ph08--dialectical-thinking "Dialectical Thinking · UNCOMMON · Early Modern"), [CU07 Renaissance](#cu07--renaissance "Renaissance · STANDARD · Early Modern"), [PH09 Existentialism](#ph09--existentialism "Existentialism · UNCOMMON · Modern"), [PH10 Information Theory](#ph10--information-theory "Information Theory · CORE · Atomic"), [CU15 Scholastic Theology](#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval"), [MC13 Perpetual Motion Understanding](Mechanics#mc13--perpetual-motion-understanding "Perpetual Motion Understanding · RARE · Classical"), [CH15 Greek Alchemical Tradition](Chemistry#ch15--greek-alchemical-tradition "Greek Alchemical Tradition · RARE · Classical"), [OP09 Ibn al-Haytham's Optics](Optics#op09--ibn-al-haythams-optics "Ibn al-Haytham's Optics · RARE · Medieval"), [CP12 Sentient AI](Computing#cp12--sentient-ai "Sentient AI · RARE · Space")
+- **Leads to:** [MA07 Binary Mathematics](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern"), [MA13 Topology](Mathematics#ma13--topology "Topology · CORE · Modern"), [CU06 University](#cu06--university "University · CORE · Medieval"), [PH04 Scientific Method](#ph04--scientific-method "Scientific Method · CORE · Early Modern"), [CU07 Renaissance](#cu07--renaissance "Renaissance · STANDARD · Early Modern"), [PH09 Existentialism](#ph09--existentialism "Existentialism · UNCOMMON · Modern"), [PH10 Information Theory](#ph10--information-theory "Information Theory · CORE · Atomic"), [CU15 Scholastic Theology](#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval"), [MC13 Perpetual Motion Understanding](Mechanics#mc13--perpetual-motion-understanding "Perpetual Motion Understanding · RARE · Classical"), [CH15 Greek Alchemical Tradition](Chemistry#ch15--greek-alchemical-tradition "Greek Alchemical Tradition · RARE · Classical"), [OP09 Ibn al-Haytham's Optics](Optics#op09--ibn-al-haythams-optics "Ibn al-Haytham's Optics · RARE · Medieval"), [CP12 Sentient AI](Computing#cp12--sentient-ai "Sentient AI · RARE · Space")
 
 ### PH12 · Harmonious Inquiry
 
@@ -174,12 +171,6 @@ flowchart LR
 - **Unlocks:** ⟨[+25]% [Science] [in all cities]⟩ — Insight *is* science, so the design's game-changing bonus is this one legal unique. **Experimental Laboratory**ⁿ [190/2; requires a **University** in this city; +2 Science; Scientist ×1] — the experiment as institution (Empiricism, merged here in v3.100: Bacon's empiricism was the method).
 - **Notes:** Game-changing.
 - **Leads to:** [SO16 Public Education](Social-Organization#so16--public-education "Public Education · CORE · Early Modern"), [WA28 Drill and Discipline](Warfare#wa28--drill-and-discipline "Drill and Discipline · STANDARD · Early Modern"), [PH11 Systems Thinking](#ph11--systems-thinking "Systems Thinking · UNCOMMON · Atomic"), [PH14 The Enlightenment](#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern"), [MD05 Germ Theory](Medicine#md05--germ-theory "Germ Theory · CORE · Modern"), [MD15 Contagion Experiments](Medicine#md15--contagion-experiments "Contagion Experiments · CORE · Early Modern"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [CH05 Oxygen Theory](Chemistry#ch05--oxygen-theory "Oxygen Theory · CORE · Early Modern"), [CH19 Systematic Element Analysis](Chemistry#ch19--systematic-element-analysis "Systematic Element Analysis · CORE · Early Modern"), [CH21 Philosopher's Stone](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern")
-
-### PH08 · Dialectical Thinking
-
-- **Tier:** UNCOMMON · **Era:** Early Modern
-- **Prerequisites:** [PH01](#ph01--formal-logic "Formal Logic · CORE · Classical")
-- **Unlocks:** ⟨Resting point for Influence with City-States is increased by [10]⟩ — proposals reconciled.
 
 ### CU07 · Renaissance
 

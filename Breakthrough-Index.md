@@ -177,7 +177,6 @@
 | [Deep Shaft Mining](Mining#mi05--deep-shaft-mining "Deep Shaft Mining · CORE · Ancient") | MI05 | [Mining](Mining) | CORE | Ancient |
 | [Desalination](Water-Management#wm07--desalination "Desalination · STANDARD · Atomic") | WM07 | [Water Management](Water-Management) | STANDARD | Atomic |
 | [Dhow Monsoon Trading](Seafaring#sf16--dhow-monsoon-trading "Dhow Monsoon Trading · UNIQUE · Classical") | SF16 | [Seafaring](Seafaring) | UNIQUE | Classical |
-| [Dialectical Thinking](Philosophy-and-the-Arts#ph08--dialectical-thinking "Dialectical Thinking · UNCOMMON · Early Modern") | PH08 | [Philosophy and the Arts](Philosophy-and-the-Arts) | UNCOMMON | Early Modern |
 | [Digital Twins](Computing#cp20--digital-twins "Digital Twins · STANDARD · Space") | CP20 | [Computing](Computing) | STANDARD | Space |
 | [Direct-Current Stations](Electricity#el14--direct-current-stations "Direct-Current Stations · STANDARD · Modern") | EL14 | [Electricity](Electricity) | STANDARD | Modern |
 | [Dirigible/Airship](Aeronautics#ae02--dirigibleairship "Dirigible/Airship · STANDARD · Modern") | AE02 | [Aeronautics](Aeronautics) | STANDARD | Modern |

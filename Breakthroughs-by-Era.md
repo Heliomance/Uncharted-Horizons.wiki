@@ -237,7 +237,7 @@
 
 ## Early Modern
 
-50 breakthroughs.
+49 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -260,7 +260,6 @@
 | [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") | Binary Mathematics | [Mathematics](Mathematics) | CORE |
 | [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") | Non-Euclidean Geometry | [Mathematics](Mathematics) | CORE |
 | [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") | Scientific Method | [Philosophy and the Arts](Philosophy-and-the-Arts) | CORE |
-| [PH08](Philosophy-and-the-Arts#ph08--dialectical-thinking "Dialectical Thinking · UNCOMMON · Early Modern") | Dialectical Thinking | [Philosophy and the Arts](Philosophy-and-the-Arts) | UNCOMMON |
 | [CU07](Philosophy-and-the-Arts#cu07--renaissance "Renaissance · STANDARD · Early Modern") | Renaissance | [Philosophy and the Arts](Philosophy-and-the-Arts) | STANDARD |
 | [PH14](Philosophy-and-the-Arts#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern") | The Enlightenment | [Philosophy and the Arts](Philosophy-and-the-Arts) | STANDARD |
 | [MD04](Medicine#md04--vaccination "Vaccination · STANDARD · Early Modern") | Vaccination | [Medicine](Medicine) | STANDARD |

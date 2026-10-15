@@ -412,7 +412,7 @@
 
 ## UNCOMMON
 
-57 breakthroughs.
+56 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -437,7 +437,6 @@
 | [CO09](Construction#co09--suspension-bridge "Suspension Bridge · UNCOMMON · Medieval") | Suspension Bridge | [Construction](Construction) | Medieval |
 | [WM12](Water-Management#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval") | Tidal Mill | [Water Management](Water-Management) | Medieval |
 | [FA09](Farming#fa09--greenhouse-cultivation "Greenhouse Cultivation · UNCOMMON · Early Modern") | Greenhouse Cultivation | [Farming](Farming) | Early Modern |
-| [PH08](Philosophy-and-the-Arts#ph08--dialectical-thinking "Dialectical Thinking · UNCOMMON · Early Modern") | Dialectical Thinking | [Philosophy and the Arts](Philosophy-and-the-Arts) | Early Modern |
 | [PH09](Philosophy-and-the-Arts#ph09--existentialism "Existentialism · UNCOMMON · Modern") | Existentialism | [Philosophy and the Arts](Philosophy-and-the-Arts) | Modern |
 | [MD08](Medicine#md08--prosthetics "Prosthetics · UNCOMMON · Modern") | Prosthetics | [Medicine](Medicine) | Modern |
 | [TR10](Trade#tr10--futures-market "Futures Market · UNCOMMON · Modern") | Futures Market | [Trade](Trade) | Modern |
