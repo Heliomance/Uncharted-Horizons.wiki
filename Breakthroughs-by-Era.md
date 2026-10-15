@@ -223,7 +223,7 @@
 | [CU15](Philosophy-and-the-Arts#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval") | Scholastic Theology | [Philosophy and the Arts](Philosophy-and-the-Arts) | STANDARD |
 | [TR05](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") | Letter of Credit | [Trade](Trade) | STANDARD |
 | [WM12](Water-Management#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval") | Tidal Mill | [Water Management](Water-Management) | UNCOMMON |
-| [MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval") | Windmill | [Mechanics](Mechanics) | STANDARD |
+| [MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval") | Windmill | [Mechanics](Mechanics) | CORE |
 | [MC05](Mechanics#mc05--clockwork "Clockwork · CORE · Medieval") | Clockwork | [Mechanics](Mechanics) | CORE |
 | [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") | Printing Press | [Mechanics](Mechanics) | CORE |
 | [MC15](Mechanics#mc15--mainspring-energy-storage "Mainspring Energy Storage · RARE · Medieval") | Mainspring Energy Storage | [Mechanics](Mechanics) | RARE |

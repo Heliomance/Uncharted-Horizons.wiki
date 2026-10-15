@@ -2,7 +2,7 @@
 
 Because this mod **replaces the science tech tree** with the Focus/Insight/breakthrough system while leaving Unciv's Policy and Religion systems untouched, every wonder, building, tile improvement, and unit that Civ V/Unciv normally gates behind a *technology* must instead be gated behind a **breakthrough** — otherwise it would be available from turn one or never at all. (Policy branches need no such treatment: they unlock by **era**, and eras are reached by discovering breakthroughs, so they remain reachable automatically.)
 
-The tables below assign every base-game object (wonders, buildings, tile improvements, and units) from the *Civ V – Gods & Kings* ruleset to the breakthrough that should unlock it. The middle column records the object's original Unciv `requiredTech` for provenance; the assignment picks the breakthrough that best matches that tech's era and theme. Where a breakthrough already names the building in its Unlocks column (e.g. [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") Granary, [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") Water Mill, [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") Observatory, [SF08](Seafaring#sf08--compass "Compass · CORE · Medieval") Harbor, [MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval") Windmill, [ES06](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic") Nuclear Plant), this table simply confirms that pairing.
+The tables below assign every base-game object (wonders, buildings, tile improvements, and units) from the *Civ V – Gods & Kings* ruleset to the breakthrough that should unlock it. The middle column records the object's original Unciv `requiredTech` for provenance; the assignment picks the breakthrough that best matches that tech's era and theme. Where a breakthrough already names the building in its Unlocks column (e.g. [CO01](Construction#co01--mud-brick-construction "Mud Brick Construction · CORE · Primitive") Granary, [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") Water Mill, [OP03](Optics#op03--telescope "Telescope · CORE · Early Modern") Observatory, [SF08](Seafaring#sf08--compass "Compass · CORE · Medieval") Harbor, [MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval") Windmill, [ES06](Energy-Systems#es06--nuclear-fission-plant "Nuclear Fission Plant · CORE · Atomic") Nuclear Plant), this table simply confirms that pairing.
 
 ## World Wonders
 
@@ -117,7 +117,7 @@ The tables below assign every base-game object (wonders, buildings, tile improve
 | Constabulary | Banking | **[SO16](Social-Organization#so16--public-education "Public Education · CORE · Early Modern")** |
 | Theatre | Printing Press | **[CU07](Philosophy-and-the-Arts#cu07--renaissance "Renaissance · STANDARD · Early Modern")** |
 | Seaport | Navigation | **[SF19](Seafaring#sf19--longitude "Longitude · STANDARD · Early Modern")** |
-| Windmill | Economics | **[MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval")** |
+| Windmill | Economics | **[MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval")** |
 | Coffee House | Economics | **[SO11](Social-Organization#so11--banking "Banking · CORE · Medieval")** |
 | Arsenal | Metallurgy | **[CO25](Construction#co25--star-fort "Star Fort · STANDARD · Early Modern")** |
 | Museum | Archaeology | **[PH14](Philosophy-and-the-Arts#ph14--the-enlightenment "The Enlightenment · STANDARD · Early Modern")** |

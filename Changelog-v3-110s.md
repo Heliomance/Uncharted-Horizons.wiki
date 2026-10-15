@@ -2,6 +2,16 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.117 — The Windmill, the Dry Country's Mill
+
+- **The industrial chain no longer needs a river.** Irrigation requires a "River or Water source", and through Canal Building and the Water Mill it stood on every route to the Workshop, the Blast Furnace, the Steam Engine and everything after them: 170 rows, among them Orbital Mechanics, whose Apollo Program enables spaceship parts. A civilisation without water could never win; in a light simulator run with Irrigation removed it won none of 300 games.
+- **The Windmill is the alternative.** It now requires Gearing and Weaving (the sails' cloth) instead of Sail Invention, which needed the Raft's coast or river, and it is CORE, like the Water Mill it stands in for, so the industrial chain keeps an all-CORE route without water. Crank and Connecting Rod (the Workshop), the Blast Furnace, Plate Armour and the Steam Engine each take the Water Mill or the Windmill. History is strongest for the crank (the Dutch wind-powered sawmill of the 1590s) and the Steam Engine (the Zaan's industrial windmills); bellows and hammers ran on water, or in dry country on animals, which have no row.
+- **Irrigation now gates 21 rows**, nearly all bound to water by nature: the [Water Management](Water-Management) focus, the water UNIQUEs, Hydroponics and Vertical Farming, and Miasma Engineering, plus the optional Early Steam chain, whose Hero's Aeolipile needs Canal Building. Guarantee Rule 8 now names both mills.
+- **The Windmill can be had from the Ancient era**, two eras early, because Gearing is labelled Ancient; as a CORE row it reveals itself then, at the era premium.
+- **Measured** (familiar world): against v3.116, victory medians within one turn, with 5 unfinished games against 3 of 900, all STANDARD build-list ideas that never occurred. A civilisation without water (Irrigation removed) wins 299 of 300 expert games, at the same median as with water.
+- **Not yet fixed:** Glassmaking's "Desert or Coast tile in territory" still bars a civilisation with neither from the [Optics](Optics) focus, electronics and most FTL methods (152 rows).
+- ~544 breakthroughs (CORE ~142).
+
 ## v3.116 — The University Before the Press; Comparative Anatomy Merged
 
 - **The University no longer requires the Printing Press.** Bologna (1088), Paris and Oxford came three centuries before Gutenberg, so the requirement ran history backwards. The University now needs Writing and Formal Logic, the grammar and logic its arts course was built on. It can therefore be had from the Classical era, one era early at the era premium, alongside the first schools of higher learning (Nalanda; Constantinople, 425; al-Qarawiyyin, 859; al-Azhar, 970). Its era stays Medieval.

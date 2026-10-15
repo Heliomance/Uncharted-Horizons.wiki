@@ -660,7 +660,7 @@
 | [Weather Prediction](Observation#o02--weather-prediction "Weather Prediction · STANDARD · Primitive") | O02 | [Observation](Observation) | STANDARD | Primitive |
 | [Weaving](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") | TX01 | [Textiles & Materials](Textiles-and-Materials) | CORE | Primitive |
 | [Wheel](Mechanics#mc01--wheel "Wheel · CORE · Primitive") | MC01 | [Mechanics](Mechanics) | CORE | Primitive |
-| [Windmill](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval") | MC04 | [Mechanics](Mechanics) | STANDARD | Medieval |
+| [Windmill](Mechanics#mc04--windmill "Windmill · CORE · Medieval") | MC04 | [Mechanics](Mechanics) | CORE | Medieval |
 | [Wireless Transmission](Electricity#el09--wireless-transmission "Wireless Transmission · STANDARD · Modern") | EL09 | [Electricity](Electricity) | STANDARD | Modern |
 | [Wood Gas Production](Mining#mi13--wood-gas-production "Wood Gas Production · STANDARD · Early Modern") | MI13 | [Mining](Mining) | STANDARD | Early Modern |
 | [Writing](Social-Organization#so04--writing "Writing · CORE · Ancient") | SO04 | [Social Organization](Social-Organization) | CORE | Ancient |

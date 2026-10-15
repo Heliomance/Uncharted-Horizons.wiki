@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.116 – v3.110
+## v3.117 – v3.110
 
+- [v3.117 — The Windmill, the Dry Country's Mill](Changelog-v3-110s#v3117--the-windmill-the-dry-countrys-mill)
 - [v3.116 — The University Before the Press; Comparative Anatomy Merged](Changelog-v3-110s#v3116--the-university-before-the-press-comparative-anatomy-merged)
 - [v3.115 — Sixteen Missing Enablers](Changelog-v3-110s#v3115--sixteen-missing-enablers)
 - [v3.114 — Dialectical Thinking Removed](Changelog-v3-110s#v3114--dialectical-thinking-removed)

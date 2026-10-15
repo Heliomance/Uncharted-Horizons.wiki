@@ -2,7 +2,7 @@
 
 ## CORE
 
-141 breakthroughs.
+142 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -70,6 +70,7 @@
 | [SF08](Seafaring#sf08--compass "Compass · CORE · Medieval") | Compass | [Seafaring](Seafaring) | Medieval |
 | [WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval") | Gunpowder | [Warfare](Warfare) | Medieval |
 | [CU06](Philosophy-and-the-Arts#cu06--university "University · CORE · Medieval") | University | [Philosophy and the Arts](Philosophy-and-the-Arts) | Medieval |
+| [MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval") | Windmill | [Mechanics](Mechanics) | Medieval |
 | [MC05](Mechanics#mc05--clockwork "Clockwork · CORE · Medieval") | Clockwork | [Mechanics](Mechanics) | Medieval |
 | [MC06](Mechanics#mc06--printing-press "Printing Press · CORE · Medieval") | Printing Press | [Mechanics](Mechanics) | Medieval |
 | [MC19](Mechanics#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval") | Crank and Connecting Rod | [Mechanics](Mechanics) | Medieval |
@@ -150,7 +151,7 @@
 
 ## STANDARD
 
-254 breakthroughs.
+253 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -201,7 +202,6 @@
 | [WA27](Warfare#wa27--stirrup "Stirrup · STANDARD · Medieval") | Stirrup | [Warfare](Warfare) | Medieval |
 | [CU15](Philosophy-and-the-Arts#cu15--scholastic-theology "Scholastic Theology · STANDARD · Medieval") | Scholastic Theology | [Philosophy and the Arts](Philosophy-and-the-Arts) | Medieval |
 | [TR05](Trade#tr05--letter-of-credit "Letter of Credit · STANDARD · Medieval") | Letter of Credit | [Trade](Trade) | Medieval |
-| [MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval") | Windmill | [Mechanics](Mechanics) | Medieval |
 | [MC16](Mechanics#mc16--clockwork-automaton "Clockwork Automaton · STANDARD · Medieval") | Clockwork Automaton | [Mechanics](Mechanics) | Medieval |
 | [TH14](Thermodynamics#th14--atmospheric-engine "Atmospheric Engine · STANDARD · Medieval") | Atmospheric Engine | [Thermodynamics](Thermodynamics) | Medieval |
 | [O15](Observation#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern") | Mechanical Weather Predictor | [Observation](Observation) | Early Modern |

@@ -4,8 +4,8 @@
 |---|---|
 | Focus Areas | 35 (5 starting + 31 unlockable) |
 | Total Breakthroughs | ~544 |
-| CORE Breakthroughs | ~141 |
-| STANDARD Breakthroughs | ~254 |
+| CORE Breakthroughs | ~142 |
+| STANDARD Breakthroughs | ~253 |
 | UNCOMMON Breakthroughs | ~56 |
 | RARE Breakthroughs | ~39 |
 | UNIQUE Breakthroughs | ~54 |
@@ -36,9 +36,9 @@
 | Primitive | 23 | 7 | 6 | 1 | 12 | 49 |
 | Ancient | 23 | 15 | 5 | 4 | 27 | 74 |
 | Classical | 8 | 13 | 6 | 5 | 10 | 42 |
-| Medieval | 15 | 15 | 3 | 3 | 5 | 41 |
+| Medieval | 16 | 14 | 3 | 3 | 5 | 41 |
 | Early Modern | 19 | 26 | 1 | 3 | 0 | 49 |
 | Modern | 26 | 46 | 8 | 1 | 0 | 81 |
 | Atomic | 24 | 36 | 16 | 10 | 0 | 86 |
 | Space | 3 | 96 | 11 | 12 | 0 | 122 |
-| **Total** | **141** | **254** | **56** | **39** | **54** | **544** |
+| **Total** | **142** | **253** | **56** | **39** | **54** | **544** |

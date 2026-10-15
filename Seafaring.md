@@ -8,7 +8,7 @@
 
 **Builds on:** [Foraging](Foraging) (1) · [Stonework](Stonework) (1) · [Observation](Observation) (3) · [Metallurgy](Metallurgy) (3) · [Construction](Construction) (3) · [Warfare](Warfare) (1) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Mechanics](Mechanics) (2) · [Nuclear Physics](Nuclear-Physics) (1) · [Quintessic Physics](Quintessic-Physics) (1) · [Aeronautics](Aeronautics) (1)
 
-**Leads into:** [Observation](Observation) (1) · [Warfare](Warfare) (2) · [Mechanics](Mechanics) (1) · [Aeronautics](Aeronautics) (1)
+**Leads into:** [Observation](Observation) (1) · [Warfare](Warfare) (2) · [Aeronautics](Aeronautics) (1)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -105,7 +105,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Ancient
 - **Prerequisites:** [SF02](#sf02--dugout-canoe "Dugout Canoe · CORE · Primitive") + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") (Weaving)
 - **Unlocks:** **Lighthouse**; **The Great Lighthouse** (world wonder); ⟨[+1] Movement &lt;for [Embarked] units>⟩ (sail on the transports). **Port**ⁿ [40/1; +1 Gold; ⟨[+1 Gold] from [Water resource] tiles [in this city]⟩; ⟨Must be next to [Coast]⟩] — the sea pays before it connects (over-water connection arrives with the Harbor, [SF08](#sf08--compass "Compass · CORE · Medieval")); the Phoenicians traded as soon as they sailed (Maritime Trade, merged here in v3.102).
-- **Leads to:** [SF04 Celestial Navigation](#sf04--celestial-navigation "Celestial Navigation · CORE · Ancient"), [SF05 Trireme/Galley Construction](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical"), [SF07 Viking Longship](#sf07--viking-longship "Viking Longship · UNIQUE · Medieval"), [MC04 Windmill](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval")
+- **Leads to:** [SF04 Celestial Navigation](#sf04--celestial-navigation "Celestial Navigation · CORE · Ancient"), [SF05 Trireme/Galley Construction](#sf05--triremegalley-construction "Trireme/Galley Construction · STANDARD · Classical"), [SF07 Viking Longship](#sf07--viking-longship "Viking Longship · UNIQUE · Medieval")
 
 ### SF04 · Celestial Navigation
 

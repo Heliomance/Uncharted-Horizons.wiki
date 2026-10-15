@@ -87,7 +87,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Classical
 - **Prerequisites:** [WM01](#wm01--canal-building "Canal Building · CORE · Ancient") + [MC03](Mechanics#mc03--gearing "Gearing · CORE · Ancient") (Gearing)
 - **Unlocks:** **Water Mill**. *Also discoverable through [Energy Systems](Energy-Systems).*
-- **Notes:** Absorbs the former ES01 (Water Wheel), which duplicated it.
+- **Notes:** Absorbs the former ES01 (Water Wheel), which duplicated it. Its alternative on the industrial chain, for a civilisation without a river or water source, is the Windmill ([MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval"), v3.117).
 - **Leads to:** [ME08 Blast Furnace](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval"), [ME18 Plate Armour](Metallurgy#me18--plate-armour "Plate Armour · CORE · Medieval"), [WM12 Tidal Mill](#wm12--tidal-mill "Tidal Mill · UNCOMMON · Medieval"), [MC08 Steam Engine](Mechanics#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [MC19 Crank and Connecting Rod](Mechanics#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")
 
 ### WM06 · Dam Construction

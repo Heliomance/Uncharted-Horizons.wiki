@@ -6,7 +6,7 @@
 
 **Builds on:** [Fire](Fire) (1) · [Foraging](Foraging) (3) · [Animal Husbandry](Animal-Husbandry) (1) · [Trade](Trade) (1) · [Water Management](Water-Management) (1) · [Mechanics](Mechanics) (1) · [Chemistry](Chemistry) (2)
 
-**Leads into:** [Metallurgy](Metallurgy) (1) · [Construction](Construction) (1) · [Seafaring](Seafaring) (1) · [Mechanics](Mechanics) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Aeronautics](Aeronautics) (3)
+**Leads into:** [Metallurgy](Metallurgy) (1) · [Construction](Construction) (1) · [Seafaring](Seafaring) (1) · [Mechanics](Mechanics) (2) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Aeronautics](Aeronautics) (3)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -57,7 +57,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Primitive
 - **Prerequisites:** [G01](Foraging#g01--plant-identification "Plant Identification · CORE · Primitive") or [AH02](Animal-Husbandry#ah02--herd-animal-domestication "Herd Animal Domestication · CORE · Primitive")
 - **Unlocks:** **Weaver**ⁿ [10/0; +1 Gold]. Cloth, sails ([SF03](Seafaring#sf03--sail-invention "Sail Invention · CORE · Ancient")) and leather for the bellows ([ME-B](Metallurgy#me-b--bellows "Bellows · CORE · Ancient")). Wool spun and worn: ⟨[+1 Production] from [Sheep] tiles [in all cities]⟩; ⟨[+1 Happiness] in cities on [Tundra] tiles⟩ (Wool Processing, merged here in v3.101).
-- **Leads to:** [ME-B Bellows](Metallurgy#me-b--bellows "Bellows · CORE · Ancient"), [CO09 Suspension Bridge](Construction#co09--suspension-bridge "Suspension Bridge · UNCOMMON · Medieval"), [SF03 Sail Invention](Seafaring#sf03--sail-invention "Sail Invention · CORE · Ancient"), [TX02 Dyeing](#tx02--dyeing "Dyeing · STANDARD · Ancient"), [TX03 Silk Production](#tx03--silk-production "Silk Production · UNIQUE · Ancient"), [TX05 Cotton Gin](#tx05--cotton-gin "Cotton Gin · STANDARD · Early Modern"), [TX10 Paper Making](#tx10--paper-making "Paper Making · CORE · Ancient"), [TX11 Tapa Cloth Tradition](#tx11--tapa-cloth-tradition "Tapa Cloth Tradition · UNIQUE · Primitive"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
+- **Leads to:** [ME-B Bellows](Metallurgy#me-b--bellows "Bellows · CORE · Ancient"), [CO09 Suspension Bridge](Construction#co09--suspension-bridge "Suspension Bridge · UNCOMMON · Medieval"), [SF03 Sail Invention](Seafaring#sf03--sail-invention "Sail Invention · CORE · Ancient"), [TX02 Dyeing](#tx02--dyeing "Dyeing · STANDARD · Ancient"), [TX03 Silk Production](#tx03--silk-production "Silk Production · UNIQUE · Ancient"), [TX05 Cotton Gin](#tx05--cotton-gin "Cotton Gin · STANDARD · Early Modern"), [TX10 Paper Making](#tx10--paper-making "Paper Making · CORE · Ancient"), [TX11 Tapa Cloth Tradition](#tx11--tapa-cloth-tradition "Tapa Cloth Tradition · UNIQUE · Primitive"), [MC04 Windmill](Mechanics#mc04--windmill "Windmill · CORE · Medieval"), [AE01 Hot Air Balloon](Aeronautics#ae01--hot-air-balloon "Hot Air Balloon · STANDARD · Early Modern"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
 
 ### TX02 · Dyeing
 

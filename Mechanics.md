@@ -4,11 +4,11 @@
 
 *Also reachable in this focus (dual-path; home focus in parentheses): Mechanical Weather Predictor ([O15](Observation#o15--mechanical-weather-predictor "Mechanical Weather Predictor · STANDARD · Early Modern"), from [Observation](Observation)); Stirling Engine Mastery ([TH08](Thermodynamics#th08--stirling-engine-mastery "Stirling Engine Mastery · STANDARD · Early Modern"), from [Thermodynamics](Thermodynamics)).*
 
-**18 breakthroughs** — CORE 8 · STANDARD 6 · RARE 4 — Primitive – Atomic
+**18 breakthroughs** — CORE 9 · STANDARD 5 · RARE 4 — Primitive – Atomic
 
-**Builds on:** [Fire](Fire) (1) · [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (3) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Textiles & Materials](Textiles-and-Materials) (1) · [Water Management](Water-Management) (3) · [Chemistry](Chemistry) (3) · [Electronics](Electronics) (1) · [Computing](Computing) (1)
+**Builds on:** [Fire](Fire) (1) · [Stonework](Stonework) (1) · [Social Organization](Social-Organization) (2) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (4) · [Mathematics](Mathematics) (3) · [Philosophy and the Arts](Philosophy-and-the-Arts) (2) · [Textiles & Materials](Textiles-and-Materials) (2) · [Water Management](Water-Management) (3) · [Chemistry](Chemistry) (3) · [Electronics](Electronics) (1) · [Computing](Computing) (1)
 
-**Leads into:** [Observation](Observation) (1) · [Social Organization](Social-Organization) (1) · [Mining](Mining) (1) · [Construction](Construction) (2) · [Seafaring](Seafaring) (2) · [Warfare](Warfare) (4) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Medicine](Medicine) (1) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (6) · [Electricity](Electricity) (1) · [Electronics](Electronics) (2) · [Computing](Computing) (1) · [Quintessic Physics](Quintessic-Physics) (2) · [Quantum Physics](Quantum-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Aeronautics](Aeronautics) (4) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (2)
+**Leads into:** [Observation](Observation) (1) · [Social Organization](Social-Organization) (1) · [Mining](Mining) (1) · [Metallurgy](Metallurgy) (2) · [Construction](Construction) (2) · [Seafaring](Seafaring) (2) · [Warfare](Warfare) (4) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Medicine](Medicine) (1) · [Trade](Trade) (1) · [Textiles & Materials](Textiles-and-Materials) (1) · [Water Management](Water-Management) (1) · [Thermodynamics](Thermodynamics) (6) · [Electricity](Electricity) (1) · [Electronics](Electronics) (2) · [Computing](Computing) (1) · [Quintessic Physics](Quintessic-Physics) (2) · [Quantum Physics](Quantum-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Aeronautics](Aeronautics) (4) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (2)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -18,11 +18,11 @@
 |---|---|---|---|---|
 | [MC01](#mc01--wheel) | Wheel | CORE | Primitive | [S01](Stonework#s01--tool-knapping "Tool Knapping · CORE · Primitive") (Tool Knapping) |
 | [MC03](#mc03--gearing) | Gearing | CORE | Ancient | [MC01](#mc01--wheel "Wheel · CORE · Primitive") + [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient") (Geometry) |
-| [MC04](#mc04--windmill) | Windmill | STANDARD | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [SF03](Seafaring#sf03--sail-invention "Sail Invention · CORE · Ancient") (Sail — wind/fabric knowledge) |
+| [MC04](#mc04--windmill) | Windmill | CORE | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") (Weaving — the sails' cloth) |
 | [MC05](#mc05--clockwork) | Clockwork | CORE | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
 | [MC06](#mc06--printing-press) | Printing Press | CORE | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [TX10](Textiles-and-Materials#tx10--paper-making "Paper Making · CORE · Ancient") (Paper Making) + [SO04](Social-Organization#so04--writing "Writing · CORE · Ancient") (Writing) |
 | [MC07](#mc07--heros-aeolipile-early-steam) | Hero's Aeolipile (Early Steam) | RARE | Classical | [F01](Fire#f01--controlled-fire "Controlled Fire · CORE · Primitive") + [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [WM01](Water-Management#wm01--canal-building "Canal Building · CORE · Ancient") |
-| [MC08](#mc08--steam-engine) | Steam Engine | CORE | Early Modern | [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") (Blast Furnace — coal or charcoal) + [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") (Water Mill) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the air-pump physics of Boyle and Papin) |
+| [MC08](#mc08--steam-engine) | Steam Engine | CORE | Early Modern | [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") (Blast Furnace — coal or charcoal) + ([WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") or [MC04](#mc04--windmill "Windmill · CORE · Medieval") — the millwright's gearing and shafts) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the air-pump physics of Boyle and Papin) |
 | [MC09](#mc09--internal-combustion-engine) | Internal Combustion Engine | CORE | Modern | [MC08](#mc08--steam-engine "Steam Engine · CORE · Early Modern") + (([MI07](Mining#mi07--petroleum-discovery "Petroleum Discovery · CORE · Early Modern") + [CH09](Chemistry#ch09--petrochemistry "Petrochemistry · STANDARD · Modern")) or ([CH04](Chemistry#ch04--distillation "Distillation · CORE · Medieval") + [CH07](Chemistry#ch07--organic-chemistry "Organic Chemistry · CORE · Modern"))) |
 | [MC10](#mc10--precision-machining) | Precision Machining | CORE | Early Modern | [MC05](#mc05--clockwork "Clockwork · CORE · Medieval") + [ME05](Metallurgy#me05--steel-production "Steel Production · CORE · Classical") (Steel) |
 | [MC11](#mc11--assembly-line) | Assembly Line | STANDARD | Modern | [MC10](#mc10--precision-machining "Precision Machining · CORE · Early Modern") + [SO05](Social-Organization#so05--specialization-of-labor "Specialization of Labor · CORE · Ancient") (Specialization) |
@@ -33,7 +33,7 @@
 | [MC16](#mc16--clockwork-automaton) | Clockwork Automaton | STANDARD | Medieval | [MC15](#mc15--mainspring-energy-storage "Mainspring Energy Storage · RARE · Medieval") + [MC05](#mc05--clockwork "Clockwork · CORE · Medieval") |
 | [MC17](#mc17--spring-powered-vehicle) | Spring-Powered Vehicle | STANDARD | Early Modern | [MC15](#mc15--mainspring-energy-storage "Mainspring Energy Storage · RARE · Medieval") + [MC01](#mc01--wheel "Wheel · CORE · Primitive") (Wheel) |
 | [MC18](#mc18--clockwork-analytical-engine) | Clockwork Analytical Engine | STANDARD | Early Modern | [MC16](#mc16--clockwork-automaton "Clockwork Automaton · STANDARD · Medieval") + [MC14](#mc14--babbage-mechanical-computer "Babbage Mechanical Computer · RARE · Early Modern") (Babbage) + [MA07](Mathematics#ma07--binary-mathematics "Binary Mathematics · CORE · Early Modern") (Binary Math) |
-| [MC19](#mc19--crank-and-connecting-rod) | Crank and Connecting Rod | CORE | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") (Water Mill) |
+| [MC19](#mc19--crank-and-connecting-rod) | Crank and Connecting Rod | CORE | Medieval | [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + ([WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") or [MC04](#mc04--windmill "Windmill · CORE · Medieval") — a water or wind mill to turn the crank) |
 
 ## Prerequisite map
 
@@ -41,7 +41,10 @@
 flowchart LR
   n_MC01["MC01 Wheel"]:::CORE
   n_MC03["MC03 Gearing"]:::CORE
-  n_MC04["MC04 Windmill"]:::STANDARD
+  n_MC04["MC04 Windmill"]:::CORE
+  n_MC08["MC08 Steam Engine"]:::CORE
+  n_MC09["MC09 Internal Combustion Engine"]:::CORE
+  n_MC19["MC19 Crank and Connecting Rod"]:::CORE
   n_MC05["MC05 Clockwork"]:::CORE
   n_MC10["MC10 Precision Machining"]:::CORE
   n_MC11["MC11 Assembly Line"]:::STANDARD
@@ -54,14 +57,12 @@ flowchart LR
   n_MC06["MC06 Printing Press"]:::CORE
   n_MC07["MC07 Hero's Aeolipile (Early Steam)"]:::RARE
   n_MC13["MC13 Perpetual Motion Understanding"]:::RARE
-  n_MC19["MC19 Crank and Connecting Rod"]:::CORE
-  n_MC08["MC08 Steam Engine"]:::CORE
-  n_MC09["MC09 Internal Combustion Engine"]:::CORE
   n_MC01 --> n_MC03
   n_MC03 --> n_MC04
   n_MC03 --> n_MC05
   n_MC03 --> n_MC06
   n_MC03 --> n_MC07
+  n_MC04 -.-> n_MC08
   n_MC08 --> n_MC09
   n_MC05 --> n_MC10
   n_MC10 --> n_MC11
@@ -77,6 +78,7 @@ flowchart LR
   n_MC16 --> n_MC18
   n_MC14 --> n_MC18
   n_MC03 --> n_MC19
+  n_MC04 -.-> n_MC19
   classDef CORE fill:#dbeafe,stroke:#1d4ed8,color:#0b1b3b
   classDef STANDARD fill:#f1f5f9,stroke:#64748b,color:#0f172a
   classDef UNCOMMON fill:#dcfce7,stroke:#15803d,color:#052e16
@@ -100,13 +102,15 @@ flowchart LR
 - **Tier:** CORE · **Era:** Ancient
 - **Prerequisites:** [MC01](#mc01--wheel "Wheel · CORE · Primitive") + [MA01](Mathematics#ma01--geometry "Geometry · CORE · Ancient") (Geometry)
 - **Unlocks:** ⟨[-25]% construction time for [Mine] improvements⟩ — geared hoists and windlasses sink the shafts faster. Gears turn everything that follows; the Workshop comes with the crank that turns their motion to work ([MC19](#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")). ⟨[-25]% construction time for [Farm] improvements⟩ — the seed drill is a geared machine, Han-era in China (Mechanical Seed Drill, merged here in v3.101). ⟨[+10]% Production when constructing [All] wonders [in all cities]⟩ — the crane lifts what the arm cannot: lever, pulley and gear together, as in Hellenistic mechanics (Lever and Pulley, merged here in v3.102).
-- **Leads to:** [O10 Antikythera-Style Mechanism](Observation#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [WA09 Crossbow](Warfare#wa09--crossbow "Crossbow · STANDARD · Medieval"), [WA17 Repeating Crossbow (Chu-Ko-Nu)](Warfare#wa17--repeating-crossbow-chu-ko-nu "Repeating Crossbow (Chu-Ko-Nu) · RARE · Medieval"), [MD08 Prosthetics](Medicine#md08--prosthetics "Prosthetics · UNCOMMON · Modern"), [TX05 Cotton Gin](Textiles-and-Materials#tx05--cotton-gin "Cotton Gin · STANDARD · Early Modern"), [WM05 Water Mill](Water-Management#wm05--water-mill "Water Mill · CORE · Classical"), [MC04 Windmill](#mc04--windmill "Windmill · STANDARD · Medieval"), [MC05 Clockwork](#mc05--clockwork "Clockwork · CORE · Medieval"), [MC06 Printing Press](#mc06--printing-press "Printing Press · CORE · Medieval"), [MC07 Hero's Aeolipile (Early Steam)](#mc07--heros-aeolipile-early-steam "Hero's Aeolipile (Early Steam) · RARE · Classical"), [MC13 Perpetual Motion Understanding](#mc13--perpetual-motion-understanding "Perpetual Motion Understanding · RARE · Classical"), [MC19 Crank and Connecting Rod](#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval"), [TH03 Turbine Design](Thermodynamics#th03--turbine-design "Turbine Design · CORE · Modern"), [TH14 Atmospheric Engine](Thermodynamics#th14--atmospheric-engine "Atmospheric Engine · STANDARD · Medieval"), [AE05 Helicopter](Aeronautics#ae05--helicopter "Helicopter · STANDARD · Modern"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
+- **Leads to:** [O10 Antikythera-Style Mechanism](Observation#o10--antikythera-style-mechanism "Antikythera-Style Mechanism · RARE · Classical"), [SF13 Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern"), [WA09 Crossbow](Warfare#wa09--crossbow "Crossbow · STANDARD · Medieval"), [WA17 Repeating Crossbow (Chu-Ko-Nu)](Warfare#wa17--repeating-crossbow-chu-ko-nu "Repeating Crossbow (Chu-Ko-Nu) · RARE · Medieval"), [MD08 Prosthetics](Medicine#md08--prosthetics "Prosthetics · UNCOMMON · Modern"), [TX05 Cotton Gin](Textiles-and-Materials#tx05--cotton-gin "Cotton Gin · STANDARD · Early Modern"), [WM05 Water Mill](Water-Management#wm05--water-mill "Water Mill · CORE · Classical"), [MC04 Windmill](#mc04--windmill "Windmill · CORE · Medieval"), [MC05 Clockwork](#mc05--clockwork "Clockwork · CORE · Medieval"), [MC06 Printing Press](#mc06--printing-press "Printing Press · CORE · Medieval"), [MC07 Hero's Aeolipile (Early Steam)](#mc07--heros-aeolipile-early-steam "Hero's Aeolipile (Early Steam) · RARE · Classical"), [MC13 Perpetual Motion Understanding](#mc13--perpetual-motion-understanding "Perpetual Motion Understanding · RARE · Classical"), [MC19 Crank and Connecting Rod](#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval"), [TH03 Turbine Design](Thermodynamics#th03--turbine-design "Turbine Design · CORE · Modern"), [TH14 Atmospheric Engine](Thermodynamics#th14--atmospheric-engine "Atmospheric Engine · STANDARD · Medieval"), [AE05 Helicopter](Aeronautics#ae05--helicopter "Helicopter · STANDARD · Modern"), [AE09 Ornithopter](Aeronautics#ae09--ornithopter "Ornithopter · RARE · Early Modern")
 
 ### MC04 · Windmill
 
-- **Tier:** STANDARD · **Era:** Medieval
-- **Prerequisites:** [MC03](#mc03--gearing "Gearing · CORE · Ancient") + [SF03](Seafaring#sf03--sail-invention "Sail Invention · CORE · Ancient") (Sail — wind/fabric knowledge)
-- **Unlocks:** **Windmill**. *Also discoverable through [Energy Systems](Energy-Systems).*
+- **Tier:** CORE · **Era:** Medieval
+- **Prerequisites:** [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + [TX01](Textiles-and-Materials#tx01--weaving "Weaving · CORE · Primitive") (Weaving — the sails' cloth)
+- **Unlocks:** **Windmill** — the mill for country with no river to turn one. Where there is no Water Mill, it drives the industrial chain in its place: the crank ([MC19](#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")), the Blast Furnace's bellows, Plate Armour's hammers and the Steam Engine's gearing. *Also discoverable through [Energy Systems](Energy-Systems).*
+- **Notes:** CORE (v3.117) as the Water Mill's alternative for a civilisation without a river or water source. Sistan's vertical-axis mills (10th c.) needed no gears; the European post mill (1185) took the water mill's; the Dutch wind sawmill of the 1590s put a crankshaft on one.
+- **Leads to:** [ME08 Blast Furnace](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval"), [ME18 Plate Armour](Metallurgy#me18--plate-armour "Plate Armour · CORE · Medieval"), [MC08 Steam Engine](#mc08--steam-engine "Steam Engine · CORE · Early Modern"), [MC19 Crank and Connecting Rod](#mc19--crank-and-connecting-rod "Crank and Connecting Rod · CORE · Medieval")
 
 ### MC05 · Clockwork
 
@@ -134,7 +138,7 @@ flowchart LR
 ### MC08 · Steam Engine
 
 - **Tier:** CORE · **Era:** Early Modern
-- **Prerequisites:** [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") (Blast Furnace — coal or charcoal) + [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") (Water Mill) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the air-pump physics of Boyle and Papin)
+- **Prerequisites:** [ME08](Metallurgy#me08--blast-furnace "Blast Furnace · CORE · Medieval") (Blast Furnace — coal or charcoal) + ([WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") or [MC04](#mc04--windmill "Windmill · CORE · Medieval") — the millwright's gearing and shafts) + [PH04](Philosophy-and-the-Arts#ph04--scientific-method "Scientific Method · CORE · Early Modern") (Scientific Method — the air-pump physics of Boyle and Papin)
 - **Unlocks:** **Steam Works**ⁿ [250/2; requires a **Workshop** in this city; +2 Production; Engineer ×1; ⟨Remove [Engine House] [in this city]⟩; ⟨[+100]% Production when constructing [Factory] buildings [in this city]⟩ — built where an Engine House stands, it converts it]; **Big Ben** (world wonder); *unlocks* **Thermodynamics** if not already open. Prerequisite for the Railway ([CO23](Construction#co23--railway-network "Railway Network · CORE · Early Modern")). Costs ×0.5 if the Atmospheric Engine ([TH14](Thermodynamics#th14--atmospheric-engine "Atmospheric Engine · STANDARD · Medieval")) is known (a multiplier, [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-thresholds)).
 - **Notes:** Watt's separate condenser (1769) began as a repair to a model Newcomen engine, hence the Atmospheric Engine's discount. Where no Atmospheric Engine came first, Newcomen's engine is folded in here — and it ran for decades before oxygen chemistry existed, so this needs the Scientific Method, not Oxygen Theory.
 - **Leads to:** [MI07 Petroleum Discovery](Mining#mi07--petroleum-discovery "Petroleum Discovery · CORE · Early Modern"), [CO23 Railway Network](Construction#co23--railway-network "Railway Network · CORE · Early Modern"), [MC09 Internal Combustion Engine](#mc09--internal-combustion-engine "Internal Combustion Engine · CORE · Modern"), [TH01 Laws of Thermodynamics](Thermodynamics#th01--laws-of-thermodynamics "Laws of Thermodynamics · CORE · Early Modern"), [TH08 Stirling Engine Mastery](Thermodynamics#th08--stirling-engine-mastery "Stirling Engine Mastery · STANDARD · Early Modern"), [TH09 Caloric Theory](Thermodynamics#th09--caloric-theory "Caloric Theory · STANDARD · Early Modern")
@@ -216,6 +220,6 @@ flowchart LR
 ### MC19 · Crank and Connecting Rod
 
 - **Tier:** CORE · **Era:** Medieval
-- **Prerequisites:** [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + [WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") (Water Mill)
+- **Prerequisites:** [MC03](#mc03--gearing "Gearing · CORE · Ancient") (Gearing) + ([WM05](Water-Management#wm05--water-mill "Water Mill · CORE · Classical") or [MC04](#mc04--windmill "Windmill · CORE · Medieval") — a water or wind mill to turn the crank)
 - **Unlocks:** **Workshop** (and the Iroquois **Longhouse**) — rotation turned into strokes: mills that saw, hammer and pump. CORE because Unciv's Factory requires the Workshop, and every power plant the Factory.
-- **Notes:** Al-Jazari (1206).
+- **Notes:** Al-Jazari (1206); Cornelis Corneliszoon's wind-powered sawmill (1590s) put the crank on a windmill.

@@ -1,4 +1,4 @@
-**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.116**: 35 focus areas and 544 breakthroughs.
+**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.117**: 35 focus areas and 544 breakthroughs.
 
 > Players do not research specific technologies. Instead, they assign research effort to **Focus Areas** — broad fields of inquiry such as *[Fire](Fire)*, *[Farming](Farming)*, or *[Electricity](Electricity)*. Over time, investment in a Focus Area produces **Breakthroughs**: specific discoveries that grant technologies, units, buildings, or abilities. Some Breakthroughs unlock new Focus Areas.
 

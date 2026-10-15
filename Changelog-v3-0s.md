@@ -142,7 +142,7 @@ Follow-up sweep making the alternative-physics forks hang together across the wh
 
 - **Removed CH03 (Gunpowder Composition)** — duplicate of [WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval"). Gunpowder is now discoverable through *either* [Chemistry](Chemistry) or [Warfare](Warfare) focus, noted on [WA10](Warfare#wa10--gunpowder "Gunpowder · CORE · Medieval").
 - **Removed CM03 (Telegraph)** — duplicate of [EL04](Electricity#el04--telegraph "Telegraph · STANDARD · Early Modern"). Telegraph is now discoverable through *either* Communications or [Electricity](Electricity) focus, noted on [EL04](Electricity#el04--telegraph "Telegraph · STANDARD · Early Modern").
-- **Removed ES02 (Windmill)** — duplicate of [MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval"). [MC04](Mechanics#mc04--windmill "Windmill · STANDARD · Medieval") now noted as discoverable through [Energy Systems](Energy-Systems) or [Mechanics](Mechanics).
+- **Removed ES02 (Windmill)** — duplicate of [MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval"). [MC04](Mechanics#mc04--windmill "Windmill · CORE · Medieval") now noted as discoverable through [Energy Systems](Energy-Systems) or [Mechanics](Mechanics).
 - **Removed MS06 (Room Temp Superconductor)** — duplicate of [EL12](Electricity#el12--room-temperature-superconductor "Room Temperature Superconductor · RARE · Atomic"). [EL12](Electricity#el12--room-temperature-superconductor "Room Temperature Superconductor · RARE · Atomic") now noted as reachable through [Electronics](Electronics) or [Materials Science](Materials-Science).
 
 ## Gameplay Effects Added
