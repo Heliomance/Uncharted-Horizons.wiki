@@ -41,10 +41,6 @@ See [Section 1.2](Discovery-Mechanics) for full details. Summary:
 - After the Internet: 5 turns, UNCOMMON included; RARE never diffuse, and what the old roll bonuses become is proposed, not decided ([§1.2](Discovery-Mechanics#in-brief))
 - UNIQUE breakthroughs are always exempt from diffusion
 
-## The "Almost Discovered" Mechanic
-
-When a breakthrough under study passes four-fifths of its meter: "*Your scholars report promising developments in [Focus Area]...*" (the focus, never the breakthrough: meters stay hidden).
-
 ## Technology Trading & Espionage
 
 - **Trading**: Breakthrough can be traded between civs. Recipient gains 75% effectiveness until they accumulate matching Insight through their own research (representing full local understanding).

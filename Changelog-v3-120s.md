@@ -2,6 +2,11 @@
 
 *Breakthrough IDs link to the breakthrough that holds the ID today. A few early entries predate a renumbering or a merge, so an ID there may since have passed to another breakthrough.*
 
+## v3.126 — The "Promising Developments" Notification Removed
+
+- **[§6](Game-Balance-Rules)'s *Almost Discovered* mechanic is removed** (Tamsin, 16 October), with the line in [§1.4](Discovery-States) that called proximity revelation its formal version. The notification ("*Your scholars report promising developments in [Focus Area]...*" when a breakthrough under study passed four-fifths of its meter) dates from the first draft (February), when breakthroughs were expected to come much less often. From the Modern era on a civilisation now makes about one discovery a turn (v3.125: 1.16 on a good economy and 0.93 on an average one, counting rivals' knowledge), and each passes four-fifths of its meter a turn or two before it completes, so the notice would fire most turns and say little; and because it could fire for an idea the player had not seen, it would have told them that unrevealed work was under study, which the discovery model keeps hidden. The glimpse ([§1.4](Discovery-States), proximity revelation) remains the way scholars report what they are circling.
+- **537 breakthroughs, unchanged.** The simulator never modelled the notification, so no measurement changes.
+
 ## v3.125 — Ring Fortress Merged into Reinforced Concrete
 
 - **Ring Fortress merged into Reinforced Concrete** ([CO11](Construction#co11--reinforced-concrete "Reinforced Concrete · STANDARD · Modern"), Modern, STANDARD; Tamsin, 15 October, the row survey's merge 7). The Military Base and the Bunker move to the row that brings the concrete, with Liège and Verdun in its notes. v3.88 had created Ring Fortress so that the Military Base's Arsenal was certain to come first; Reinforced Concrete does not require Star Fort, the Arsenal's row, so the Military Base now requires a Castle instead ([§7](Base-Game-Object-Assignments)'s requirement overrides; the Castle's row is CORE), and the defensive line skips only its STANDARD rung. Star Fort keeps the Arsenal and the Kremlin.
