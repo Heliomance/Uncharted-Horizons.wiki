@@ -2,8 +2,9 @@
 
 *Changelog from v2.0 — Game Design Pass.* Newest first. Each entry keeps the one-paragraph summary the document records for it, where there is one, above the full notes.
 
-## v3.126 – v3.120
+## v3.127 – v3.120
 
+- [v3.127 — The Space Era as the Endgame](Changelog-v3-120s#v3127--the-space-era-as-the-endgame)
 - [v3.126 — The "Promising Developments" Notification Removed](Changelog-v3-120s#v3126--the-promising-developments-notification-removed)
 - [v3.125 — Ring Fortress Merged into Reinforced Concrete](Changelog-v3-120s#v3125--ring-fortress-merged-into-reinforced-concrete)
 - [v3.124 — Fewer Late Breakthroughs; Competing Solutions Measured](Changelog-v3-120s#v3124--fewer-late-breakthroughs-competing-solutions-measured)

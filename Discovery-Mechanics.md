@@ -47,8 +47,9 @@ A discoverable breakthrough receives no Insight at all, however hard its focus i
 
 - **CORE** ideas occur the turn the breakthrough becomes discoverable.
 - **Every other idea** has a constant chance each turn through a **window**, its moment, which opens when the breakthrough becomes discoverable: half its era's length for STANDARD ideas, the whole era's length for UNCOMMON, RARE and UNIQUE ones. The chance is sized so that the odds of the idea occurring within its window are the tier's (the table below).
+- **The Space era, the endgame** (v3.127, provisional). No Space-era idea's moment passes. A Space-era STANDARD idea has a 10% chance each turn of occurring, from the turn its breakthrough becomes discoverable until it occurs: a chance set directly, not sized from a window. UNCOMMON, RARE and UNIQUE Space-era ideas keep their chances a turn (the table below) and likewise never lapse. So no Space-era idea is ever lost, and the FTL race never waits for a lost idea's return.
 - **Catch-up.** Behind history the window shrinks: once the idea's era has ended, the window is divided by 1 + 4 × the eras since it ended, packing the same odds into fewer turns. A Medieval STANDARD idea is 10.0% a turn over 18 turns on time, 27% a turn over 6 turns half an era late, and 41% a turn over 4 turns a full era late, so a landlocked civilisation that reaches the coast late has its Caravel within about six turns.
-- **A missed idea.** If the window passes without the idea occurring, the idea is lost. UNCOMMON, RARE and UNIQUE ideas are also lost once development is more than half an era past the end of their era, window or not. A lost idea can still return in three ways:
+- **A missed idea.** If the window passes without the idea occurring, the idea is lost (never in the Space era, above). UNCOMMON, RARE and UNIQUE ideas are also lost once development is more than half an era past the end of their era, window or not. A lost idea can still return in three ways:
   - **Rediscovery on demand** (STANDARD ideas; v3.120). A lost STANDARD idea comes back when something waits on it. Each turn it has a 10% chance of occurring again for each thing waiting on it (19% with two, 27% with three): a breakthrough it alone now blocks, an FTL prototype it stands in the way of, or an open question on the FTL screen it would answer. It then goes under study at its normal price. History's version is multiple discovery (Newton and Leibniz, Darwin and Wallace): ideas that much depends on keep turning up. An idea nothing waits on stays lost, which is the variance between games the tier exists for, and UNCOMMON, RARE and UNIQUE ideas keep their odds. No game is lost to an unlucky STANDARD idea: none of 2,700 went unfinished in the measurement that adopted it (three worlds, v3.120), nor any of 900 isolated games in the discovery workshop's (14 October).
   - **Knowledge diffusion** (below) brings common knowledge from contacted civilisations.
   - **A Grand Endeavour** ([Section 1.5](Grand-Endeavours)) can complete a lost idea that has been Revealed.
@@ -65,7 +66,7 @@ Windows and chances by era, at a good economy's era lengths ([§2](Eras); from t
 | Early Modern (49.0) | 24.5, 7.5% | 1.04% | 0.21% | 0.14% |
 | Modern (46.0) | 23.0, 7.9% | 1.10% | 0.23% | 0.15% |
 | Atomic (36.0) | 18.0, 10.0% | 1.41% | 0.29% | 0.19% |
-| Space (56.0) | 28.0, 6.6% | 0.91% | 0.19% | 0.12% |
+| Space (56.0) | no window: 10% (v3.127) | 0.91%, no window | 0.19%, no window | 0.12%, no window |
 
 Windows are counted in turns, so a slower economy gets the same turns and less Insight in them. (UNIQUE's figures are the simulator's flat 6.5%, which stands in for the stacking penalty below.)
 
