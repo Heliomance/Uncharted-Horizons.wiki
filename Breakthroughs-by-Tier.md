@@ -148,7 +148,7 @@
 
 ## STANDARD
 
-244 breakthroughs.
+243 breakthroughs.
 
 | ID | Breakthrough | Focus | Era |
 |---|---|---|---|
@@ -343,8 +343,7 @@
 | [QM-E13](Quintessic-Physics#qm-e13--aetheric-vacuum-void-cycle-tap "Aetheric Vacuum (Void-Cycle Tap) · STANDARD · Space") | Aetheric Vacuum (Void-Cycle Tap) | [Quintessic Physics](Quintessic-Physics) | Space |
 | [QM-E19](Quintessic-Physics#qm-e19--celestial-current-survey "Celestial Current Survey · STANDARD · Space") | Celestial Current Survey | [Quintessic Physics](Quintessic-Physics) | Space |
 | [QM-E28](Quintessic-Physics#qm-e28--beyond-the-catalogue-beyond-the-codex "Beyond the Catalogue (Beyond the Codex) · STANDARD · Space") | Beyond the Catalogue (Beyond the Codex) | [Quintessic Physics](Quintessic-Physics) | Space |
-| [QP09](Quantum-Physics#qp09--string-theory-validation "String Theory Validation · STANDARD · Space") | String Theory Validation | [Quantum Physics](Quantum-Physics) | Space |
-| [QP10](Quantum-Physics#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space") | Loop Quantum Gravity | [Quantum Physics](Quantum-Physics) | Space |
+| [QP09](Quantum-Physics#qp09--quantum-gravity-experiments "Quantum Gravity Experiments · STANDARD · Space") | Quantum Gravity Experiments | [Quantum Physics](Quantum-Physics) | Space |
 | [QP11](Quantum-Physics#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space") | Exotic Matter Synthesis | [Quantum Physics](Quantum-Physics) | Space |
 | [QP12](Quantum-Physics#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space") | Casimir Effect Amplification | [Quantum Physics](Quantum-Physics) | Space |
 | [QP14](Quantum-Physics#qp14--quantum-communication "Quantum Communication · STANDARD · Space") | Quantum Communication | [Quantum Physics](Quantum-Physics) | Space |

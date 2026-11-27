@@ -6,7 +6,7 @@
 
 **Builds on:** [Mining](Mining) (1) · [Construction](Construction) (1) · [Mathematics](Mathematics) (4) · [Mechanics](Mechanics) (2) · [Chemistry](Chemistry) (11) · [Optics](Optics) (1) · [Electricity](Electricity) (3) · [Electronics](Electronics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1)
 
-**Leads into:** [Seafaring](Seafaring) (1) · [Trade](Trade) (1) · [Thermodynamics](Thermodynamics) (1) · [Optics](Optics) (1) · [Electronics](Electronics) (3) · [Computing](Computing) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (6) · [Rocketry](Rocketry) (5) · [Materials Science](Materials-Science) (4) · [Aeronautics](Aeronautics) (1) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (4)
+**Leads into:** [Seafaring](Seafaring) (1) · [Trade](Trade) (1) · [Thermodynamics](Thermodynamics) (1) · [Optics](Optics) (1) · [Electronics](Electronics) (3) · [Computing](Computing) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (6) · [Rocketry](Rocketry) (5) · [Materials Science](Materials-Science) (5) · [Aeronautics](Aeronautics) (2) · [Space Engineering](Space-Engineering) (2) · [Energy Systems](Energy-Systems) (4)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -154,7 +154,7 @@ flowchart LR
 - **Prerequisites:** [QM-E27](#qm-e27--plenum-gravitation "Plenum Gravitation · CORE · Space") (Plenum Gravitation) + ([CH21](Chemistry#ch21--philosophers-stone "Philosopher's Stone · STANDARD · Modern") or [CH23](Chemistry#ch23--generative-cycle-engine "Generative Cycle Engine · STANDARD · Early Modern") or [MS02](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic"))
 - **Unlocks:** **Exotic Matter Forge**ⁿ [1000/3; ⟨[+15]% Production when constructing [SS FTL Drive] units [in this city]⟩] — the Exotic Matter Lab's stats ([QP11](Quantum-Physics#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space")); grants [EXOTIC_MATTER](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); prerequisite for Warp and Wormhole FTL. *Substance:* "Aetheric Exotic Matter"; *Process:* "Broken-Cycle Matter". Hosts *exotic matter holds* (merged into the Warp and Wormhole builds, W14): a failure rules both out.
 - **Notes:** Exotic matter without atoms.
-- **Leads to:** [MS08 Exotic Matter Engineering](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space")
+- **Leads to:** [MS08 Exotic Matter Engineering](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space"), [MS17 Transformation Media](Materials-Science#ms17--transformation-media "Transformation Media · STANDARD · Space")
 
 ### QM-E08 · Boundary Furnace / Cycle-Limit Observatory
 
@@ -237,7 +237,7 @@ flowchart LR
 - **Prerequisites:** [QM-E27](#qm-e27--plenum-gravitation "Plenum Gravitation · CORE · Space") (Plenum Gravitation) + [RK05](Rocketry#rk05--satellite-technology "Satellite Technology · CORE · Atomic") (Satellite Technology)
 - **Unlocks:** **Current Chart**ⁿ [1000/2; ⟨[+15]% Production when constructing [SS FTL Drive] units [in this city]⟩]; **prerequisite for the Plenum Drive**, and host of *the currents run faster than light* (merged into its build, W14) — its report: "a current runs through the plenum that a vessel might ride". (The earlier "+2 movement for space probes" is gone: Unciv has no probes — see [§7.0](Mechanical-Grounding).)
 - **Notes:** The heavens do not merely turn. They flow.
-- **Leads to:** [QM-E23 Current Sail](Aeronautics#qm-e23--current-sail "Current Sail · STANDARD · Space")
+- **Leads to:** [AE20 Current Rigging](Aeronautics#ae20--current-rigging "Current Rigging · STANDARD · Space"), [QM-E23 Current Sail](Aeronautics#qm-e23--current-sail "Current Sail · STANDARD · Space")
 
 ### QM-E20 · Quintessic Warhead
 

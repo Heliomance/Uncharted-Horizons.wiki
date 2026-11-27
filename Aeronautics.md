@@ -6,7 +6,7 @@
 
 **20 breakthroughs** — CORE 1 · STANDARD 14 · UNCOMMON 4 · RARE 1 — Early Modern – Space
 
-**Builds on:** [Fire](Fire) (1) · [Observation](Observation) (1) · [Metallurgy](Metallurgy) (3) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (3) · [Mechanics](Mechanics) (4) · [Thermodynamics](Thermodynamics) (2) · [Electricity](Electricity) (3) · [Electronics](Electronics) (2) · [Quintessic Physics](Quintessic-Physics) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (4)
+**Builds on:** [Fire](Fire) (1) · [Observation](Observation) (1) · [Metallurgy](Metallurgy) (3) · [Seafaring](Seafaring) (1) · [Mathematics](Mathematics) (2) · [Philosophy and the Arts](Philosophy-and-the-Arts) (1) · [Textiles & Materials](Textiles-and-Materials) (3) · [Mechanics](Mechanics) (4) · [Thermodynamics](Thermodynamics) (2) · [Electricity](Electricity) (3) · [Electronics](Electronics) (2) · [Quintessic Physics](Quintessic-Physics) (2) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (4)
 
 **Leads into:** [Seafaring](Seafaring) (1) · [Warfare](Warfare) (1)
 
@@ -34,7 +34,7 @@
 | [AE17](#ae17--air-mobility) | Air Mobility | STANDARD | Space | [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") — **cost ×2.5** |
 | [AE18](#ae18--sky-carriers) | Sky Carriers | STANDARD | Space | [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") + [AE12](#ae12--grand-aerostat "Grand Aerostat · STANDARD · Atomic") — **cost ×2.5** |
 | [AE19](#ae19--suborbital-point-to-point-transport) | Suborbital Point-to-Point Transport | STANDARD | Space | [AE16](#ae16--airborne-assault-doctrine "Airborne Assault Doctrine · STANDARD · Space") + [AE15](#ae15--jet-stream-navigation "Jet-Stream Navigation · STANDARD · Space") — **cost ×4** |
-| [AE20](#ae20--current-rigging) | Current Rigging | STANDARD | Space | [QM-E23](#qm-e23--current-sail "Current Sail · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") |
+| [AE20](#ae20--current-rigging) | Current Rigging | STANDARD | Space | [QM-E19](Quintessic-Physics#qm-e19--celestial-current-survey "Celestial Current Survey · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") |
 | [QM-E23](#qm-e23--current-sail) | Current Sail | STANDARD | Space | [QM-E19](Quintessic-Physics#qm-e19--celestial-current-survey "Celestial Current Survey · STANDARD · Space") + [RK07](Rocketry#rk07--reusable-launch-vehicle "Reusable Launch Vehicle · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") — **cost ×2.5** |
 
 ## Prerequisite map
@@ -78,7 +78,6 @@ flowchart LR
   n_AE12 --> n_AE18
   n_AE16 --> n_AE19
   n_AE15 --> n_AE19
-  n_QM_E23 --> n_AE20
   n_AE14 --> n_AE20
   n_AE14 --> n_QM_E23
   classDef CORE fill:#dbeafe,stroke:#1d4ed8,color:#0b1b3b
@@ -88,7 +87,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 14 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 15 of these 20 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -223,9 +222,9 @@ flowchart LR
 ### AE20 · Current Rigging
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [QM-E23](#qm-e23--current-sail "Current Sail · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space")
+- **Prerequisites:** [QM-E19](Quintessic-Physics#qm-e19--celestial-current-survey "Celestial Current Survey · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space")
 - **Unlocks:** ⟨[+10]% Strength &lt;for [Air] units>⟩ — the rigging that drops a craft into one current and out of another, as a balloonist changes altitude to change wind. Hosts the "riding the currents" condition (W14).
-- **Notes:** W18 — Pool; Plenum engineering (elemental worlds only); hosts a condition, so priced as a decider.
+- **Notes:** W18 — Pool; Plenum engineering (elemental worlds only); hosts a condition, so priced as a decider. Since v3.128 it follows the Celestial Current Survey alongside the Current Sail, not after it: the sail and the rigging are parallel parts of one craft.
 
 ### QM-E23 · Current Sail
 
@@ -233,4 +232,3 @@ flowchart LR
 - **Prerequisites:** [QM-E19](Quintessic-Physics#qm-e19--celestial-current-survey "Celestial Current Survey · STANDARD · Space") + [RK07](Rocketry#rk07--reusable-launch-vehicle "Reusable Launch Vehicle · STANDARD · Space") + [AE14](#ae14--aerospace-industry "Aerospace Industry · STANDARD · Space") — **cost ×2.5**
 - **Unlocks:** ⟨Propulsion⟩ (tag), counted toward the Boosters' propulsion by Orbital Mechanics ([RK04](Rocketry#rk04--orbital-mechanics "Orbital Mechanics · CORE · Atomic")); the final research of the Plenum Drive costs ×0.5 (a cost multiplier, [§1.2](Breakthrough-Tiers#cost-multipliers-world-truth-conditional-prices) — riding the currents before riding them faster than light). The parallel of the Solar Sail ([RK11](Rocketry#rk11--solar-sail "Solar Sail · UNCOMMON · Space")). (Earlier "Current-Sail Probes" are gone: Unciv has no probes.)
 - **Notes:** W18 — Pool; Plenum engineering (elemental worlds) — moved here from Rocketry; promoted to STANDARD; its Propulsion tag stays. Before the Drive, the sail.
-- **Leads to:** [AE20 Current Rigging](#ae20--current-rigging "Current Rigging · STANDARD · Space")

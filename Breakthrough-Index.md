@@ -345,7 +345,6 @@
 | [Logistics Optimisation](Mathematics#ma18--logistics-optimisation "Logistics Optimisation · STANDARD · Space") | MA18 | [Mathematics](Mathematics) | STANDARD | Space |
 | [Long-Distance Trade](Trade#tr17--long-distance-trade "Long-Distance Trade · STANDARD · Classical") | TR17 | [Trade](Trade) | STANDARD | Classical |
 | [Longitude](Seafaring#sf19--longitude "Longitude · STANDARD · Early Modern") | SF19 | [Seafaring](Seafaring) | STANDARD | Early Modern |
-| [Loop Quantum Gravity](Quantum-Physics#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space") | QP10 | [Quantum Physics](Quantum-Physics) | STANDARD | Space |
 
 ## M
 
@@ -479,6 +478,7 @@
 | [Quantum Entanglement Mastery](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") | QP07 | [Quantum Physics](Quantum-Physics) | CORE | Space |
 | [Quantum Field Theory](Quantum-Physics#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") | QP05 | [Quantum Physics](Quantum-Physics) | CORE | Atomic |
 | [Quantum Fission Cascade](Nuclear-Physics#np-f04--quantum-fission-cascade "Quantum Fission Cascade · RARE · Space") | NP-F04 | [Nuclear Physics](Nuclear-Physics) | RARE | Space |
+| [Quantum Gravity Experiments](Quantum-Physics#qp09--quantum-gravity-experiments "Quantum Gravity Experiments · STANDARD · Space") | QP09 | [Quantum Physics](Quantum-Physics) | STANDARD | Space |
 | [Quantum Gravity Theory](Quantum-Physics#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") | QP08 | [Quantum Physics](Quantum-Physics) | CORE | Space |
 | [Quantum Mechanics Formalism](Quantum-Physics#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") | QP02 | [Quantum Physics](Quantum-Physics) | CORE | Atomic |
 | [Quarantine Protocols](Medicine#md02--quarantine-protocols "Quarantine Protocols · STANDARD · Classical") | MD02 | [Medicine](Medicine) | STANDARD | Classical |
@@ -571,7 +571,6 @@
 | [Stirling Engine Mastery](Thermodynamics#th08--stirling-engine-mastery "Stirling Engine Mastery · STANDARD · Early Modern") | TH08 | [Thermodynamics](Thermodynamics) | STANDARD | Early Modern |
 | [Stirrup](Warfare#wa27--stirrup "Stirrup · STANDARD · Medieval") | WA27 | [Warfare](Warfare) | STANDARD | Medieval |
 | [Storytelling](Social-Organization#so02--storytelling "Storytelling · CORE · Primitive") | SO02 | [Social Organization](Social-Organization) | CORE | Primitive |
-| [String Theory Validation](Quantum-Physics#qp09--string-theory-validation "String Theory Validation · STANDARD · Space") | QP09 | [Quantum Physics](Quantum-Physics) | STANDARD | Space |
 | [Structural Nanomaterials](Materials-Science#ms10--structural-nanomaterials "Structural Nanomaterials · STANDARD · Space") | MS10 | [Materials Science](Materials-Science) | STANDARD | Space |
 | [Submarine](Seafaring#sf13--submarine "Submarine · STANDARD · Modern") | SF13 | [Seafaring](Seafaring) | STANDARD | Modern |
 | [Suborbital Point-to-Point Transport](Aeronautics#ae19--suborbital-point-to-point-transport "Suborbital Point-to-Point Transport · STANDARD · Space") | AE19 | [Aeronautics](Aeronautics) | STANDARD | Space |

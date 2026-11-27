@@ -2,11 +2,11 @@
 
 **Available from:** [NP02](Nuclear-Physics#np02--atomic-model "Atomic Model · CORE · Modern") + [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") (Corpuscular/atomic worlds only — see [Quintessic Physics](Quintessic-Physics) for the elemental equivalent)
 
-**14 breakthroughs** — CORE 6 · STANDARD 7 · RARE 1 — Modern – Space
+**13 breakthroughs** — CORE 6 · STANDARD 6 · RARE 1 — Modern – Space
 
-**Builds on:** [Mathematics](Mathematics) (6) · [Mechanics](Mechanics) (1) · [Optics](Optics) (2) · [Electricity](Electricity) (3) · [Nuclear Physics](Nuclear-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (1)
+**Builds on:** [Mathematics](Mathematics) (5) · [Mechanics](Mechanics) (1) · [Optics](Optics) (2) · [Electricity](Electricity) (3) · [Nuclear Physics](Nuclear-Physics) (1) · [Relativity & Cosmology](Relativity-and-Cosmology) (1) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (1) · [Genetics](Genetics) (1)
 
-**Leads into:** [Optics](Optics) (1) · [Electronics](Electronics) (2) · [Computing](Computing) (1) · [Nuclear Physics](Nuclear-Physics) (3) · [Relativity & Cosmology](Relativity-and-Cosmology) (6) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (4) · [Genetics](Genetics) (1) · [Energy Systems](Energy-Systems) (3)
+**Leads into:** [Optics](Optics) (1) · [Electronics](Electronics) (2) · [Computing](Computing) (1) · [Nuclear Physics](Nuclear-Physics) (3) · [Relativity & Cosmology](Relativity-and-Cosmology) (6) · [Rocketry](Rocketry) (1) · [Materials Science](Materials-Science) (5) · [Genetics](Genetics) (1) · [Energy Systems](Energy-Systems) (3)
 
 <sub>The numbers count prerequisite links between this focus and the other. [How to read the tables](Mechanical-Grounding#notation-in-the-unlocks-column).</sub>
 
@@ -21,8 +21,7 @@
 | [QP06](#qp06--standard-model-completion) | Standard Model Completion | STANDARD | Atomic | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") |
 | [QP07](#qp07--quantum-entanglement-mastery) | Quantum Entanglement Mastery | CORE | Space | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [OP07](Optics#op07--laser "Laser · CORE · Atomic") (Laser) |
 | [QP08](#qp08--quantum-gravity-theory) | Quantum Gravity Theory | CORE | Space | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") (Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator) |
-| [QP09](#qp09--string-theory-validation) | String Theory Validation | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") |
-| [QP10](#qp10--loop-quantum-gravity) | Loop Quantum Gravity | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern") |
+| [QP09](#qp09--quantum-gravity-experiments) | Quantum Gravity Experiments | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") |
 | [QP11](#qp11--exotic-matter-synthesis) | Exotic Matter Synthesis | STANDARD | Space | [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [QP12](#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space") (Casimir Effect Amplification) + [MS02](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic") (Nanotechnology) |
 | [QP12](#qp12--casimir-effect-amplification) | Casimir Effect Amplification | STANDARD | Space | [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [MC10](Mechanics#mc10--precision-machining "Precision Machining · CORE · Early Modern") (Precision Machining) |
 | [QP13](#qp13--hidden-variable-discovery) | Hidden Variable Discovery | RARE | Space | [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [QP07](#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") (Entanglement Mastery) + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") (Topology — set theory) |
@@ -39,8 +38,7 @@ flowchart LR
   n_QP06["QP06 Standard Model Completion"]:::STANDARD
   n_QP15["QP15 Beyond the Standard Model"]:::STANDARD
   n_QP08["QP08 Quantum Gravity Theory"]:::CORE
-  n_QP09["QP09 String Theory Validation"]:::STANDARD
-  n_QP10["QP10 Loop Quantum Gravity"]:::STANDARD
+  n_QP09["QP09 Quantum Gravity Experiments"]:::STANDARD
   n_QP11["QP11 Exotic Matter Synthesis"]:::STANDARD
   n_QP05["QP05 Quantum Field Theory"]:::CORE
   n_QP12["QP12 Casimir Effect Amplification"]:::STANDARD
@@ -57,7 +55,6 @@ flowchart LR
   n_QP04 --> n_QP08
   n_QP08 --> n_QP09
   n_QP04 --> n_QP09
-  n_QP08 --> n_QP10
   n_QP08 --> n_QP11
   n_QP12 --> n_QP11
   n_QP05 --> n_QP12
@@ -73,7 +70,7 @@ flowchart LR
   classDef UNIQUE fill:#fae8ff,stroke:#a21caf,color:#3b0a3f
 ```
 
-<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 12 of these 14 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
+<sub>Prerequisites within this focus. Box colour is the tier (blue CORE, grey STANDARD, green UNCOMMON, amber RARE, purple UNIQUE); dotted arrows are alternatives (“or”); a line can pass behind another box, so follow it from its start. 11 of these 13 breakthroughs also need breakthroughs from other foci, which the overview above lists.</sub>
 
 ## Breakthroughs
 
@@ -96,7 +93,7 @@ flowchart LR
 - **Tier:** CORE · **Era:** Atomic
 - **Prerequisites:** [QP02](#qp02--quantum-mechanics-formalism "Quantum Mechanics Formalism · CORE · Atomic") + [EL03](Electricity#el03--electromagnetism "Electromagnetism · CORE · Early Modern") + [EL07](Electricity#el07--power-grid "Power Grid · CORE · Modern") (Power Grid)
 - **Unlocks:** **Particle Accelerator**ⁿ [national wonder — every civilisation may build its own, since the FTL evidence must not be first-come; 750; +6 Science, +1 Happiness; ⟨[+15]% [Science] [in this city]⟩]. The great instrument of atomic physics: Quantum Gravity Theory ([QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space")) is built on its data (W17). It settles no FTL condition of its own (W1). Prerequisite for Antimatter Production ([NP11](Nuclear-Physics#np11--antimatter-production "Antimatter Production · STANDARD · Space")). Mirrored by the Boundary Furnace ([QM-E08](Quintessic-Physics#qm-e08--boundary-furnace--cycle-limit-observatory "Boundary Furnace / Cycle-Limit Observatory · CORE · Atomic")).
-- **Leads to:** [NP11 Antimatter Production](Nuclear-Physics#np11--antimatter-production "Antimatter Production · STANDARD · Space"), [NP12 Particle Laboratories](Nuclear-Physics#np12--particle-laboratories "Particle Laboratories · STANDARD · Space"), [QP06 Standard Model Completion](#qp06--standard-model-completion "Standard Model Completion · STANDARD · Atomic"), [QP08 Quantum Gravity Theory](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space"), [QP09 String Theory Validation](#qp09--string-theory-validation "String Theory Validation · STANDARD · Space"), [RC08 Gravitational Coupling Experiment](Relativity-and-Cosmology#rc08--gravitational-coupling-experiment "Gravitational Coupling Experiment · STANDARD · Space")
+- **Leads to:** [NP11 Antimatter Production](Nuclear-Physics#np11--antimatter-production "Antimatter Production · STANDARD · Space"), [NP12 Particle Laboratories](Nuclear-Physics#np12--particle-laboratories "Particle Laboratories · STANDARD · Space"), [QP06 Standard Model Completion](#qp06--standard-model-completion "Standard Model Completion · STANDARD · Atomic"), [QP08 Quantum Gravity Theory](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space"), [QP09 Quantum Gravity Experiments](#qp09--quantum-gravity-experiments "Quantum Gravity Experiments · STANDARD · Space"), [RC08 Gravitational Coupling Experiment](Relativity-and-Cosmology#rc08--gravitational-coupling-experiment "Gravitational Coupling Experiment · STANDARD · Space")
 
 ### QP05 · Quantum Field Theory
 
@@ -124,26 +121,21 @@ flowchart LR
 - **Tier:** CORE · **Era:** Space
 - **Prerequisites:** [QP05](#qp05--quantum-field-theory "Quantum Field Theory · CORE · Atomic") + [RC01](Relativity-and-Cosmology#rc01--relativity "Relativity · CORE · Modern") (Relativity) + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic") (Particle Accelerator)
 - **Unlocks:** ⟨Reveal up to [all] [Strategic resource] within a [20] tile radius⟩ (a Triggerable on discovery — gravitational mapping); read as [HIGH_ENERGY_PHYSICS](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); the critical node for Warp, Wormhole and Hyperspace FTL.
-- **Leads to:** [QP09 String Theory Validation](#qp09--string-theory-validation "String Theory Validation · STANDARD · Space"), [QP10 Loop Quantum Gravity](#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space"), [QP11 Exotic Matter Synthesis](#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space"), [QP15 Beyond the Standard Model](#qp15--beyond-the-standard-model "Beyond the Standard Model · STANDARD · Space"), [RC05 Dark Matter Identification](Relativity-and-Cosmology#rc05--dark-matter-identification "Dark Matter Identification · STANDARD · Space"), [RC06 Dark Energy Understanding](Relativity-and-Cosmology#rc06--dark-energy-understanding "Dark Energy Understanding · STANDARD · Space"), [RC07 Closed Timelike Curves](Relativity-and-Cosmology#rc07--closed-timelike-curves "Closed Timelike Curves · STANDARD · Space"), [RC08 Gravitational Coupling Experiment](Relativity-and-Cosmology#rc08--gravitational-coupling-experiment "Gravitational Coupling Experiment · STANDARD · Space"), [ES12 Zero-Point Energy](Energy-Systems#es12--zero-point-energy "Zero-Point Energy · RARE · Space")
+- **Leads to:** [QP09 Quantum Gravity Experiments](#qp09--quantum-gravity-experiments "Quantum Gravity Experiments · STANDARD · Space"), [QP11 Exotic Matter Synthesis](#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space"), [QP15 Beyond the Standard Model](#qp15--beyond-the-standard-model "Beyond the Standard Model · STANDARD · Space"), [RC05 Dark Matter Identification](Relativity-and-Cosmology#rc05--dark-matter-identification "Dark Matter Identification · STANDARD · Space"), [RC06 Dark Energy Understanding](Relativity-and-Cosmology#rc06--dark-energy-understanding "Dark Energy Understanding · STANDARD · Space"), [RC07 Closed Timelike Curves](Relativity-and-Cosmology#rc07--closed-timelike-curves "Closed Timelike Curves · STANDARD · Space"), [RC08 Gravitational Coupling Experiment](Relativity-and-Cosmology#rc08--gravitational-coupling-experiment "Gravitational Coupling Experiment · STANDARD · Space"), [ES12 Zero-Point Energy](Energy-Systems#es12--zero-point-energy "Zero-Point Energy · RARE · Space")
 
-### QP09 · String Theory Validation
+### QP09 · Quantum Gravity Experiments
 
 - **Tier:** STANDARD · **Era:** Space
 - **Prerequisites:** [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA13](Mathematics#ma13--topology "Topology · CORE · Modern") + [QP04](#qp04--particle-accelerator "Particle Accelerator · CORE · Atomic")
-- **Unlocks:** Hosts *extra dimensions exist* (Warp and Hyperspace; a prove row, W4). Mutually exclusive with [QP10](#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space") — if one validates, the other dead-ends. Mirrored by Higher Strata Theory ([QM-E12](Quintessic-Physics#qm-e12--higher-strata-theory "Higher Strata Theory · STANDARD · Space")).
-
-### QP10 · Loop Quantum Gravity
-
-- **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [MA08](Mathematics#ma08--non-euclidean-geometry "Non-Euclidean Geometry · CORE · Early Modern")
-- **Unlocks:** Hosts *spacetime is discrete* (Tunnelling; a prove row, W4). Mutually exclusive with [QP09](#qp09--string-theory-validation "String Theory Validation · STANDARD · Space") — discreteness excludes extra dimensions.
+- **Unlocks:** Hosts *extra dimensions exist* (Warp and Hyperspace) and *spacetime is discrete* (Tunnelling); a prove row (W4). Exactly one of the two holds in every atomic world, so one result settles both, and its report names the theory that holds: string theory, with its extra dimensions, or loop quantum gravity, with discrete spacetime. Mirrored by Higher Strata Theory ([QM-E12](Quintessic-Physics#qm-e12--higher-strata-theory "Higher Strata Theory · STANDARD · Space")).
+- **Notes:** Merged in v3.128 from String Theory Validation and Loop Quantum Gravity, whose own breakthroughs each answered for the other: no theory is now confirmed by its rival's failure, and no row is left that can only say no.
 
 ### QP11 · Exotic Matter Synthesis
 
 - **Tier:** STANDARD · **Era:** Space
 - **Prerequisites:** [QP08](#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") + [QP12](#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space") (Casimir Effect Amplification) + [MS02](Materials-Science#ms02--nanotechnology--fine-structuring "Nanotechnology / Fine Structuring · CORE · Atomic") (Nanotechnology)
 - **Unlocks:** **Exotic Matter Lab**ⁿ [1000/3; ⟨[+15]% Production when constructing [SS FTL Drive] units [in this city]⟩]; grants [EXOTIC_MATTER](Foundational-Questions#the-deep-physics-tokens-symmetry-principle); prerequisite for Warp and Wormhole FTL. Hosts *exotic matter holds* (merged into the Warp and Wormhole builds, W14): a failure rules both out. Mirrored by the Exotic Matter Forge ([QM-E06](Quintessic-Physics#qm-e06--exotic-matter-elemental "Exotic Matter (Elemental) · STANDARD · Space")).
-- **Leads to:** [MS08 Exotic Matter Engineering](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space")
+- **Leads to:** [MS08 Exotic Matter Engineering](Materials-Science#ms08--exotic-matter-engineering "Exotic Matter Engineering · STANDARD · Space"), [MS17 Transformation Media](Materials-Science#ms17--transformation-media "Transformation Media · STANDARD · Space")
 
 ### QP12 · Casimir Effect Amplification
 

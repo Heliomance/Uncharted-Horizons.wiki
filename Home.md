@@ -1,4 +1,4 @@
-**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.127**: 35 focus areas and 537 breakthroughs.
+**Uncharted Horizons** is a fork of [Unciv](https://github.com/yairm210/Unciv) that replaces the technology tree with a research system built on discovery. This wiki is the complete tech-tree design document, **v3.128**: 35 focus areas and 536 breakthroughs.
 
 > Players do not research specific technologies. Instead, they assign research effort to **Focus Areas** — broad fields of inquiry such as *[Fire](Fire)*, *[Farming](Farming)*, or *[Electricity](Electricity)*. Over time, investment in a Focus Area produces **Breakthroughs**: specific discoveries that grant technologies, units, buildings, or abilities. Some Breakthroughs unlock new Focus Areas.
 
@@ -55,7 +55,7 @@
 | 🖥️ | [Computing](Computing) | 19 | Modern – Space |
 | ☢️ | [Nuclear Physics](Nuclear-Physics) | 20 | Modern – Space |
 | ✦ | [Quintessic Physics](Quintessic-Physics) | 24 | Modern – Space |
-| 🔬 | [Quantum Physics](Quantum-Physics) | 14 | Modern – Space |
+| 🔬 | [Quantum Physics](Quantum-Physics) | 13 | Modern – Space |
 | 🌌 | [Relativity & Cosmology](Relativity-and-Cosmology) | 10 | Modern – Space |
 | 🚀 | [Rocketry](Rocketry) | 16 | Modern – Space |
 | 🔬 | [Materials Science](Materials-Science) | 13 | Atomic – Space |

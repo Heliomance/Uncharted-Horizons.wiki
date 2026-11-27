@@ -3,9 +3,9 @@
 | Metric | Count |
 |---|---|
 | Focus Areas | 35 (5 starting + 31 unlockable) |
-| Total Breakthroughs | ~537 |
+| Total Breakthroughs | ~536 |
 | CORE Breakthroughs | ~139 |
-| STANDARD Breakthroughs | ~244 |
+| STANDARD Breakthroughs | ~243 |
 | UNCOMMON Breakthroughs | ~61 |
 | RARE Breakthroughs | ~39 |
 | UNIQUE Breakthroughs | ~54 |
@@ -20,7 +20,7 @@
 ## Tier design philosophy
 
 - **CORE** (~139): The skeleton — guaranteed, reliable, sufficient to reach victory alone.
-- **STANDARD** (~244): The flesh — what most civilisations will discover, including RARE chain follow-ups and the many theory-variant breakthroughs of the World Truths system.
+- **STANDARD** (~243): The flesh — what most civilisations will discover, including RARE chain follow-ups and the many theory-variant breakthroughs of the World Truths system.
 - **UNCOMMON** (~61): The branching paths — where civilisations diverge. Obsolescence creates natural variation without removing anything from the global pool.
 - **RARE** (~39): The surprises — exciting, powerful, never required. Gateway breakthroughs to speculative chains.
 - **UNIQUE** (~54): The identity — cultural and environmental specialisations that define your civilisation's playstyle. First come, first served. Each game, 2–5 per civilisation, ~20–35 claimed, ~20–35 unclaimed.
@@ -29,7 +29,7 @@
 
 <sub>Generated from the breakthrough tables when this wiki was built; the figures above are the document's own.</sub>
 
-35 foci, 537 breakthroughs.
+35 foci, 536 breakthroughs.
 
 | Era | CORE | STANDARD | UNCOMMON | RARE | UNIQUE | Total |
 |---|---|---|---|---|---|---|
@@ -40,5 +40,5 @@
 | Early Modern | 19 | 26 | 1 | 3 | 0 | 49 |
 | Modern | 24 | 40 | 11 | 1 | 0 | 76 |
 | Atomic | 23 | 34 | 17 | 10 | 0 | 84 |
-| Space | 3 | 95 | 12 | 12 | 0 | 122 |
-| **Total** | **139** | **244** | **61** | **39** | **54** | **537** |
+| Space | 3 | 94 | 12 | 12 | 0 | 121 |
+| **Total** | **139** | **243** | **61** | **39** | **54** | **536** |

@@ -22,7 +22,7 @@
 | [CP07](#cp07--artificial-intelligence-narrow) | Artificial Intelligence (Narrow) | STANDARD | Atomic | [CP01](#cp01--programmable-computer "Programmable Computer · CORE · Atomic") + [MA09](Mathematics#ma09--statistics "Statistics · STANDARD · Modern") (Statistics) |
 | [CP08](#cp08--machine-learning) | Machine Learning | STANDARD | Atomic | [CP07](#cp07--artificial-intelligence-narrow "Artificial Intelligence (Narrow) · STANDARD · Atomic") + [MA09](Mathematics#ma09--statistics "Statistics · STANDARD · Modern") |
 | [CP09](#cp09--artificial-general-intelligence) | Artificial General Intelligence | UNCOMMON | Space | [CP08](#cp08--machine-learning "Machine Learning · STANDARD · Atomic") + ([EN06](Electronics#en06--semiconductor-mastery "Semiconductor Mastery · STANDARD · Atomic") or [GN09](Genetics#gn09--massively-parallel-bio-processing "Massively Parallel Bio-Processing · STANDARD · Atomic") or [GN11](Genetics#gn11--organic-neural-architecture "Organic Neural Architecture · STANDARD · Space") or [CP15](#cp15--neuromorphic-processors "Neuromorphic Processors · STANDARD · Space")) — **cost ×2.5** |
-| [CP10](#cp10--quantum-computing) | Quantum Computing | STANDARD | Space | (([QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") + [CP01](#cp01--programmable-computer "Programmable Computer · CORE · Atomic")) or [GN10](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space")) + [CP16](#cp16--planetary-data-networks "Planetary Data Networks · STANDARD · Space") — **cost ×2** |
+| [CP10](#cp10--quantum-computing) | Quantum Computing | STANDARD | Space | ([QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") + [CP01](#cp01--programmable-computer "Programmable Computer · CORE · Atomic")) or [GN10](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space") — **cost ×2** |
 | [CP11](#cp11--neural-interface) | Neural Interface | RARE | Atomic | [CP07](#cp07--artificial-intelligence-narrow "Artificial Intelligence (Narrow) · STANDARD · Atomic") + [MD03](Medicine#md03--anatomy-study "Anatomy Study · CORE · Classical") (Anatomy) + [EN03](Electronics#en03--integrated-circuit "Integrated Circuit · CORE · Atomic") |
 | [CP12](#cp12--sentient-ai) | Sentient AI | RARE | Space | [CP09](#cp09--artificial-general-intelligence "Artificial General Intelligence · UNCOMMON · Space") + [PH01](Philosophy-and-the-Arts#ph01--formal-logic "Formal Logic · CORE · Classical") (Formal Logic) — **cost ×4** |
 | [CP13](#cp13--analog-computing-mastery) | Analog Computing Mastery | STANDARD | Modern | ([MC14](Mechanics#mc14--babbage-mechanical-computer "Babbage Mechanical Computer · RARE · Early Modern") (Babbage) or [EN01](Electronics#en01--vacuum-tube "Vacuum Tube · CORE · Modern")) + [MA05](Mathematics#ma05--calculus "Calculus · CORE · Early Modern") |
@@ -43,8 +43,6 @@ flowchart LR
   n_CP01["CP01 Programmable Computer"]:::CORE
   n_CP04["CP04 Internet"]:::CORE
   n_CP16["CP16 Planetary Data Networks"]:::STANDARD
-  n_CP10["CP10 Quantum Computing"]:::STANDARD
-  n_CP21["CP21 Macroscopic Quantum Control"]:::STANDARD
   n_CP17["CP17 AI Advisory Council"]:::STANDARD
   n_CP22["CP22 Autonomous Economy"]:::STANDARD
   n_CP18["CP18 Autonomous Logistics"]:::STANDARD
@@ -56,6 +54,8 @@ flowchart LR
   n_CP09["CP09 Artificial General Intelligence"]:::UNCOMMON
   n_CP12["CP12 Sentient AI"]:::RARE
   n_CP11["CP11 Neural Interface"]:::RARE
+  n_CP10["CP10 Quantum Computing"]:::STANDARD
+  n_CP21["CP21 Macroscopic Quantum Control"]:::STANDARD
   n_CP13["CP13 Analog Computing Mastery"]:::STANDARD
   n_CP14["CP14 Perceptron Machines"]:::STANDARD
   n_CP15["CP15 Neuromorphic Processors"]:::STANDARD
@@ -65,7 +65,6 @@ flowchart LR
   n_CP07 --> n_CP08
   n_CP08 --> n_CP09
   n_CP15 -.-> n_CP09
-  n_CP16 --> n_CP10
   n_CP01 -.-> n_CP10
   n_CP07 --> n_CP11
   n_CP09 --> n_CP12
@@ -139,9 +138,9 @@ flowchart LR
 ### CP10 · Quantum Computing
 
 - **Tier:** STANDARD · **Era:** Space
-- **Prerequisites:** (([QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") + [CP01](#cp01--programmable-computer "Programmable Computer · CORE · Atomic")) or [GN10](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space")) + [CP16](#cp16--planetary-data-networks "Planetary Data Networks · STANDARD · Space") — **cost ×2**
+- **Prerequisites:** ([QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") + [CP01](#cp01--programmable-computer "Programmable Computer · CORE · Atomic")) or [GN10](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space") — **cost ×2**
 - **Unlocks:** ⟨[+50]% spy effectiveness [in all cities]⟩ (`<when espionage is enabled>` — every cipher falls). Two routes: cryogenic silicon ([QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space")) or room-temperature biological ([GN10](Genetics#gn10--bio-quantum-coherence "Bio-Quantum Coherence · STANDARD · Space")). Atomic worlds only.
-- **Notes:** W18 — Pool; Tunnelling engineering (atomic worlds).
+- **Notes:** W18 — Tunnelling engineering (atomic worlds). Since v3.128 it no longer needs Planetary Data Networks, the pool's entry: a quantum computer needs entanglement and computing, not a planetary network.
 - **Leads to:** [CP21 Macroscopic Quantum Control](#cp21--macroscopic-quantum-control "Macroscopic Quantum Control · STANDARD · Space")
 
 ### CP11 · Neural Interface
@@ -186,8 +185,8 @@ flowchart LR
 - **Tier:** STANDARD · **Era:** Space
 - **Prerequisites:** [CP04](#cp04--internet "Internet · CORE · Atomic") + [CP07](#cp07--artificial-intelligence-narrow "Artificial Intelligence (Narrow) · STANDARD · Atomic")
 - **Unlocks:** ⟨[+10]% [Science] [in all cities] &lt;in cities with a [AI Lab]>⟩. The planet's data joined into one network.
-- **Notes:** W18 — Entry: opens Computing's Space-era pool; on Tunnelling's build through [CP10](#cp10--quantum-computing "Quantum Computing · STANDARD · Space") (atomic worlds).
-- **Leads to:** [CP10 Quantum Computing](#cp10--quantum-computing "Quantum Computing · STANDARD · Space"), [CP17 AI Advisory Council](#cp17--ai-advisory-council "AI Advisory Council · STANDARD · Space"), [CP18 Autonomous Logistics](#cp18--autonomous-logistics "Autonomous Logistics · STANDARD · Space"), [CP19 Cyber Operations](#cp19--cyber-operations "Cyber Operations · STANDARD · Space"), [CP20 Digital Twins](#cp20--digital-twins "Digital Twins · STANDARD · Space")
+- **Notes:** W18 — Entry: opens Computing's Space-era pool. (Off Tunnelling's build since v3.128, when Quantum Computing stopped needing it.)
+- **Leads to:** [CP17 AI Advisory Council](#cp17--ai-advisory-council "AI Advisory Council · STANDARD · Space"), [CP18 Autonomous Logistics](#cp18--autonomous-logistics "Autonomous Logistics · STANDARD · Space"), [CP19 Cyber Operations](#cp19--cyber-operations "Cyber Operations · STANDARD · Space"), [CP20 Digital Twins](#cp20--digital-twins "Digital Twins · STANDARD · Space")
 
 ### CP17 · AI Advisory Council
 

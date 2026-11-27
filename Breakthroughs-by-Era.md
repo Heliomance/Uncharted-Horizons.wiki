@@ -466,7 +466,7 @@
 
 ## Space
 
-122 breakthroughs.
+121 breakthroughs.
 
 | ID | Breakthrough | Focus | Tier |
 |---|---|---|---|
@@ -524,8 +524,7 @@
 | [QM-E28](Quintessic-Physics#qm-e28--beyond-the-catalogue-beyond-the-codex "Beyond the Catalogue (Beyond the Codex) · STANDARD · Space") | Beyond the Catalogue (Beyond the Codex) | [Quintessic Physics](Quintessic-Physics) | STANDARD |
 | [QP07](Quantum-Physics#qp07--quantum-entanglement-mastery "Quantum Entanglement Mastery · CORE · Space") | Quantum Entanglement Mastery | [Quantum Physics](Quantum-Physics) | CORE |
 | [QP08](Quantum-Physics#qp08--quantum-gravity-theory "Quantum Gravity Theory · CORE · Space") | Quantum Gravity Theory | [Quantum Physics](Quantum-Physics) | CORE |
-| [QP09](Quantum-Physics#qp09--string-theory-validation "String Theory Validation · STANDARD · Space") | String Theory Validation | [Quantum Physics](Quantum-Physics) | STANDARD |
-| [QP10](Quantum-Physics#qp10--loop-quantum-gravity "Loop Quantum Gravity · STANDARD · Space") | Loop Quantum Gravity | [Quantum Physics](Quantum-Physics) | STANDARD |
+| [QP09](Quantum-Physics#qp09--quantum-gravity-experiments "Quantum Gravity Experiments · STANDARD · Space") | Quantum Gravity Experiments | [Quantum Physics](Quantum-Physics) | STANDARD |
 | [QP11](Quantum-Physics#qp11--exotic-matter-synthesis "Exotic Matter Synthesis · STANDARD · Space") | Exotic Matter Synthesis | [Quantum Physics](Quantum-Physics) | STANDARD |
 | [QP12](Quantum-Physics#qp12--casimir-effect-amplification "Casimir Effect Amplification · STANDARD · Space") | Casimir Effect Amplification | [Quantum Physics](Quantum-Physics) | STANDARD |
 | [QP13](Quantum-Physics#qp13--hidden-variable-discovery "Hidden Variable Discovery · RARE · Space") | Hidden Variable Discovery | [Quantum Physics](Quantum-Physics) | RARE |
